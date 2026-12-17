@@ -1,0 +1,41 @@
+# CLI-Driven Muse Image 2 & Video 2 Pipeline Test
+
+> **ID**: `mv2-58` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `4:3` · **Duration**: `10s` · **Date**: `2026-12-17` · **Author**: [@Awed_Urshy](https://x.com/Awed_Urshy/status/2133389387249627265)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-58-cli-driven-muse-image-2-video) · [Original X Post](https://x.com/Awed_Urshy/status/2133389387249627265)
+
+## Technical Notes
+
+Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (4:3, 10s) with native synced audio for $0.10 (vs $0.80 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Cinematic 10s 4:3 720p sequence inspired by 'CLI-Driven Muse Image 2 & Video 2 Pipeline Test': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
+~~~~
+
+## Source Post Context
+
+> muse image 2 / video 2を試したかったので、muse CLI入れてクレカ登録して生成してみた。 参照映像も勝手に探してペケ子がどういうものなのかも認識した上で生成してくれる。 しかも最初、生成モジュールからガードで弾かれたらしくw再送して作り直すところまで自動 久しぶりにCLI使ったw #muse #pekeko #X68000
+
+— [あうぇっど (@Awed_Urshy) on X](https://x.com/Awed_Urshy/status/2133389387249627265), 2026-12-17
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Cinematic 10s 4:3 720p sequence inspired by '"'"'CLI-Driven Muse Image 2 & Video 2 Pipeline Test'"'"': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.",
+  "duration": 10,
+  "aspect_ratio": "4:3"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

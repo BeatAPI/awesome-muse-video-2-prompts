@@ -1,0 +1,41 @@
+# 12-Second Two-Reference Action Anime Throw Storyboard
+
+> **ID**: `mv2-64` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Product Ad` · **Aspect Ratio**: `16:9` · **Duration**: `12s` · **Date**: `2026-12-17` · **Author**: [@leaf_sanren](https://x.com/leaf_sanren/status/2133507496279195742)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-64-12-second-two-reference-action-anime) · [Original X Post](https://x.com/leaf_sanren/status/2133507496279195742)
+
+## Technical Notes
+
+Verified X sighting (2026-12-17, category: Product Ad). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 12s) with native synced audio for $0.12 (vs $0.96 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Use Muse Video 2 to generate one 12-second, 16:9 landscape video at 720p with synchronized sound. Return one standalone, full-screen color clip. Begin in motion on the first frame. IMAGE 1 is the color and character reference. Start with its composition. Eren’s Attack Titan is low on the left, with long dark hair, pointed ears, green eyes and exposed teeth.
+~~~~
+
+## Source Post Context
+
+> 其他视频模型 用不了的，就用muse去生成吧！！ 你看看这小分镜，你看看这小动画做的！ 提示词： Use Muse Video 2 to generate one 12-second, 16:9 landscape video at 720p with synchronized sound. Return one standalone, full-screen color clip. Begin in motion on the first frame. IMAGE 1 is the color and character reference. Start with its composition. Eren’s Attack Titan is low on the left, with long dark hair, pointed ears, green eyes and exposed teeth. Reiner’s Armored Titan is on the right, with a blond crop and ivory plates over dark red muscle. Preserve the proportions, armor pattern, clear blue sky, sunlit meadow and distant pale wal...
+
+— [Leaf Yeah! (@leaf_sanren) on X](https://x.com/leaf_sanren/status/2133507496279195742), 2026-12-17
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Use Muse Video 2 to generate one 12-second, 16:9 landscape video at 720p with synchronized sound. Return one standalone, full-screen color clip. Begin in motion on the first frame. IMAGE 1 is the color and character reference. Start with its composition. Eren’s Attack Titan is low on the left, with long dark hair, pointed ears, green eyes and exposed teeth.",
+  "duration": 12,
+  "aspect_ratio": "16:9"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

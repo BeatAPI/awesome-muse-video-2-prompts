@@ -1,0 +1,43 @@
+# 720p Cinematic Motion & Lighting Benchmark Clip
+
+> **ID**: `mv2-13` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `1:1` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@Leviwoyun](https://x.com/Leviwoyun/status/2133403684302405986)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-13-720p-cinematic-motion-lighting-benchmark-clip) · [Original X Post](https://x.com/Leviwoyun/status/2133403684302405986)
+
+<a href="https://x.com/Leviwoyun/status/2133403684302405986"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-13-leviwoyun-6e34171fa80d.webp" alt="720p Cinematic Motion &amp; Lighting Benchmark Clip" width="100%" /></a>
+
+## Technical Notes
+
+Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (1:1, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Cinematic 30s 1:1 720p sequence inspired by '720p Cinematic Motion & Lighting Benchmark Clip': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
+~~~~
+
+## Source Post Context
+
+> Muse video 2 vs other video models 难怪前两天服务器崩那么惨，Muse Video 2 刚发直接屠榜，$0.08/秒这质量
+
+— [Levi 卧云 (@Leviwoyun) on X](https://x.com/Leviwoyun/status/2133403684302405986), 2026-12-17
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Cinematic 30s 1:1 720p sequence inspired by '"'"'720p Cinematic Motion & Lighting Benchmark Clip'"'"': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.",
+  "duration": 30,
+  "aspect_ratio": "1:1"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

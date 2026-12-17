@@ -1,0 +1,41 @@
+# Consistent Anime Style & Stable Motion Showcase
+
+> **ID**: `mv2-42` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Character Consistency` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@Leviwoyun](https://x.com/Leviwoyun/status/2133490634736513199)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-42-consistent-anime-style-stable-motion-showcase) · [Original X Post](https://x.com/Leviwoyun/status/2133490634736513199)
+
+## Technical Notes
+
+Verified X sighting (2026-12-17, category: Character Consistency). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Reference-guided 30s 16:9 720p character sequence inspired by 'Consistent Anime Style & Stable Motion Showcase': lock the subject's facial features, hair, and outfit from reference_images across dynamic camera tracking and natural movement with synchronized ambient audio.
+~~~~
+
+## Source Post Context
+
+> Muse video 2 在画风一致性、稳定性上非常出色，能做出原动漫的感觉 风格化达不到 other video models 的水平，但提示词 prompt 写好了也够用，$0.08/秒性价比挺高了，也难怪能霸榜呢 强烈建议使用 an image model 出首帧图定风格
+
+— [Levi 卧云 (@Leviwoyun) on X](https://x.com/Leviwoyun/status/2133490634736513199), 2026-12-17
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Reference-guided 30s 16:9 720p character sequence inspired by '"'"'Consistent Anime Style & Stable Motion Showcase'"'"': lock the subject'"'"'s facial features, hair, and outfit from reference_images across dynamic camera tracking and natural movement with synchronized ambient audio.",
+  "duration": 30,
+  "aspect_ratio": "16:9"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

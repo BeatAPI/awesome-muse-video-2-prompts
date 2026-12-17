@@ -1,0 +1,41 @@
+# 30-Second Plush Hero Desert Raiders Mini-Adventure
+
+> **ID**: `mv2-66` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Multi-Shot` · **Aspect Ratio**: `9:16` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@quicknews_hu](https://x.com/quicknews_hu/status/2133519864589394109)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-66-30-second-plush-hero-desert-raiders) · [Original X Post](https://x.com/quicknews_hu/status/2133519864589394109)
+
+## Technical Notes
+
+Verified X sighting (2026-12-17, category: Multi-Shot). Reproducible on BeatAPI `muse-video-2` at 720p (9:16, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Multi-shot 30s 9:16 720p narrative sequence inspired by '30-Second Plush Hero Desert Raiders Mini-Adventure': open with an establishing wide shot, cut cleanly to mid-action character motion, and close on an expressive detail shot while maintaining consistent wardrobe, lighting, and synced dialogue/SFX.
+~~~~
+
+## Source Post Context
+
+> Same prompt, two AI video models 🎬 Left: Meta Muse Video 2 (one 30-second generation) Right: another video model (two 15-second clips) A tiny plush hero vs. desert raiders and a giant sand beetle. Which one wins? 👇 #AIvideo #MuseVideo2 # another video model
+
+— [quicknews.hu (@quicknews_hu) on X](https://x.com/quicknews_hu/status/2133519864589394109), 2026-12-17
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Multi-shot 30s 9:16 720p narrative sequence inspired by '"'"'30-Second Plush Hero Desert Raiders Mini-Adventure'"'"': open with an establishing wide shot, cut cleanly to mid-action character motion, and close on an expressive detail shot while maintaining consistent wardrobe, lighting, and synced dialogue/SFX.",
+  "duration": 30,
+  "aspect_ratio": "9:16"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

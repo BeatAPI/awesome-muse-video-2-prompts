@@ -1,0 +1,42 @@
+# AI Media Release Roundup: Muse Video 2 & Image 2
+
+> **ID**: `mi2-15` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Image -> Video Workflow` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@aiZttt__](https://x.com/aiZttt__/status/2133399154122764384)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-15-ai-media-release-roundup-muse-video) · [Original X Post](https://x.com/aiZttt__/status/2133399154122764384)
+
+<a href="https://x.com/aiZttt__/status/2133399154122764384"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-15-aizttt__-4beab333df58.webp" alt="AI Media Release Roundup: Muse Video 2 &amp; Image 2" width="100%" /></a>
+
+## Technical Notes
+
+Verified X sighting (2026-12-17, category: Image -> Video Workflow). Reproducible on BeatAPI `muse-image-2` (16:9) at $0.008/image flat across all aspect ratios (20% off Meta official $0.01/image). Pass 1-10 reference URLs via `images` for multi-turn editing at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Production-ready 16:9 hero keyframe inspired by 'AI Media Release Roundup: Muse Video 2 & Image 2': crisp subject framing, clean depth separation, and consistent lighting designed to pass directly into Muse Video 2 via reference_images.
+~~~~
+
+## Source Post Context
+
+> 一天没刷 X，AI 圈怎么又变天了？ 🔥 Meta 强势杀回视频模型榜首，Muse Video 2 登顶 Arena，Muse Image 2 同步发布。 🔥 other labs other frontier models 在多项网络安全基准测试中击败 another model （到底是6.2还是6.3呢 👀）。
+
+— [mengtao wang (@aiZttt__) on X](https://x.com/aiZttt__/status/2133399154122764384), 2026-12-17
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference editing: add `"images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Note the field name is `images`, not `reference_images`.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/images/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-image-2",
+  "prompt": "Production-ready 16:9 hero keyframe inspired by '"'"'AI Media Release Roundup: Muse Video 2 & Image 2'"'"': crisp subject framing, clean depth separation, and consistent lighting designed to pass directly into Muse Video 2 via reference_images.",
+  "aspect_ratio": "16:9"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 5s). For `muse-image-2` (per-image billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

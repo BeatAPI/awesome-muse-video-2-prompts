@@ -1,0 +1,41 @@
+# Playful Catwalk Fashion Week Character Showcase
+
+> **ID**: `mv2-43` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `20s` · **Date**: `2026-12-17` · **Author**: [@mominoki0824](https://x.com/mominoki0824/status/2133443365207437490)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-43-playful-catwalk-fashion-week-character-showcase) · [Original X Post](https://x.com/mominoki0824/status/2133443365207437490)
+
+## Technical Notes
+
+Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 20s) with native synced audio for $0.20 (vs $1.60 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Cinematic 20s 16:9 720p sequence inspired by 'Playful Catwalk Fashion Week Character Showcase': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
+~~~~
+
+## Source Post Context
+
+> Alexander & Popo Fashion Week! 🤣✨ Five outfits, two models, and lots of fun! A playful AI-generated fan video celebrating Muse Video 2. Made with love and appreciation! 💕 #Museのお部屋 #musevideo2
+
+— [ぽぽくんの優しいお部屋でごじゃる✨🌛 (@mominoki0824) on X](https://x.com/mominoki0824/status/2133443365207437490), 2026-12-17
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Cinematic 20s 16:9 720p sequence inspired by '"'"'Playful Catwalk Fashion Week Character Showcase'"'"': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.",
+  "duration": 20,
+  "aspect_ratio": "16:9"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

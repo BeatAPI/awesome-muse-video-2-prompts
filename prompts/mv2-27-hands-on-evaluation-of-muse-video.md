@@ -1,0 +1,43 @@
+# Hands-On Evaluation of Muse Video 2 & Image 2
+
+> **ID**: `mv2-27` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `4:3` · **Duration**: `10s` · **Date**: `2026-12-16` · **Author**: [@testingcatalog](https://x.com/testingcatalog/status/2133339218529472766)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-27-hands-on-evaluation-of-muse-video) · [Original X Post](https://x.com/testingcatalog/status/2133339218529472766)
+
+<a href="https://x.com/testingcatalog/status/2133339218529472766"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-27-testingcatalog-862198089da0.webp" alt="Hands-On Evaluation of Muse Video 2 &amp; Image 2" width="100%" /></a>
+
+## Technical Notes
+
+Verified X sighting (2026-12-16, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (4:3, 10s) with native synced audio for $0.10 (vs $0.80 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Cinematic 10s 4:3 720p sequence inspired by 'Hands-On Evaluation of Muse Video 2 & Image 2': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
+~~~~
+
+## Source Post Context
+
+> Both Muse Image 2 and Muse video 2 are very very good models and users can already access them via their Muse apps. A “cyberpunk hacker robot” test 👀
+
+— [🚨 AI News | TestingCatalog (@testingcatalog) on X](https://x.com/testingcatalog/status/2133339218529472766), 2026-12-16
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Cinematic 10s 4:3 720p sequence inspired by '"'"'Hands-On Evaluation of Muse Video 2 & Image 2'"'"': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.",
+  "duration": 10,
+  "aspect_ratio": "4:3"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

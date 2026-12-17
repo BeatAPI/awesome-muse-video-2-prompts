@@ -1,0 +1,41 @@
+# Creator-Focused Multi-Shot & Audio Extension Demo
+
+> **ID**: `mv2-53` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Multi-Shot` · **Aspect Ratio**: `16:9` · **Duration**: `10s` · **Date**: `2026-12-17` · **Author**: [@Paul_eth01](https://x.com/Paul_eth01/status/2133411872435003903)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-53-creator-focused-multi-shot-audio-extension) · [Original X Post](https://x.com/Paul_eth01/status/2133411872435003903)
+
+## Technical Notes
+
+Verified X sighting (2026-12-17, category: Multi-Shot). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 10s) with native synced audio for $0.10 (vs $0.80 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Multi-shot 10s 16:9 720p narrative sequence inspired by 'Creator-Focused Multi-Shot & Audio Extension Demo': open with an establishing wide shot, cut cleanly to mid-action character motion, and close on an expressive detail shot while maintaining consistent wardrobe, lighting, and synced dialogue/SFX.
+~~~~
+
+## Source Post Context
+
+> While everyone else is hyping complex task models, Meta dropped Muse Video 2 for real video work. > Multi-shot generation > Native audio + video extension > Natural language editing with strong character consistency Finally feels like something built for creators, not just demos.
+
+— [Crypto savvy (@Paul_eth01) on X](https://x.com/Paul_eth01/status/2133411872435003903), 2026-12-17
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Multi-shot 10s 16:9 720p narrative sequence inspired by '"'"'Creator-Focused Multi-Shot & Audio Extension Demo'"'"': open with an establishing wide shot, cut cleanly to mid-action character motion, and close on an expressive detail shot while maintaining consistent wardrobe, lighting, and synced dialogue/SFX.",
+  "duration": 10,
+  "aspect_ratio": "16:9"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

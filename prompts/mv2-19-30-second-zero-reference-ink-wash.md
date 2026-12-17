@@ -1,0 +1,43 @@
+# 30-Second Zero-Reference Ink-Wash Long Take Test
+
+> **ID**: `mv2-19` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Anime & Stylized` · **Aspect Ratio**: `1:1` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@vastxie](https://x.com/vastxie/status/2133357152974844198)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-19-30-second-zero-reference-ink-wash) · [Original X Post](https://x.com/vastxie/status/2133357152974844198)
+
+<a href="https://x.com/vastxie/status/2133357152974844198"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-19-vastxie-77ae1aaa7dac.webp" alt="30-Second Zero-Reference Ink-Wash Long Take Test" width="100%" /></a>
+
+## Technical Notes
+
+Verified X sighting (2026-12-17, category: Anime & Stylized). Reproducible on BeatAPI `muse-video-2` at 720p (1:1, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Hand-drawn stylized anime 30s 1:1 720p action sequence inspired by '30-Second Zero-Reference Ink-Wash Long Take Test': crisp cel shading, expressive linework, fluid one-take choreography, and synchronized kinetic sound effects.
+~~~~
+
+## Source Post Context
+
+> 又震惊瘫坐核爆三连了，AI视频已经到这种程度了么。Meta Muse Video 2 盲测反超 other video models 四十分？拿同一段零参考图水墨长镜头拉出来试了下 上 Muse 2.0（30s），下 other video models （45s） 我只能说，东方水墨这块国产模型还是版本之神 完整提示词放评论区
+
+— [弎水 (@vastxie) on X](https://x.com/vastxie/status/2133357152974844198), 2026-12-17
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Hand-drawn stylized anime 30s 1:1 720p action sequence inspired by '"'"'30-Second Zero-Reference Ink-Wash Long Take Test'"'"': crisp cel shading, expressive linework, fluid one-take choreography, and synchronized kinetic sound effects.",
+  "duration": 30,
+  "aspect_ratio": "1:1"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

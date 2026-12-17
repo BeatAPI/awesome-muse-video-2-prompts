@@ -1,0 +1,41 @@
+# Zero-Shot Reference-Image Hair & Lighting Lock
+
+> **ID**: `mv2-45` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Character Consistency` · **Aspect Ratio**: `16:9` · **Duration**: `10s` · **Date**: `2026-12-17` · **Author**: [@clairecc24](https://x.com/clairecc24/status/2133483227117752810)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-45-zero-shot-reference-image-hair-lighting) · [Original X Post](https://x.com/clairecc24/status/2133483227117752810)
+
+## Technical Notes
+
+Verified X sighting (2026-12-17, category: Character Consistency). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 10s) with native synced audio for $0.10 (vs $0.80 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Reference-guided 10s 16:9 720p character sequence inspired by 'Zero-Shot Reference-Image Hair & Lighting Lock': lock the subject's facial features, hair, and outfit from reference_images across dynamic camera tracking and natural movement with synchronized ambient audio.
+~~~~
+
+## Source Post Context
+
+> Muse video 2 is debuted and served! 🎬 Zero-shot Muse Video 2 with just a reference image - it keeps the reference locked in, while the light and hair look real. Reference Image: Muse Image 2 Video: Muse Video 2
+
+— [Claire Chen (@clairecc24) on X](https://x.com/clairecc24/status/2133483227117752810), 2026-12-17
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Reference-guided 10s 16:9 720p character sequence inspired by '"'"'Zero-Shot Reference-Image Hair & Lighting Lock'"'"': lock the subject'"'"'s facial features, hair, and outfit from reference_images across dynamic camera tracking and natural movement with synchronized ambient audio.",
+  "duration": 10,
+  "aspect_ratio": "16:9"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).
