@@ -6,6 +6,8 @@
 
 [English](./README.md)
 
+**实战视频讲解（YouTube）：** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ)（`00:00` 原生音频实测 · `00:35` Image 2 提示词 · `01:12` `reference_images` JSON · `03:00` 价格与重试）
+
 面向 **Meta Muse Video 2**（`muse-video-2`）与 **Meta Muse Image 2**（`muse-image-2`）的开源提示词与实战案例画廊，全量收录 **108 条经核验的 X 精选公开帖子与改编提示词**（70 条视频 + 38 条图片），全部保留原作者署名并可直接通过 **BeatAPI** 一键复现。
 
 ## 公开独立盲测榜首成绩（2026 年 12 月发布窗口实测）

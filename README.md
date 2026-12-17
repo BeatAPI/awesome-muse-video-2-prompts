@@ -6,6 +6,8 @@
 
 [简体中文](./README.zh-CN.md)
 
+**Watch Walkthrough (YouTube):** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) (`00:00` Live Test · `00:35` Image 2 Prompts · `01:12` `reference_images` JSON · `03:00` Pricing & Retries)
+
 Curated, source-attributed prompt gallery of **108 verified X creator sightings** for **Meta Muse Video 2** (`muse-video-2`) and **Meta Muse Image 2** (`muse-image-2`) — built for reproducible API workflows on **BeatAPI**.
 
 ## Independent Leaderboard Performance (Dec 2026 Release Window)
