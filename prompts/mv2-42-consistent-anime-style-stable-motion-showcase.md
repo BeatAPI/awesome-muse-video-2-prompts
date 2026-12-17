@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-42` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Character Consistency` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@Leviwoyun](https://x.com/Leviwoyun/status/2133490634736513199)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-42-consistent-anime-style-stable-motion-showcase) · [Original X Post](https://x.com/Leviwoyun/status/2133490634736513199)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-42-consistent-anime-style-stable-motion-showcase) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-42-consistent-anime-style-stable-motion-showcase) · [Original X Post](https://x.com/Leviwoyun/status/2133490634736513199)
 
 ## Technical Notes
 

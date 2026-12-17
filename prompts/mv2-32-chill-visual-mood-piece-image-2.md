@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-32` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@imhaotian](https://x.com/imhaotian/status/2133435065686483406)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-32-chill-visual-mood-piece-image-2) · [Original X Post](https://x.com/imhaotian/status/2133435065686483406)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-32-chill-visual-mood-piece-image-2) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-32-chill-visual-mood-piece-image-2) · [Original X Post](https://x.com/imhaotian/status/2133435065686483406)
 
 ## Technical Notes
 

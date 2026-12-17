@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-32` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Image -> Video Workflow` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@vadimchoi](https://x.com/vadimchoi/status/2133460380412444689)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-32-closed-loop-marketing-pipeline-image-2) · [Original X Post](https://x.com/vadimchoi/status/2133460380412444689)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-32-closed-loop-marketing-pipeline-image-2) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-32-closed-loop-marketing-pipeline-image-2) · [Original X Post](https://x.com/vadimchoi/status/2133460380412444689)
 
 ## Technical Notes
 

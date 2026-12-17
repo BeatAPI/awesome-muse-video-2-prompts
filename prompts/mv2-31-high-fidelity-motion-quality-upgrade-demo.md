@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-31` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@cicada3301_kig](https://x.com/cicada3301_kig/status/2133464667628712186)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-31-high-fidelity-motion-quality-upgrade-demo) · [Original X Post](https://x.com/cicada3301_kig/status/2133464667628712186)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-31-high-fidelity-motion-quality-upgrade-demo) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-31-high-fidelity-motion-quality-upgrade-demo) · [Original X Post](https://x.com/cicada3301_kig/status/2133464667628712186)
 
 ## Technical Notes
 

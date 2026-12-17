@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-69` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Multi-Shot` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@OzanTRAI](https://x.com/OzanTRAI/status/2133464920259727371)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-69-multi-shot-continuity-scene-transitions-showcase) · [Original X Post](https://x.com/OzanTRAI/status/2133464920259727371)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-69-multi-shot-continuity-scene-transitions-showcase) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-69-multi-shot-continuity-scene-transitions-showcase) · [Original X Post](https://x.com/OzanTRAI/status/2133464920259727371)
 
 ## Technical Notes
 

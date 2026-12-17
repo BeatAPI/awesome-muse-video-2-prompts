@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-13` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Stylized Art` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@mhykhael](https://x.com/mhykhael/status/2133510015428473005)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-13-rapid-iteration-economics-at-sub-cent) · [Original X Post](https://x.com/mhykhael/status/2133510015428473005)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-13-rapid-iteration-economics-at-sub-cent) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-13-rapid-iteration-economics-at-sub-cent) · [Original X Post](https://x.com/mhykhael/status/2133510015428473005)
 
 <a href="https://x.com/mhykhael/status/2133510015428473005"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-13-mhykhael-c82e31b6bdfc.webp" alt="Rapid Iteration Economics at Sub-Cent Image Pricing" width="100%" /></a>
 

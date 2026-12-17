@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-68` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Physics & VFX` · **Aspect Ratio**: `4:3` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@ilexax](https://x.com/ilexax/status/2133537176004796548)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-68-physics-coherence-native-sfx-launch-showcase) · [Original X Post](https://x.com/ilexax/status/2133537176004796548)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-68-physics-coherence-native-sfx-launch-showcase) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-68-physics-coherence-native-sfx-launch-showcase) · [Original X Post](https://x.com/ilexax/status/2133537176004796548)
 
 ## Technical Notes
 

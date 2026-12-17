@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-65` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Multi-Shot` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@Globitz9](https://x.com/Globitz9/status/2133407177067106382)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-65-30-second-single-prompt-video-audio) · [Original X Post](https://x.com/Globitz9/status/2133407177067106382)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-65-30-second-single-prompt-video-audio) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-65-30-second-single-prompt-video-audio) · [Original X Post](https://x.com/Globitz9/status/2133407177067106382)
 
 ## Technical Notes
 

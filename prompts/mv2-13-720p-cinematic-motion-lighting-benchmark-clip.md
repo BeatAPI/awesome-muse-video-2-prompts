@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-13` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `1:1` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@Leviwoyun](https://x.com/Leviwoyun/status/2133403684302405986)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-13-720p-cinematic-motion-lighting-benchmark-clip) · [Original X Post](https://x.com/Leviwoyun/status/2133403684302405986)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-13-720p-cinematic-motion-lighting-benchmark-clip) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-13-720p-cinematic-motion-lighting-benchmark-clip) · [Original X Post](https://x.com/Leviwoyun/status/2133403684302405986)
 
 <a href="https://x.com/Leviwoyun/status/2133403684302405986"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-13-leviwoyun-6e34171fa80d.webp" alt="720p Cinematic Motion &amp; Lighting Benchmark Clip" width="100%" /></a>
 

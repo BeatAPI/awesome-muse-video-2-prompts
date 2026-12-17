@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-34` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Image -> Video Workflow` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@chlovelyn](https://x.com/chlovelyn/status/2133484846605345027)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-34-triple-arena-1-comeback-sub-cent) · [Original X Post](https://x.com/chlovelyn/status/2133484846605345027)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-34-triple-arena-1-comeback-sub-cent) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-34-triple-arena-1-comeback-sub-cent) · [Original X Post](https://x.com/chlovelyn/status/2133484846605345027)
 
 ## Technical Notes
 

@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-29` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Character Consistency` · **Aspect Ratio**: `21:9` · **Duration**: `17s` · **Date**: `2026-12-16` · **Author**: [@filipradenovic](https://x.com/filipradenovic/status/2133323759943856522)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-29-widescreen-21-9-character-continuity-film) · [Original X Post](https://x.com/filipradenovic/status/2133323759943856522)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-29-widescreen-21-9-character-continuity-film) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-29-widescreen-21-9-character-continuity-film) · [Original X Post](https://x.com/filipradenovic/status/2133323759943856522)
 
 <a href="https://x.com/filipradenovic/status/2133323759943856522"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-29-filipradenovic-063df66c98c5.webp" alt="Widescreen 21:9 Character Continuity Film Clip" width="100%" /></a>
 

@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-63` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@timliu92](https://x.com/timliu92/status/2133385142240756107)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-63-hands-on-review-of-muse-image) · [Original X Post](https://x.com/timliu92/status/2133385142240756107)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-63-hands-on-review-of-muse-image) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-63-hands-on-review-of-muse-image) · [Original X Post](https://x.com/timliu92/status/2133385142240756107)
 
 ## Technical Notes
 

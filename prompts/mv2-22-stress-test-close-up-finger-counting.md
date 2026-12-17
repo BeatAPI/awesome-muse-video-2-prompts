@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-22` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Physics & VFX` · **Aspect Ratio**: `9:16` · **Duration**: `15s` · **Date**: `2026-12-17` · **Author**: [@omidaziz](https://x.com/omidaziz/status/2133355297343504835)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-22-stress-test-close-up-finger-counting) · [Original X Post](https://x.com/omidaziz/status/2133355297343504835)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-22-stress-test-close-up-finger-counting) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-22-stress-test-close-up-finger-counting) · [Original X Post](https://x.com/omidaziz/status/2133355297343504835)
 
 <a href="https://x.com/omidaziz/status/2133355297343504835"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-22-omidaziz-a1ef974c0e41.webp" alt="Stress Test: Close-Up Finger Counting &amp; Hand Physics" width="100%" /></a>
 

@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-28` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Photorealism` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@burakbuilds](https://x.com/burakbuilds/status/2133392150469689717)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-28-photorealistic-portrait-composition-experiment) · [Original X Post](https://x.com/burakbuilds/status/2133392150469689717)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-28-photorealistic-portrait-composition-experiment) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-28-photorealistic-portrait-composition-experiment) · [Original X Post](https://x.com/burakbuilds/status/2133392150469689717)
 
 ## Technical Notes
 

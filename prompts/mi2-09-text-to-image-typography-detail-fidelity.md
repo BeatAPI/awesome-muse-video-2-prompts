@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-09` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Infographic & Text` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@JinoSabu1999](https://x.com/JinoSabu1999/status/2133384197771571521)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-09-text-to-image-typography-detail-fidelity) · [Original X Post](https://x.com/JinoSabu1999/status/2133384197771571521)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-09-text-to-image-typography-detail-fidelity) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-09-text-to-image-typography-detail-fidelity) · [Original X Post](https://x.com/JinoSabu1999/status/2133384197771571521)
 
 <a href="https://x.com/JinoSabu1999/status/2133384197771571521"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-09-jinosabu1999-d0221705edc3.webp" alt="Text-to-Image Typography &amp; Detail Fidelity Test" width="100%" /></a>
 

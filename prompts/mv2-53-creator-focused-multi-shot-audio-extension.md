@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-53` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Multi-Shot` · **Aspect Ratio**: `16:9` · **Duration**: `10s` · **Date**: `2026-12-17` · **Author**: [@Paul_eth01](https://x.com/Paul_eth01/status/2133411872435003903)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-53-creator-focused-multi-shot-audio-extension) · [Original X Post](https://x.com/Paul_eth01/status/2133411872435003903)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-53-creator-focused-multi-shot-audio-extension) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-53-creator-focused-multi-shot-audio-extension) · [Original X Post](https://x.com/Paul_eth01/status/2133411872435003903)
 
 ## Technical Notes
 

@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-04` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Official Launch` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-16` · **Author**: [@alexandr_wang](https://x.com/alexandr_wang/status/2133321672648524212)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-04-generate-extend-edit-with-synchronized-audio) · [Original X Post](https://x.com/alexandr_wang/status/2133321672648524212)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-04-generate-extend-edit-with-synchronized-audio) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-04-generate-extend-edit-with-synchronized-audio) · [Original X Post](https://x.com/alexandr_wang/status/2133321672648524212)
 
 <a href="https://x.com/alexandr_wang/status/2133321672648524212"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-04-alexandr_wang-a7e82e449f3b.webp" alt="Generate, Extend &amp; Edit With Synchronized Audio" width="100%" /></a>
 

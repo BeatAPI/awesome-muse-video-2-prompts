@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-05` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Official Launch` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-16` · **Author**: [@alexandr_wang](https://x.com/alexandr_wang/status/2133327148090085773)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-05-playful-character-motion-launch-teaser) · [Original X Post](https://x.com/alexandr_wang/status/2133327148090085773)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-05-playful-character-motion-launch-teaser) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-05-playful-character-motion-launch-teaser) · [Original X Post](https://x.com/alexandr_wang/status/2133327148090085773)
 
 <a href="https://x.com/alexandr_wang/status/2133327148090085773"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-05-alexandr_wang-005635443729.webp" alt="Playful Character Motion Launch Teaser" width="100%" /></a>
 

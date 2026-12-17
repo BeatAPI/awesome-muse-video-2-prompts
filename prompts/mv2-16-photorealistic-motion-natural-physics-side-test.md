@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-16` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `9:16` · **Duration**: `15s` · **Date**: `2026-12-16` · **Author**: [@sammyXXIV](https://x.com/sammyXXIV/status/2133345767989334227)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-16-photorealistic-motion-natural-physics-side-test) · [Original X Post](https://x.com/sammyXXIV/status/2133345767989334227)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-16-photorealistic-motion-natural-physics-side-test) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-16-photorealistic-motion-natural-physics-side-test) · [Original X Post](https://x.com/sammyXXIV/status/2133345767989334227)
 
 <a href="https://x.com/sammyXXIV/status/2133345767989334227"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-16-sammyxxiv-27efc3b2481b.webp" alt="Photorealistic Motion &amp; Natural Physics Side-Test" width="100%" /></a>
 

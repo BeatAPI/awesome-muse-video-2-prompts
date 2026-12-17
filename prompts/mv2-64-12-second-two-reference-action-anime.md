@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-64` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Product Ad` · **Aspect Ratio**: `16:9` · **Duration**: `12s` · **Date**: `2026-12-17` · **Author**: [@leaf_sanren](https://x.com/leaf_sanren/status/2133507496279195742)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-64-12-second-two-reference-action-anime) · [Original X Post](https://x.com/leaf_sanren/status/2133507496279195742)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-64-12-second-two-reference-action-anime) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-64-12-second-two-reference-action-anime) · [Original X Post](https://x.com/leaf_sanren/status/2133507496279195742)
 
 ## Technical Notes
 

@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-37` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Product Ad` · **Aspect Ratio**: `9:16` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@rjrazzle](https://x.com/rjrazzle/status/2133490892975788260)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-37-vertical-9-16-social-ugc-ad) · [Original X Post](https://x.com/rjrazzle/status/2133490892975788260)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-37-vertical-9-16-social-ugc-ad) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-37-vertical-9-16-social-ugc-ad) · [Original X Post](https://x.com/rjrazzle/status/2133490892975788260)
 
 ## Technical Notes
 

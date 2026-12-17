@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-08` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Image -> Video Workflow` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@U9gjt](https://x.com/U9gjt/status/2133383317089353898)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-08-closed-loop-ai-creative-workflow-analysis) · [Original X Post](https://x.com/U9gjt/status/2133383317089353898)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-08-closed-loop-ai-creative-workflow-analysis) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-08-closed-loop-ai-creative-workflow-analysis) · [Original X Post](https://x.com/U9gjt/status/2133383317089353898)
 
 <a href="https://x.com/U9gjt/status/2133383317089353898"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-08-u9gjt-039699600b2e.webp" alt="Closed-Loop AI Creative Workflow Analysis" width="100%" /></a>
 

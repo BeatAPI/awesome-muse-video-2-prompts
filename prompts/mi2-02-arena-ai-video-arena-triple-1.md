@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-02` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Benchmark Leaderboard` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-16` · **Author**: [@arena](https://x.com/arena/status/2133330905263702017)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-02-arena-ai-video-arena-triple-1) · [Original X Post](https://x.com/arena/status/2133330905263702017)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-02-arena-ai-video-arena-triple-1) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-02-arena-ai-video-arena-triple-1) · [Original X Post](https://x.com/arena/status/2133330905263702017)
 
 <a href="https://x.com/arena/status/2133330905263702017"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-02-arena-ddcca5f59e12.webp" alt="Arena.ai Video Arena Triple #1 Announcement" width="100%" /></a>
 

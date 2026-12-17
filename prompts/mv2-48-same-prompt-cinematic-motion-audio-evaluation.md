@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-48` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `9:16` · **Duration**: `8s` · **Date**: `2026-12-17` · **Author**: [@howparth_](https://x.com/howparth_/status/2133542891146670102)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-48-same-prompt-cinematic-motion-audio-evaluation) · [Original X Post](https://x.com/howparth_/status/2133542891146670102)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-48-same-prompt-cinematic-motion-audio-evaluation) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-48-same-prompt-cinematic-motion-audio-evaluation) · [Original X Post](https://x.com/howparth_/status/2133542891146670102)
 
 ## Technical Notes
 

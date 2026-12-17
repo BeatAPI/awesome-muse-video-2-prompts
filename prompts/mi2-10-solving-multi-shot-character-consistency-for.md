@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-10` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Photo Edit` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@Braintivity_X](https://x.com/Braintivity_X/status/2133549166672458051)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-10-solving-multi-shot-character-consistency-for) · [Original X Post](https://x.com/Braintivity_X/status/2133549166672458051)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-10-solving-multi-shot-character-consistency-for) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-10-solving-multi-shot-character-consistency-for) · [Original X Post](https://x.com/Braintivity_X/status/2133549166672458051)
 
 <a href="https://x.com/Braintivity_X/status/2133549166672458051"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-10-braintivity_x-1d864a1ce53d.webp" alt="Solving Multi-Shot Character Consistency for YouTube" width="100%" /></a>
 

@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-23` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Infographic & Text` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@DavidAmal](https://x.com/DavidAmal/status/2133385969349128559)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-23-arena-ai-7-text-to-image) · [Original X Post](https://x.com/DavidAmal/status/2133385969349128559)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-23-arena-ai-7-text-to-image) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-23-arena-ai-7-text-to-image) · [Original X Post](https://x.com/DavidAmal/status/2133385969349128559)
 
 ## Technical Notes
 

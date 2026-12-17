@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-51` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Character Consistency` · **Aspect Ratio**: `9:16` · **Duration**: `28s` · **Date**: `2026-12-17` · **Author**: [@bilalpn](https://x.com/bilalpn/status/2133393235821425073)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-51-character-sheet-to-full-animated-agent) · [Original X Post](https://x.com/bilalpn/status/2133393235821425073)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-51-character-sheet-to-full-animated-agent) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-51-character-sheet-to-full-animated-agent) · [Original X Post](https://x.com/bilalpn/status/2133393235821425073)
 
 ## Technical Notes
 

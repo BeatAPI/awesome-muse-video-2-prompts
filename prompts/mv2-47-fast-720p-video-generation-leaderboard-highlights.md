@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-47` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `29s` · **Date**: `2026-12-16` · **Author**: [@vishalsingh2972](https://x.com/vishalsingh2972/status/2133336126509453456)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-47-fast-720p-video-generation-leaderboard-highlights) · [Original X Post](https://x.com/vishalsingh2972/status/2133336126509453456)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-47-fast-720p-video-generation-leaderboard-highlights) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-47-fast-720p-video-generation-leaderboard-highlights) · [Original X Post](https://x.com/vishalsingh2972/status/2133336126509453456)
 
 ## Technical Notes
 

@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-14` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Product Ad` · **Aspect Ratio**: `9:16` · **Duration**: `15s` · **Date**: `2026-12-17` · **Author**: [@RonRauwerda](https://x.com/RonRauwerda/status/2133352019281035309)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-14-single-prompt-vertical-ugc-product-commercial) · [Original X Post](https://x.com/RonRauwerda/status/2133352019281035309)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-14-single-prompt-vertical-ugc-product-commercial) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-14-single-prompt-vertical-ugc-product-commercial) · [Original X Post](https://x.com/RonRauwerda/status/2133352019281035309)
 
 <a href="https://x.com/RonRauwerda/status/2133352019281035309"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-14-ronrauwerda-75c7cb844b65.webp" alt="Single-Prompt Vertical UGC Product Commercial" width="100%" /></a>
 

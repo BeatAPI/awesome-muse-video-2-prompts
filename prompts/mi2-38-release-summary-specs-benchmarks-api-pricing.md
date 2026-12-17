@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-38` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Infographic & Text` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@qinmeng827](https://x.com/qinmeng827/status/2133416906832891904)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-38-release-summary-specs-benchmarks-api-pricing) · [Original X Post](https://x.com/qinmeng827/status/2133416906832891904)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-38-release-summary-specs-benchmarks-api-pricing) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-38-release-summary-specs-benchmarks-api-pricing) · [Original X Post](https://x.com/qinmeng827/status/2133416906832891904)
 
 ## Technical Notes
 

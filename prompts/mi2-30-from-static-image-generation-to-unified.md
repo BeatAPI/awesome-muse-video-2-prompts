@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-30` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Character Consistency` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@zabracloud](https://x.com/zabracloud/status/2133472737696026747)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-30-from-static-image-generation-to-unified) · [Original X Post](https://x.com/zabracloud/status/2133472737696026747)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-30-from-static-image-generation-to-unified) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-30-from-static-image-generation-to-unified) · [Original X Post](https://x.com/zabracloud/status/2133472737696026747)
 
 ## Technical Notes
 

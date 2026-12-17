@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-46` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `10s` · **Date**: `2026-12-17` · **Author**: [@aikokuyamatomin](https://x.com/aikokuyamatomin/status/2133481307997118944)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-46-car-interior-realism-comedic-motion-test) · [Original X Post](https://x.com/aikokuyamatomin/status/2133481307997118944)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-46-car-interior-realism-comedic-motion-test) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-46-car-interior-realism-comedic-motion-test) · [Original X Post](https://x.com/aikokuyamatomin/status/2133481307997118944)
 
 ## Technical Notes
 

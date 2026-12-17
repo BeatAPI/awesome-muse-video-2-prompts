@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-06` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Photorealism` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@hinakelos](https://x.com/hinakelos/status/2133543703654625528)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-06-warm-photorealistic-character-portrait-generation) · [Original X Post](https://x.com/hinakelos/status/2133543703654625528)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-06-warm-photorealistic-character-portrait-generation) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-06-warm-photorealistic-character-portrait-generation) · [Original X Post](https://x.com/hinakelos/status/2133543703654625528)
 
 <a href="https://x.com/hinakelos/status/2133543703654625528"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-06-hinakelos-4b6e6bf354af.webp" alt="Warm Photorealistic Character Portrait Generation" width="100%" /></a>
 

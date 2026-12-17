@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-56` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `5s` · **Date**: `2026-12-17` · **Author**: [@Szaonly666](https://x.com/Szaonly666/status/2133354396323029212)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-56-first-impression-of-world-1-video) · [Original X Post](https://x.com/Szaonly666/status/2133354396323029212)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-56-first-impression-of-world-1-video) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-56-first-impression-of-world-1-video) · [Original X Post](https://x.com/Szaonly666/status/2133354396323029212)
 
 ## Technical Notes
 

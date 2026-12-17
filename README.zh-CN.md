@@ -1,8 +1,8 @@
-<p align="center"><a href="https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-hero"><img src="./assets/readme-hero.webp" alt="Awesome Muse Video 2 and Muse Image 2 Prompts" width="100%" /></a></p>
+<p align="center"><a href="https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-hero"><img src="./assets/readme-hero.webp" alt="Awesome Muse Video 2 and Muse Image 2 Prompts" width="100%" /></a></p>
 
 # Awesome Muse Video 2 & Muse Image 2 Prompts（中文版）
 
-> **[Muse Video 2 文档](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-video-docs) · [Muse Image 2 文档](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-image-docs) · [价格表（$0.01/秒 · $0.008/张）](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-pricing) · [API 文档](https://beatapi.io/docs?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-docs) · [获取 API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-dashboard)**
+> **[Muse Video 2 API](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-video-api) · [Muse Image 2 API](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-image-api) · [Muse Video 2 文档](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-video-docs) · [Muse Image 2 文档](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-image-docs) · [价格表（$0.01/秒 · $0.008/张）](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-pricing) · [API 文档](https://beatapi.io/docs?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-docs) · [获取 API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-dashboard)**
 
 [English](./README.md)
 
@@ -429,6 +429,8 @@
 
 ## BeatAPI 官方资源与 5 仓开发生态
 
+- **[Muse Video 2 API 官网商业页](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-video-api)**
+- **[Muse Image 2 API 官网商业页](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-image-api)**
 - [Muse Video 2 API 文档](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-video-docs)
 - [Muse Image 2 API 文档](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-image-docs)
 - [BeatAPI 实时价格表](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-pricing)

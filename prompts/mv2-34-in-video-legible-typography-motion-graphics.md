@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-34` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Physics & VFX` · **Aspect Ratio**: `16:9` · **Duration**: `15s` · **Date**: `2026-12-16` · **Author**: [@TomLikesRobots](https://x.com/TomLikesRobots/status/2133331937053835608)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-34-in-video-legible-typography-motion-graphics) · [Original X Post](https://x.com/TomLikesRobots/status/2133331937053835608)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-34-in-video-legible-typography-motion-graphics) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-34-in-video-legible-typography-motion-graphics) · [Original X Post](https://x.com/TomLikesRobots/status/2133331937053835608)
 
 ## Technical Notes
 

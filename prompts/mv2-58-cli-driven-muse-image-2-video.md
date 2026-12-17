@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-58` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `4:3` · **Duration**: `10s` · **Date**: `2026-12-17` · **Author**: [@Awed_Urshy](https://x.com/Awed_Urshy/status/2133389387249627265)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-58-cli-driven-muse-image-2-video) · [Original X Post](https://x.com/Awed_Urshy/status/2133389387249627265)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-58-cli-driven-muse-image-2-video) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-58-cli-driven-muse-image-2-video) · [Original X Post](https://x.com/Awed_Urshy/status/2133389387249627265)
 
 ## Technical Notes
 

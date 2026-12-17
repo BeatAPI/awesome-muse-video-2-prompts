@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-28` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Product Ad` · **Aspect Ratio**: `16:9` · **Duration**: `22s` · **Date**: `2026-12-17` · **Author**: [@techhalla](https://x.com/techhalla/status/2133522947214041441)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-28-natural-language-video-editing-scene-preservation) · [Original X Post](https://x.com/techhalla/status/2133522947214041441)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-28-natural-language-video-editing-scene-preservation) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-28-natural-language-video-editing-scene-preservation) · [Original X Post](https://x.com/techhalla/status/2133522947214041441)
 
 <a href="https://x.com/techhalla/status/2133522947214041441"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-28-techhalla-19990bde8e87.webp" alt="Natural-Language Video Editing &amp; Scene Preservation" width="100%" /></a>
 

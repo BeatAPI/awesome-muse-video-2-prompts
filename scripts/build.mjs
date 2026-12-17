@@ -13,6 +13,8 @@ const IMAGE_RATIOS = new Set(['auto', '1:1', '16:9', '9:16', '4:3', '3:4']);
 const VALID_TIERS = new Set(['featured-visual', 'chart-or-duplicate', 'text-indexed']);
 
 const OFFICIAL_LINKS = [
+  ['video-api', 'Muse Video 2 API', 'Muse Video 2 API', 'https://beatapi.io/muse-video-2-api'],
+  ['image-api', 'Muse Image 2 API', 'Muse Image 2 API', 'https://beatapi.io/muse-image-2-api'],
   ['video-docs', 'Muse Video 2 Docs', 'Muse Video 2 文档', 'https://docs.beatapi.io/api-reference/video-api/muse-video-2'],
   ['image-docs', 'Muse Image 2 Docs', 'Muse Image 2 文档', 'https://docs.beatapi.io/api-reference/image-api/muse-image-2'],
   ['pricing', 'Pricing ($0.01/s & $0.008/img)', '价格表（$0.01/秒 · $0.008/张）', 'https://beatapi.io/pricing'],
@@ -207,6 +209,9 @@ function renderDetailPage(item) {
     ? 'https://api.beatapi.io/v1/videos/tasks'
     : 'https://api.beatapi.io/v1/images/tasks';
   const modelId = isVideo ? 'muse-video-2' : 'muse-image-2';
+  const productUrl = isVideo
+    ? 'https://beatapi.io/muse-video-2-api'
+    : 'https://beatapi.io/muse-image-2-api';
   const docsUrl = isVideo
     ? 'https://docs.beatapi.io/api-reference/video-api/muse-video-2'
     : 'https://docs.beatapi.io/api-reference/image-api/muse-image-2';
@@ -236,7 +241,7 @@ function renderDetailPage(item) {
     '',
     `> **ID**: \`${item.id}\` · **Model**: \`${item.modelTag}\` (\`${modelId}\`) · **Category**: \`${item.category}\` · **Aspect Ratio**: \`${item.aspectRatio}\`${item.duration ? ` · **Duration**: \`${item.duration}\`` : ''} · **Date**: \`${item.sourceDateUtc}\` · **Author**: [${item.author}](${item.source.url})`,
     '',
-    `[Back to Gallery](../README.md) · [Run on BeatAPI (${isVideo ? '$0.01/s' : '$0.008/img'})](${tracked(docsUrl, `detail-${item.slug}`)}) · [Original X Post](${item.source.url})`,
+    `[Back to Gallery](../README.md) · [Run on BeatAPI (${isVideo ? '$0.01/s' : '$0.008/img'})](${tracked(productUrl, `detail-${item.slug}`)}) · [API Docs](${tracked(docsUrl, `detail-docs-${item.slug}`)}) · [Original X Post](${item.source.url})`,
     '',
   ];
 
@@ -293,7 +298,7 @@ function renderDetailPage(item) {
 function renderReadme({ lang, intro, cases }) {
   const zh = lang === 'zh';
   const heroUrl = tracked(
-    'https://docs.beatapi.io/api-reference/video-api/muse-video-2',
+    'https://beatapi.io/muse-video-2-api',
     `${lang}-hero`,
   );
   const nav = OFFICIAL_LINKS.map(
@@ -359,6 +364,8 @@ function renderReadme({ lang, intro, cases }) {
     '<a name="beatapi-official-resources"></a>',
     zh ? '## BeatAPI 官方资源与 5 仓开发生态' : '## BeatAPI Official Resources & 5-Repo Ecosystem',
     [
+      `- **[${zh ? 'Muse Video 2 API 官网商业页' : 'Muse Video 2 API (Main Page)'}](${tracked('https://beatapi.io/muse-video-2-api', `${lang}-footer-video-api`)})**`,
+      `- **[${zh ? 'Muse Image 2 API 官网商业页' : 'Muse Image 2 API (Main Page)'}](${tracked('https://beatapi.io/muse-image-2-api', `${lang}-footer-image-api`)})**`,
       `- [${zh ? 'Muse Video 2 API 文档' : 'Muse Video 2 API Reference'}](${tracked('https://docs.beatapi.io/api-reference/video-api/muse-video-2', `${lang}-footer-video-docs`)})`,
       `- [${zh ? 'Muse Image 2 API 文档' : 'Muse Image 2 API Reference'}](${tracked('https://docs.beatapi.io/api-reference/image-api/muse-image-2', `${lang}-footer-image-docs`)})`,
       `- [${zh ? 'BeatAPI 实时价格表' : 'BeatAPI Live Pricing'}](${tracked('https://beatapi.io/pricing', `${lang}-footer-pricing`)})`,

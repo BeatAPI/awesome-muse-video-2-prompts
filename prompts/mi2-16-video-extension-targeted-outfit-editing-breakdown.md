@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-16` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Infographic & Text` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@CrisSL0617](https://x.com/CrisSL0617/status/2133554484886265994)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-16-video-extension-targeted-outfit-editing-breakdown) · [Original X Post](https://x.com/CrisSL0617/status/2133554484886265994)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-16-video-extension-targeted-outfit-editing-breakdown) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-16-video-extension-targeted-outfit-editing-breakdown) · [Original X Post](https://x.com/CrisSL0617/status/2133554484886265994)
 
 <a href="https://x.com/CrisSL0617/status/2133554484886265994"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-16-crissl0617-f4d716273e20.webp" alt="Video Extension &amp; Targeted Outfit Editing Breakdown" width="100%" /></a>
 

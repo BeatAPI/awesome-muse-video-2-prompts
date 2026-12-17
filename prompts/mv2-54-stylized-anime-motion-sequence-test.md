@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-54` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Anime & Stylized` · **Aspect Ratio**: `9:16` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@JakerJoe1](https://x.com/JakerJoe1/status/2133442402027205011)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-54-stylized-anime-motion-sequence-test) · [Original X Post](https://x.com/JakerJoe1/status/2133442402027205011)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-54-stylized-anime-motion-sequence-test) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-54-stylized-anime-motion-sequence-test) · [Original X Post](https://x.com/JakerJoe1/status/2133442402027205011)
 
 ## Technical Notes
 

@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-33` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Infographic & Text` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@Als3ditec](https://x.com/Als3ditec/status/2133458422544691363)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-33-arabic-infographic-layout-generated-inside-chat) · [Original X Post](https://x.com/Als3ditec/status/2133458422544691363)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-33-arabic-infographic-layout-generated-inside-chat) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-33-arabic-infographic-layout-generated-inside-chat) · [Original X Post](https://x.com/Als3ditec/status/2133458422544691363)
 
 ## Technical Notes
 

@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-09` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@gokayfem](https://x.com/gokayfem/status/2133376479631143158)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-09-hyper-real-handheld-street-clip-with) · [Original X Post](https://x.com/gokayfem/status/2133376479631143158)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-09-hyper-real-handheld-street-clip-with) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-09-hyper-real-handheld-street-clip-with) · [Original X Post](https://x.com/gokayfem/status/2133376479631143158)
 
 <a href="https://x.com/gokayfem/status/2133376479631143158"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-09-gokayfem-ba16ffc93ae6.webp" alt="Hyper-Real Handheld Street Clip With Native Audio" width="100%" /></a>
 

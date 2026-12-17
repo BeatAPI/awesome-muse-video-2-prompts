@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-06` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Official Launch` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-16` · **Author**: [@AIatMeta](https://x.com/AIatMeta/status/2133323393197887676)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-06-end-to-end-creative-film-workflow) · [Original X Post](https://x.com/AIatMeta/status/2133323393197887676)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-06-end-to-end-creative-film-workflow) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-06-end-to-end-creative-film-workflow) · [Original X Post](https://x.com/AIatMeta/status/2133323393197887676)
 
 <a href="https://x.com/AIatMeta/status/2133323393197887676"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-06-aiatmeta-005635443729.webp" alt="End-to-End Creative Film Workflow Showcase" width="100%" /></a>
 

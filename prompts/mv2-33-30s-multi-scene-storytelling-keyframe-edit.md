@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-33` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Product Ad` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@29meat_ai](https://x.com/29meat_ai/status/2133374366352363813)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-33-30s-multi-scene-storytelling-keyframe-edit) · [Original X Post](https://x.com/29meat_ai/status/2133374366352363813)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-33-30s-multi-scene-storytelling-keyframe-edit) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-33-30s-multi-scene-storytelling-keyframe-edit) · [Original X Post](https://x.com/29meat_ai/status/2133374366352363813)
 
 ## Technical Notes
 

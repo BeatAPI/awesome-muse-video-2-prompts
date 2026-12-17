@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-60` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `4:3` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@VraserX](https://x.com/VraserX/status/2133449968270630930)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-60-low-cost-high-quality-720p-cinematic) · [Original X Post](https://x.com/VraserX/status/2133449968270630930)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-60-low-cost-high-quality-720p-cinematic) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-60-low-cost-high-quality-720p-cinematic) · [Original X Post](https://x.com/VraserX/status/2133449968270630930)
 
 ## Technical Notes
 

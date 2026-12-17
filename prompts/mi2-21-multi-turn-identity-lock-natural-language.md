@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-21` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Image -> Video Workflow` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@Node_Park](https://x.com/Node_Park/status/2133356770060034391)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-21-multi-turn-identity-lock-natural-language) · [Original X Post](https://x.com/Node_Park/status/2133356770060034391)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-21-multi-turn-identity-lock-natural-language) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-21-multi-turn-identity-lock-natural-language) · [Original X Post](https://x.com/Node_Park/status/2133356770060034391)
 
 ## Technical Notes
 

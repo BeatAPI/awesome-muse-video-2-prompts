@@ -2,7 +2,7 @@
 
 > **ID**: `mi2-24` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Character Consistency` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@c4chaos](https://x.com/c4chaos/status/2133459952626975141)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-24-stylized-character-consistency-benchmark-pass) · [Original X Post](https://x.com/c4chaos/status/2133459952626975141)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-24-stylized-character-consistency-benchmark-pass) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-24-stylized-character-consistency-benchmark-pass) · [Original X Post](https://x.com/c4chaos/status/2133459952626975141)
 
 ## Technical Notes
 

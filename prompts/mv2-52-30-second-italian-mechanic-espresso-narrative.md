@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-52` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Multi-Shot` · **Aspect Ratio**: `9:16` · **Duration**: `30s` · **Date**: `2026-12-16` · **Author**: [@raffaeleacanf85](https://x.com/raffaeleacanf85/status/2133342790343872524)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-52-30-second-italian-mechanic-espresso-narrative) · [Original X Post](https://x.com/raffaeleacanf85/status/2133342790343872524)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-52-30-second-italian-mechanic-espresso-narrative) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-52-30-second-italian-mechanic-espresso-narrative) · [Original X Post](https://x.com/raffaeleacanf85/status/2133342790343872524)
 
 ## Technical Notes
 
