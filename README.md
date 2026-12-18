@@ -2,7 +2,7 @@
 
 # Awesome Muse Video 2 & Muse Image 2 Prompts
 
-> **[Muse Video 2 API](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-video-api) · [Muse Image 2 API](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-image-api) · [Muse Video 2 Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-video-docs) · [Muse Image 2 Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-image-docs) · [Pricing ($0.01/s & $0.008/img)](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-pricing) · [API Docs](https://beatapi.io/docs?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-docs) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-dashboard)**
+> **[Muse Video 2 API](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-video-api) · [Muse Image 2 API](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-image-api) · [Muse Video 2 Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-video-docs) · [Muse Image 2 Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-image-docs) · [Pricing ($0.01/s & $0.008/img)](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-pricing) · [API Docs](https://beatapi.io/docs?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-docs) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-dashboard) · [RapidAPI](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)**
 
 [简体中文](./README.zh-CN.md)
 
@@ -442,3 +442,9 @@ Cataloging **108** verified X creator sightings (**70** Muse Video 2 + **38** Mu
 - [`BeatAPI/muse-video-2-mcp`](https://github.com/BeatAPI/muse-video-2-mcp) — MCP server for AI coding & creative agents
 - [`BeatAPI/n8n-nodes-muse-video-2`](https://github.com/BeatAPI/n8n-nodes-muse-video-2) — n8n community node & workflow templates
 - [`BeatAPI/comfyui-muse-video-2`](https://github.com/BeatAPI/comfyui-muse-video-2) — ComfyUI custom nodes for Image 2 -> Video 2
+
+## Also Available On
+
+[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)
+
+- **RapidAPI Hub:** [Muse Video 2 & Muse Image 2 API on RapidAPI](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi) — official BeatAPI access channel on RapidAPI Hub
