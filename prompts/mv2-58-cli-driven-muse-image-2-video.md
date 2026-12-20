@@ -4,6 +4,8 @@
 
 [Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-58-cli-driven-muse-image-2-video) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-58-cli-driven-muse-image-2-video) · [Original X Post](https://x.com/Awed_Urshy/status/2133389387249627265)
 
+<a href="https://x.com/Awed_Urshy/status/2133389387249627265"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-58-awed_urshy-aec34d8265c3.webp" alt="CLI-Driven Muse Image 2 &amp; Video 2 Pipeline Test" width="100%" /></a>
+
 ## Technical Notes
 
 Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (4:3, 10s) with native synced audio for $0.10 (vs $0.80 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.

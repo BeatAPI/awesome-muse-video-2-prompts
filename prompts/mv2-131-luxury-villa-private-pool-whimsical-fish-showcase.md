@@ -1,0 +1,43 @@
+# Luxury Villa & Private Pool Whimsical Fish Showcase (22s)
+
+> **ID**: `mv2-131` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `22s` · **Date**: `2026-12-19` · **Author**: [@Xiemaimai610](https://x.com/Xiemaimai610/status/2134292732034388184)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-131-luxury-villa-private-pool-whimsical-fish-showcase) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-131-luxury-villa-private-pool-whimsical-fish-showcase) · [Original X Post](https://x.com/Xiemaimai610/status/2134292732034388184)
+
+<a href="https://x.com/Xiemaimai610/status/2134292732034388184"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-131-xiemaimai610-fcb35e98c905.webp" alt="Luxury Villa &amp; Private Pool Whimsical Fish Showcase (22s)" width="100%" /></a>
+
+## Technical Notes
+
+Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 22s) with native synced audio for $0.22 (vs $1.76 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Cinematic 22s 16:9 720p sequence inspired by 'Luxury Villa & Private Pool Whimsical Fish Showcase (22s)': 22-second widescreen whimsical photorealistic scene of a plump fish gliding happily through a sunlit luxury resort pool beside a marble villa with realistic water caustics and splash audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
+~~~~
+
+## Source Post Context
+
+> 给大肥鱼安排了顶级豪华别墅、私人泳池和奢华庭院。 别人养鱼是鱼缸，我直接让它住上了豪宅，鱼生巅峰！😂 🎬 本次生成参数 模型：Muse Video 2 分辨率：720P（1280×720） 视频时长：22秒 这次主要测试新模型的场景构建、画面细节和动态表现。 AI 视频又进步了，连鱼都开始住豪宅了！🤣
+
+— [谢麦麦 (@Xiemaimai610) on X](https://x.com/Xiemaimai610/status/2134292732034388184), 2026-12-19
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Cinematic 22s 16:9 720p sequence inspired by '"'"'Luxury Villa & Private Pool Whimsical Fish Showcase (22s)'"'"': 22-second widescreen whimsical photorealistic scene of a plump fish gliding happily through a sunlit luxury resort pool beside a marble villa with realistic water caustics and splash audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.",
+  "duration": 22,
+  "aspect_ratio": "16:9"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

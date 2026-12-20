@@ -4,6 +4,8 @@
 
 [Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-29-stylized-illustration-polish-color-harmony-test) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-29-stylized-illustration-polish-color-harmony-test) · [Original X Post](https://x.com/AI_Akari_AI/status/2133488127935426813)
 
+<a href="https://x.com/AI_Akari_AI/status/2133488127935426813"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-29-ai_akari_ai-6c59ca1dd3c6.webp" alt="Stylized Illustration Polish &amp; Color Harmony Test" width="100%" /></a>
+
 ## Technical Notes
 
 Verified X sighting (2026-12-17, category: Stylized Art). Reproducible on BeatAPI `muse-image-2` (16:9) at $0.008/image flat across all aspect ratios (20% off Meta official $0.01/image). Pass 1-10 reference URLs via `images` for multi-turn editing at $0 surcharge.

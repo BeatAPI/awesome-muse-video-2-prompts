@@ -1,0 +1,43 @@
+# Nostalgic Childhood Car-Ride Pretending-to-Sleep Short (4:3)
+
+> **ID**: `mv2-141` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `4:3` · **Duration**: `16s` · **Date**: `2026-12-19` · **Author**: [@harslan_ai](https://x.com/harslan_ai/status/2134365861750157461)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-141-nostalgic-childhood-car-ride-pretending-to-sleep) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-141-nostalgic-childhood-car-ride-pretending-to-sleep) · [Original X Post](https://x.com/harslan_ai/status/2134365861750157461)
+
+<a href="https://x.com/harslan_ai/status/2134365861750157461"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-141-harslan_ai-1e82ac60f778.webp" alt="Nostalgic Childhood Car-Ride Pretending-to-Sleep Short (4:3)" width="100%" /></a>
+
+## Technical Notes
+
+Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (4:3, 16s) with native synced audio for $0.16 (vs $1.28 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Cinematic 16s 4:3 720p sequence inspired by 'Nostalgic Childhood Car-Ride Pretending-to-Sleep Short (4:3)': 16-second warm 4:3 nostalgic night scene of a child pretending to be asleep in a parent's arms after a family visit, with soft streetlight glow and quiet evening ambience. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
+~~~~
+
+## Source Post Context
+
+> @ozansihay Ozan hocam, seninkini izleyince aklıma misafirlik dönüşleri geldi. Babamız bizi kucağında taşısın diye uyur numarası yapardık ya 😊 Ben de Muse Video 2’yle bunu denedim.
+
+— [Hasan Arslan (@harslan_ai) on X](https://x.com/harslan_ai/status/2134365861750157461), 2026-12-19
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Cinematic 16s 4:3 720p sequence inspired by '"'"'Nostalgic Childhood Car-Ride Pretending-to-Sleep Short (4:3)'"'"': 16-second warm 4:3 nostalgic night scene of a child pretending to be asleep in a parent'"'"'s arms after a family visit, with soft streetlight glow and quiet evening ambience. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.",
+  "duration": 16,
+  "aspect_ratio": "4:3"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

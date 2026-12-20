@@ -4,6 +4,8 @@
 
 [Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-37-photorealism-prompt-adherence-blind-evaluation) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-37-photorealism-prompt-adherence-blind-evaluation) · [Original X Post](https://x.com/ImageGardener/status/2133468912540954726)
 
+<a href="https://x.com/ImageGardener/status/2133468912540954726"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-37-imagegardener-0fe978948867.webp" alt="Photorealism &amp; Prompt Adherence Blind Evaluation" width="100%" /></a>
+
 ## Technical Notes
 
 Verified X sighting (2026-12-17, category: Photorealism). Reproducible on BeatAPI `muse-image-2` (16:9) at $0.008/image flat across all aspect ratios (20% off Meta official $0.01/image). Pass 1-10 reference URLs via `images` for multi-turn editing at $0 surcharge.

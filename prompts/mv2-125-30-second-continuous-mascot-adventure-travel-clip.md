@@ -1,0 +1,43 @@
+# 30-Second Continuous Mascot Adventure Travel Clip
+
+> **ID**: `mv2-125` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `9:16` · **Duration**: `30s` · **Date**: `2026-12-19` · **Author**: [@Naittt](https://x.com/Naittt/status/2134337993175666767)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-125-30-second-continuous-mascot-adventure-travel-clip) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-125-30-second-continuous-mascot-adventure-travel-clip) · [Original X Post](https://x.com/Naittt/status/2134337993175666767)
+
+<a href="https://x.com/Naittt/status/2134337993175666767"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-125-naittt-12f001dd5e64.webp" alt="30-Second Continuous Mascot Adventure Travel Clip" width="100%" /></a>
+
+## Technical Notes
+
+Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (9:16, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Cinematic 30s 9:16 720p sequence inspired by '30-Second Continuous Mascot Adventure Travel Clip': 30-second vertical travel vignette following an adorable mascot character exploring scenic stops with buoyant camera movement and cheerful ambient audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
+~~~~
+
+## Source Post Context
+
+> muse,where to next? 来自muse video 2 一口气生成30秒完整视频 Jolly太可爱了😻
+
+— [Nait (@Naittt) on X](https://x.com/Naittt/status/2134337993175666767), 2026-12-19
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Cinematic 30s 9:16 720p sequence inspired by '"'"'30-Second Continuous Mascot Adventure Travel Clip'"'"': 30-second vertical travel vignette following an adorable mascot character exploring scenic stops with buoyant camera movement and cheerful ambient audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.",
+  "duration": 30,
+  "aspect_ratio": "9:16"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

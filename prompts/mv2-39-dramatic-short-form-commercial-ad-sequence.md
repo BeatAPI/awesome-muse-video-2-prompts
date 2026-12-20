@@ -4,6 +4,8 @@
 
 [Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-39-dramatic-short-form-commercial-ad-sequence) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-39-dramatic-short-form-commercial-ad-sequence) · [Original X Post](https://x.com/RonRauwerda/status/2133502541497520191)
 
+<a href="https://x.com/RonRauwerda/status/2133502541497520191"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-39-ronrauwerda-4ff013df4364.webp" alt="Dramatic Short-Form Commercial Ad Sequence" width="100%" /></a>
+
 ## Technical Notes
 
 Verified X sighting (2026-12-17, category: Product Ad). Reproducible on BeatAPI `muse-video-2` at 720p (9:16, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.

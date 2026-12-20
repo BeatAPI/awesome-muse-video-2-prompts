@@ -4,6 +4,8 @@
 
 [Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-33-arabic-infographic-layout-generated-inside-chat) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-33-arabic-infographic-layout-generated-inside-chat) · [Original X Post](https://x.com/Als3ditec/status/2133458422544691363)
 
+<a href="https://x.com/Als3ditec/status/2133458422544691363"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-33-als3ditec-f442bf49befd.webp" alt="Arabic Infographic Layout Generated Inside Chat" width="100%" /></a>
+
 ## Technical Notes
 
 Verified X sighting (2026-12-17, category: Infographic & Text). Reproducible on BeatAPI `muse-image-2` (16:9) at $0.008/image flat across all aspect ratios (20% off Meta official $0.01/image). Pass 1-10 reference URLs via `images` for multi-turn editing at $0 surcharge.

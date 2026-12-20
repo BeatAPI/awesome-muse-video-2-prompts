@@ -1,0 +1,43 @@
+# Conversational Prompt-to-Meme Fast Generation Demo
+
+> **ID**: `mv2-77` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `5s` · **Date**: `2026-12-17` · **Author**: [@Preda2005](https://x.com/Preda2005/status/2133498687414223197)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-77-conversational-prompt-to-meme-fast-generation-demo) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-77-conversational-prompt-to-meme-fast-generation-demo) · [Original X Post](https://x.com/Preda2005/status/2133498687414223197)
+
+<a href="https://x.com/Preda2005/status/2133498687414223197"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-77-preda2005-007c42592fff.webp" alt="Conversational Prompt-to-Meme Fast Generation Demo" width="100%" /></a>
+
+## Technical Notes
+
+Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 5s) with native synced audio for $0.05 (vs $0.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Cinematic 5s 16:9 720p sequence inspired by 'Conversational Prompt-to-Meme Fast Generation Demo': playful high-energy comedic short clip generated from a simple conversational idea with expressive facial reactions and punchy synced audio effects. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
+~~~~
+
+## Source Post Context
+
+> Soraが登場した頃の、あのミーム祭りを覚えてる？😂 今度はMetaのMuse Video 2がリングに参戦。🥊 複雑なプロンプトは不要。 思いついたネタをそのまま話すだけで、このクオリティ。 これ、世界最速のミーム製造機かもしれない。🔥
+
+— [Marcio Lima 利真 マルシオ 💎 (@Preda2005) on X](https://x.com/Preda2005/status/2133498687414223197), 2026-12-17
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Cinematic 5s 16:9 720p sequence inspired by '"'"'Conversational Prompt-to-Meme Fast Generation Demo'"'"': playful high-energy comedic short clip generated from a simple conversational idea with expressive facial reactions and punchy synced audio effects. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.",
+  "duration": 5,
+  "aspect_ratio": "16:9"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

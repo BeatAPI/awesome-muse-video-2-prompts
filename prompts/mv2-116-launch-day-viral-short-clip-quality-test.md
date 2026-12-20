@@ -1,0 +1,43 @@
+# Launch Day Viral Short Clip Quality Test (10s)
+
+> **ID**: `mv2-116` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `10s` · **Date**: `2026-12-16` · **Author**: [@thesoragirls](https://x.com/thesoragirls/status/2133323120572588151)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-116-launch-day-viral-short-clip-quality-test) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-116-launch-day-viral-short-clip-quality-test) · [Original X Post](https://x.com/thesoragirls/status/2133323120572588151)
+
+<a href="https://x.com/thesoragirls/status/2133323120572588151"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-116-thesoragirls-cf87d08ea769.webp" alt="Launch Day Viral Short Clip Quality Test (10s)" width="100%" /></a>
+
+## Technical Notes
+
+Verified X sighting (2026-12-16, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 10s) with native synced audio for $0.10 (vs $0.80 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
+
+## Reproducible Prompt
+
+~~~~text
+Cinematic 10s 16:9 720p sequence inspired by 'Launch Day Viral Short Clip Quality Test (10s)': crisp 10-second widescreen lifestyle showcase with vibrant natural lighting, smooth camera tracking, and clean ambient sound. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
+~~~~
+
+## Source Post Context
+
+> Muse Video 2 just dropped. My most viral video on X so far was made with Muse 1. Can’t wait to see what this one does 🚀
+
+— [X Girls (@thesoragirls) on X](https://x.com/thesoragirls/status/2133323120572588151), 2026-12-16
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Cinematic 10s 16:9 720p sequence inspired by '"'"'Launch Day Viral Short Clip Quality Test (10s)'"'"': crisp 10-second widescreen lifestyle showcase with vibrant natural lighting, smooth camera tracking, and clean ambient sound. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.",
+  "duration": 10,
+  "aspect_ratio": "16:9"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

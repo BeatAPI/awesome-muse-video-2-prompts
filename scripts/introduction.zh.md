@@ -1,6 +1,6 @@
 **实战视频讲解（YouTube）：** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [Muse Image 2 API：$0.008 价格、文字渲染与 10 图编辑实测](https://www.youtube.com/watch?v=APan4yUcGqQ)（`00:00` 原生音频实测 · `00:35` Image 2 提示词 · `01:12` `reference_images` JSON · `03:00` 价格与重试）
 
-面向 **Meta Muse Video 2**（`muse-video-2`）与 **Meta Muse Image 2**（`muse-image-2`）的开源提示词与实战案例画廊，全量收录 **108 条经核验的 X 精选公开帖子与改编提示词**（70 条视频 + 38 条图片），全部保留原作者署名并可直接通过 **BeatAPI** 一键复现。
+面向 **Meta Muse Video 2**（`muse-video-2`）与 **Meta Muse Image 2**（`muse-image-2`）的开源提示词与实战案例画廊，全量收录 **234 条经核验的 X 精选公开帖子与改编提示词**（142 条视频 + 92 条图片，全量永久 R2 WebP 托管），全部保留原作者署名并可直接通过 **BeatAPI** 一键复现。
 
 ## 公开独立盲测榜首成绩（2026 年 12 月发布窗口实测）
 
@@ -31,7 +31,7 @@
 
 | 仓库 | 定位 |
 | --- | --- |
-| [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) | 本仓 — 108 条 X 精选公开帖子与改编提示词、R2 高清视觉墙与即拷即用 cURL 详情页 |
+| [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) | 本仓 — 234 条 X 精选公开帖子与改编提示词、永久 R2 高清视觉墙与即拷即用 cURL 详情页 |
 | [`BeatAPI/muse-video-2-api`](https://github.com/BeatAPI/muse-video-2-api) | 生产级 API 起步包（Python / Node.js / TypeScript / cURL） |
 | [`BeatAPI/muse-video-2-mcp`](https://github.com/BeatAPI/muse-video-2-mcp) | 面向 AI 编程与创意 Agent 的 MCP Server |
 | [`BeatAPI/n8n-nodes-muse-video-2`](https://github.com/BeatAPI/n8n-nodes-muse-video-2) | n8n 自动化视频/生图节点与工作流模板 |

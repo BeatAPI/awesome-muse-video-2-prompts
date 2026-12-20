@@ -4,6 +4,8 @@
 
 [Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-66-30-second-plush-hero-desert-raiders) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-66-30-second-plush-hero-desert-raiders) · [Original X Post](https://x.com/quicknews_hu/status/2133519864589394109)
 
+<a href="https://x.com/quicknews_hu/status/2133519864589394109"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-66-quicknews_hu-f7a6ed0add5f.webp" alt="30-Second Plush Hero Desert Raiders Mini-Adventure" width="100%" /></a>
+
 ## Technical Notes
 
 Verified X sighting (2026-12-17, category: Multi-Shot). Reproducible on BeatAPI `muse-video-2` at 720p (9:16, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.

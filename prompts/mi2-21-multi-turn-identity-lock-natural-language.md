@@ -4,6 +4,8 @@
 
 [Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-21-multi-turn-identity-lock-natural-language) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-21-multi-turn-identity-lock-natural-language) · [Original X Post](https://x.com/Node_Park/status/2133356770060034391)
 
+<a href="https://x.com/Node_Park/status/2133356770060034391"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-21-node_park-c7c05a3fb006.webp" alt="Multi-Turn Identity Lock &amp; Natural-Language Edit Overview" width="100%" /></a>
+
 ## Technical Notes
 
 Verified X sighting (2026-12-17, category: Image -> Video Workflow). Reproducible on BeatAPI `muse-image-2` (16:9) at $0.008/image flat across all aspect ratios (20% off Meta official $0.01/image). Pass 1-10 reference URLs via `images` for multi-turn editing at $0 surcharge.

@@ -4,6 +4,8 @@
 
 [Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-57-early-access-commercial-brand-film-partnership) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-57-early-access-commercial-brand-film-partnership) · [Original X Post](https://x.com/WorldEverett/status/2133326526158405841)
 
+<a href="https://x.com/WorldEverett/status/2133326526158405841"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-57-worldeverett-04dbcb5e43b5.webp" alt="Early-Access Commercial Brand Film Partnership Demo" width="100%" /></a>
+
 ## Technical Notes
 
 Verified X sighting (2026-12-16, category: Product Ad). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 10s) with native synced audio for $0.10 (vs $0.80 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.

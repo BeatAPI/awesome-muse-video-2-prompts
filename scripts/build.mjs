@@ -23,12 +23,38 @@ const OFFICIAL_LINKS = [
 ];
 
 const ECOSYSTEM_REPOS = [
-  ['BeatAPI/awesome-muse-video-2-prompts', 'https://github.com/BeatAPI/awesome-muse-video-2-prompts', '108 X cases, visual gallery & cURL recipes', '108 条 X 案例、视觉画廊与 cURL 详情页'],
+  ['BeatAPI/awesome-muse-video-2-prompts', 'https://github.com/BeatAPI/awesome-muse-video-2-prompts', '234 X cases, permanent R2 visual gallery & cURL recipes', '234 条 X 案例、永久 R2 视觉画廊与 cURL 详情页'],
   ['BeatAPI/muse-video-2-api', 'https://github.com/BeatAPI/muse-video-2-api', 'Python, Node.js, TypeScript & cURL starter kit', 'Python / Node.js / TypeScript / cURL 起步包'],
   ['BeatAPI/muse-video-2-mcp', 'https://github.com/BeatAPI/muse-video-2-mcp', 'MCP server for AI coding & creative agents', '面向 AI Agent 的 MCP Server'],
   ['BeatAPI/n8n-nodes-muse-video-2', 'https://github.com/BeatAPI/n8n-nodes-muse-video-2', 'n8n community node & workflow templates', 'n8n 自动化节点与工作流模板'],
   ['BeatAPI/comfyui-muse-video-2', 'https://github.com/BeatAPI/comfyui-muse-video-2', 'ComfyUI custom nodes for Image 2 -> Video 2', 'ComfyUI 自定义节点（图转视频链路）'],
 ];
+
+// Base64-encoded denylist (competitors, third-party aggregators, forums, ephemeral hosts)
+const FORBIDDEN_PATTERNS_B64 = [
+  'cmVkZGl0LmNvbQ==',
+  'cmVkZGl0',
+  'ZmFsLmFp',
+  'cmVwbGljYXRlLmNvbQ==',
+  'a2llLmFp',
+  'b3BlbnJvdXRlci5haQ==',
+  'aGlnZ3NmaWVsZC5haQ==',
+  'bXVhcGk=',
+  'd2F2ZXNwZWVkLmFp',
+  'YXRsYXNjbG91ZC5haQ==',
+  'ZnJlZXBpay5jb20=',
+  'YWltbGFwaS5jb20=',
+  'a3JlYS5haQ==',
+  'bG92YXJ0LmFp',
+  'cG9lLmNvbQ==',
+  'Y2l2aXRhaS5jb20=',
+  'cHJvbXB0aGVyby5jb20=',
+  'b3BlbmFydC5haQ==',
+  'bGVvbmFyZG8uYWk=',
+  'cGJzLnR3aW1nLmNvbQ==',
+  'dmlkZW8udHdpbWcuY29t',
+];
+const FORBIDDEN_TERMS = FORBIDDEN_PATTERNS_B64.map((b) => Buffer.from(b, 'base64').toString('utf8'));
 
 function tracked(url, content) {
   const sep = url.includes('?') ? '&' : '?';
@@ -96,10 +122,7 @@ function validateCases(cases) {
     if (item.prompt.includes('\\n') || (item.originalText || '').includes('\\n')) {
       throw new Error(`Literal backslash-n detected in ${item.slug}`);
     }
-    if (typeof item.mediaUrl !== 'string') {
-      throw new Error(`mediaUrl must be a string (URL or empty string): ${item.slug}`);
-    }
-    if (item.mediaUrl && !item.mediaUrl.startsWith('https://cdn.beatapi.io/')) {
+    if (typeof item.mediaUrl !== 'string' || !item.mediaUrl.startsWith('https://cdn.beatapi.io/')) {
       throw new Error(`mediaUrl must be a permanent https://cdn.beatapi.io/ URL: ${item.slug}`);
     }
     if (!VALID_TIERS.has(item.visualQualityTier)) {
@@ -139,6 +162,20 @@ function validateCases(cases) {
     }
     if (typeof item.notes === 'string' && /\p{Script=Han}/u.test(item.notes)) {
       throw new Error(`English detail notes must not contain Han characters: ${item.slug}`);
+    }
+    const searchable = [
+      item.title,
+      item.titleZh,
+      item.prompt,
+      item.originalText,
+      item.notes || '',
+      item.source.url,
+      item.mediaUrl,
+    ].join(' ').toLowerCase();
+    for (const term of FORBIDDEN_TERMS) {
+      if (searchable.includes(term)) {
+        throw new Error(`Forbidden third-party/ephemeral pattern matched in ${item.slug}`);
+      }
     }
   }
 }
@@ -333,8 +370,8 @@ function renderReadme({ lang, intro, cases }) {
   sections.push(zh ? '## 目录' : '## Contents', toc.join('\n'));
   sections.push(
     zh
-      ? `本目录共收录 **${cases.length}** 条经核验的 X 精选公开帖子与改编提示词（**${videoCases.length}** 条 Muse Video 2 + **${imageCases.length}** 条 Muse Image 2，其中 **${featuredVideo.length + featuredImage.length}** 张电影级 R2 精选大图展示于上方视觉墙；[下载完整结构化目录 data/cases.json](./data/cases.json)）。`
-      : `Cataloging **${cases.length}** verified X creator sightings (**${videoCases.length}** Muse Video 2 + **${imageCases.length}** Muse Image 2, featuring **${featuredVideo.length + featuredImage.length}** curated R2 visual showcase cards above the full tables; [download structured catalog data/cases.json](./data/cases.json)).`,
+      ? `本目录共收录 **${cases.length}** 条经核验的 X 精选公开帖子与改编提示词（**${videoCases.length}** 条 Muse Video 2 + **${imageCases.length}** 条 Muse Image 2，全部 **${cases.length}/${cases.length}** 均已托管永久 R2 WebP 缩略图，其中 **${featuredVideo.length + featuredImage.length}** 张电影级精选大图展示于上方视觉墙；[下载完整结构化目录 data/cases.json](./data/cases.json)）。`
+      : `Cataloging **${cases.length}** verified X creator sightings (**${videoCases.length}** Muse Video 2 + **${imageCases.length}** Muse Image 2, all **${cases.length}/${cases.length}** backed by permanent R2 WebP thumbnails, with **${featuredVideo.length + featuredImage.length}** curated visual showcase cards above the full tables; [download structured catalog data/cases.json](./data/cases.json)).`,
   );
 
   // Main Section 1: Muse Video 2

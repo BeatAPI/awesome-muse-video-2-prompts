@@ -4,6 +4,8 @@
 
 [Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-24-stylized-character-consistency-benchmark-pass) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-24-stylized-character-consistency-benchmark-pass) · [Original X Post](https://x.com/c4chaos/status/2133459952626975141)
 
+<a href="https://x.com/c4chaos/status/2133459952626975141"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-24-c4chaos-89a48f17548a.webp" alt="Stylized Character Consistency Benchmark Pass" width="100%" /></a>
+
 ## Technical Notes
 
 Verified X sighting (2026-12-17, category: Character Consistency). Reproducible on BeatAPI `muse-image-2` (16:9) at $0.008/image flat across all aspect ratios (20% off Meta official $0.01/image). Pass 1-10 reference URLs via `images` for multi-turn editing at $0 surcharge.

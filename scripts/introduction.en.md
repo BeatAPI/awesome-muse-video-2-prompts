@@ -1,6 +1,6 @@
 **Watch Walkthrough (YouTube):** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [Muse Image 2 API: $0.008 Pricing, Text & 10-Image Edit Live Test](https://www.youtube.com/watch?v=APan4yUcGqQ) (`00:00` Live Test · `00:35` Image 2 Prompts · `01:12` `reference_images` JSON · `03:00` Pricing & Retries)
 
-Curated, source-attributed prompt gallery of **108 verified X creator sightings** for **Meta Muse Video 2** (`muse-video-2`) and **Meta Muse Image 2** (`muse-image-2`) — built for reproducible API workflows on **BeatAPI**.
+Curated, source-attributed prompt gallery of **234 verified X creator sightings** (**142** Muse Video 2 + **92** Muse Image 2, all backed by permanent R2 WebP previews) for **Meta Muse Video 2** (`muse-video-2`) and **Meta Muse Image 2** (`muse-image-2`) — built for reproducible API workflows on **BeatAPI**.
 
 ## Independent Leaderboard Performance (Dec 2026 Release Window)
 
@@ -31,7 +31,7 @@ Curated, source-attributed prompt gallery of **108 verified X creator sightings*
 
 | Repository | Purpose |
 | --- | --- |
-| [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) | This repo — 108 source-attributed X cases, R2 visual gallery & copy-ready cURL pages |
+| [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) | This repo — 234 source-attributed X cases, permanent R2 visual gallery & copy-ready cURL pages |
 | [`BeatAPI/muse-video-2-api`](https://github.com/BeatAPI/muse-video-2-api) | Production API starter kit (Python, Node.js, TypeScript, cURL) for `muse-video-2` & `muse-image-2` |
 | [`BeatAPI/muse-video-2-mcp`](https://github.com/BeatAPI/muse-video-2-mcp) | Model Context Protocol (MCP) server for AI coding agents & creative assistants |
 | [`BeatAPI/n8n-nodes-muse-video-2`](https://github.com/BeatAPI/n8n-nodes-muse-video-2) | Native n8n workflow templates & community node for automated video/image pipelines |

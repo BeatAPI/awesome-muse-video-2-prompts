@@ -4,6 +4,8 @@
 
 [Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-34-in-video-legible-typography-motion-graphics) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-34-in-video-legible-typography-motion-graphics) · [Original X Post](https://x.com/TomLikesRobots/status/2133331937053835608)
 
+<a href="https://x.com/TomLikesRobots/status/2133331937053835608"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-34-tomlikesrobots-0423c40bba70.webp" alt="In-Video Legible Typography &amp; Motion Graphics Test" width="100%" /></a>
+
 ## Technical Notes
 
 Verified X sighting (2026-12-16, category: Physics & VFX). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 15s) with native synced audio for $0.15 (vs $1.20 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.

@@ -4,6 +4,8 @@
 
 [Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mi2-26-api-cost-breakdown-for-video-image) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mi2-26-api-cost-breakdown-for-video-image) · [Original X Post](https://x.com/lis1091fu/status/2133527376583709067)
 
+<a href="https://x.com/lis1091fu/status/2133527376583709067"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-26-lis1091fu-2eaff800ec6f.webp" alt="API Cost Breakdown for Video &amp; Image Production" width="100%" /></a>
+
 ## Technical Notes
 
 Verified X sighting (2026-12-17, category: Photo Edit). Reproducible on BeatAPI `muse-image-2` (16:9) at $0.008/image flat across all aspect ratios (20% off Meta official $0.01/image). Pass 1-10 reference URLs via `images` for multi-turn editing at $0 surcharge.

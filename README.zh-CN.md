@@ -8,7 +8,7 @@
 
 **实战视频讲解（YouTube）：** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [Muse Image 2 API：$0.008 价格、文字渲染与 10 图编辑实测](https://www.youtube.com/watch?v=APan4yUcGqQ)（`00:00` 原生音频实测 · `00:35` Image 2 提示词 · `01:12` `reference_images` JSON · `03:00` 价格与重试）
 
-面向 **Meta Muse Video 2**（`muse-video-2`）与 **Meta Muse Image 2**（`muse-image-2`）的开源提示词与实战案例画廊，全量收录 **108 条经核验的 X 精选公开帖子与改编提示词**（70 条视频 + 38 条图片），全部保留原作者署名并可直接通过 **BeatAPI** 一键复现。
+面向 **Meta Muse Video 2**（`muse-video-2`）与 **Meta Muse Image 2**（`muse-image-2`）的开源提示词与实战案例画廊，全量收录 **234 条经核验的 X 精选公开帖子与改编提示词**（142 条视频 + 92 条图片，全量永久 R2 WebP 托管），全部保留原作者署名并可直接通过 **BeatAPI** 一键复现。
 
 ## 公开独立盲测榜首成绩（2026 年 12 月发布窗口实测）
 
@@ -39,7 +39,7 @@
 
 | 仓库 | 定位 |
 | --- | --- |
-| [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) | 本仓 — 108 条 X 精选公开帖子与改编提示词、R2 高清视觉墙与即拷即用 cURL 详情页 |
+| [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) | 本仓 — 234 条 X 精选公开帖子与改编提示词、永久 R2 高清视觉墙与即拷即用 cURL 详情页 |
 | [`BeatAPI/muse-video-2-api`](https://github.com/BeatAPI/muse-video-2-api) | 生产级 API 起步包（Python / Node.js / TypeScript / cURL） |
 | [`BeatAPI/muse-video-2-mcp`](https://github.com/BeatAPI/muse-video-2-mcp) | 面向 AI 编程与创意 Agent 的 MCP Server |
 | [`BeatAPI/n8n-nodes-muse-video-2`](https://github.com/BeatAPI/n8n-nodes-muse-video-2) | n8n 自动化视频/生图节点与工作流模板 |
@@ -47,17 +47,17 @@
 
 ## 目录
 
-- [Muse Video 2 精选画廊 (70 条案例 · 24 张精选大图)](#muse-video-2-showcase)
-- [Muse Image 2 精选画廊 (38 条案例 · 10 张精选大图)](#muse-image-2-showcase)
+- [Muse Video 2 精选画廊 (142 条案例 · 27 张精选大图)](#muse-video-2-showcase)
+- [Muse Image 2 精选画廊 (92 条案例 · 12 张精选大图)](#muse-image-2-showcase)
 - [BeatAPI 官方资源与 5 仓开发生态](#beatapi-official-resources)
 
-本目录共收录 **108** 条经核验的 X 精选公开帖子与改编提示词（**70** 条 Muse Video 2 + **38** 条 Muse Image 2，其中 **34** 张电影级 R2 精选大图展示于上方视觉墙；[下载完整结构化目录 data/cases.json](./data/cases.json)）。
+本目录共收录 **234** 条经核验的 X 精选公开帖子与改编提示词（**142** 条 Muse Video 2 + **92** 条 Muse Image 2，全部 **234/234** 均已托管永久 R2 WebP 缩略图，其中 **39** 张电影级精选大图展示于上方视觉墙；[下载完整结构化目录 data/cases.json](./data/cases.json)）。
 
 <a name="muse-video-2-showcase"></a>
 
-## Muse Video 2 精选案例（70 条 · $0.01/秒 · 720p + 原生同步音频）
+## Muse Video 2 精选案例（142 条 · $0.01/秒 · 720p + 原生同步音频）
 
-精选 **24** 张高清电影感实测帧（3 列等宽视觉墙），点击任意卡片查看完整提示词与一键复现 cURL；下方折叠表包含全部 **70** 条视频案例。
+精选 **27** 张高清电影感实测帧（3 列等宽视觉墙），点击任意卡片查看完整提示词与一键复现 cURL；下方折叠表包含全部 **142** 条视频案例。
 
 <table>
 <tr>
@@ -220,10 +220,30 @@
 <sub>16:9 · 10s · Cinematic Audio</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mv2-71-one-shot-pure-text-to-video-ugc.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-71-venturetwins-a69c6ec748ba.webp" alt="单提示词直出超高写实 UGC 口播实测" width="100%" /></a><br>
+<a href="./prompts/mv2-71-one-shot-pure-text-to-video-ugc.md"><strong>单提示词直出超高写实 UGC 口播实测</strong></a><br>
+<a href="https://x.com/venturetwins/status/2133637348395266115">@venturetwins</a> · <a href="./prompts/mv2-71-one-shot-pure-text-to-video-ugc.md">详情</a><br>
+<sub>9:16 · 29s · Product Ad</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mv2-76-1962-montana-farmhouse-documentary-interview-30s-full.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-76-oggii_0-71ed60620d06.webp" alt="1962 蒙大拿农舍 30 秒纪录片人物专访（完整提示词）" width="100%" /></a><br>
+<a href="./prompts/mv2-76-1962-montana-farmhouse-documentary-interview-30s-full.md"><strong>1962 蒙大拿农舍 30 秒纪录片人物专访（完整提示词）</strong></a><br>
+<a href="https://x.com/oggii_0/status/2134290736325529717">@oggii_0</a> · <a href="./prompts/mv2-76-1962-montana-farmhouse-documentary-interview-30s-full.md">详情</a><br>
+<sub>16:9 · 30s · Product Ad</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mv2-87-stop-motion-toy-police-officer-kids-cartoon.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-87-heywiktor-7828dec74dfd.webp" alt="玩具小警官定格动画儿童短片 20 秒（完整提示词）" width="100%" /></a><br>
+<a href="./prompts/mv2-87-stop-motion-toy-police-officer-kids-cartoon.md"><strong>玩具小警官定格动画儿童短片 20 秒（完整提示词）</strong></a><br>
+<a href="https://x.com/heywiktor/status/2134309052721123512">@heywiktor</a> · <a href="./prompts/mv2-87-stop-motion-toy-police-officer-kids-cartoon.md">详情</a><br>
+<sub>16:9 · 20s · Product Ad</sub>
+</td>
+</tr>
 </table>
 
 <details>
-<summary><strong>展开查看全部 70 条 Muse Video 2 完整索引表</strong></summary>
+<summary><strong>展开查看全部 142 条 Muse Video 2 完整索引表</strong></summary>
 
 | ID | 案例标题 | 原作者 | 分类 | 画幅 · 时长 | 详情 |
 | --- | --- | --- | --- | --- | --- |
@@ -297,14 +317,86 @@
 | `mv2-68` | 物理连贯性与原生音效上线演示 | [@ilexax](https://x.com/ilexax/status/2133537176004796548) | Physics & VFX | `4:3` · `30s` | [详情](./prompts/mv2-68-physics-coherence-native-sfx-launch-showcase.md) |
 | `mv2-69` | 多镜头连续性与转场控制演示 | [@OzanTRAI](https://x.com/OzanTRAI/status/2133464920259727371) | Multi-Shot | `16:9` · `30s` | [详情](./prompts/mv2-69-multi-shot-continuity-scene-transitions-showcase.md) |
 | `mv2-70` | 电影感视觉叙事镜头演示 | [@DemetrioView](https://x.com/DemetrioView/status/2133529173696365006) | Multi-Shot | `16:9` · `30s` | [详情](./prompts/mv2-70-cinematic-visual-storytelling-sequence.md) |
+| `mv2-71` | 单提示词直出超高写实 UGC 口播实测 | [@venturetwins](https://x.com/venturetwins/status/2133637348395266115) | Product Ad | `9:16` · `29s` | [详情](./prompts/mv2-71-one-shot-pure-text-to-video-ugc.md) |
+| `mv2-72` | 地下车库一致性角色竖屏自拍 UGC 完整提示词 | [@chrisonss](https://x.com/chrisonss/status/2133991893981671463) | Product Ad | `9:16` · `11s` | [详情](./prompts/mv2-72-consistent-ai-character-vertical-parking-garage-selfie.md) |
+| `mv2-73` | 无参考图穿越历史影像级写实短片 | [@maxescu](https://x.com/maxescu/status/2133841979343802608) | Historical Realism | `9:16` · `20s` | [详情](./prompts/mv2-73-zero-reference-historical-footage-self-insertion-showcase.md) |
+| `mv2-74` | 竖屏健身达人种草口播带货短片实测 | [@filipugc](https://x.com/filipugc/status/2134294429037219878) | Product Ad | `9:16` · `20s` | [详情](./prompts/mv2-74-vertical-ai-fitness-creator-ugc-commercial-showcase.md) |
+| `mv2-75` | 戏剧化运镜、皮肤质感与音频提示词进阶对比 | [@OriSilver](https://x.com/OriSilver/status/2133895068184371273) | Product Ad | `16:9` · `10s` | [详情](./prompts/mv2-75-prompt-engineering-breakdown-camera-skin-audio-cues.md) |
+| `mv2-76` | 1962 蒙大拿农舍 30 秒纪录片人物专访（完整提示词） | [@oggii_0](https://x.com/oggii_0/status/2134290736325529717) | Product Ad | `16:9` · `30s` | [详情](./prompts/mv2-76-1962-montana-farmhouse-documentary-interview-30s-full.md) |
+| `mv2-77` | 一句话口语化极速生成趣味短片演示 | [@Preda2005](https://x.com/Preda2005/status/2133498687414223197) | Cinematic Audio | `16:9` · `5s` | [详情](./prompts/mv2-77-conversational-prompt-to-meme-fast-generation-demo.md) |
+| `mv2-78` | MMA 训练前后反差变装竖屏 UGC（完整提示词） | [@chrisonss](https://x.com/chrisonss/status/2134352487024849005) | Product Ad | `9:16` · `12s` | [详情](./prompts/mv2-78-before-and-after-mma-training-vertical-ugc.md) |
+| `mv2-79` | NBA 赛场直播大屏舞动镜头自拍参考（完整提示词） | [@techhalla](https://x.com/techhalla/status/2134273684814569653) | Product Ad | `16:9` · `30s` | [详情](./prompts/mv2-79-nba-arena-broadcast-dance-cam-selfie-reference.md) |
+| `mv2-80` | 超写实 AI UGC 广告拆解与制作流程 | [@OriSilver](https://x.com/OriSilver/status/2133746525041758393) | Product Ad | `1:1` · `30s` | [详情](./prompts/mv2-80-hyper-realistic-ai-ugc-breakdown-production-workflow.md) |
+| `mv2-81` | 7 张参考图唱片店三人对手戏 30 秒一镜到底 | [@zazzygfx](https://x.com/zazzygfx/status/2134275983691657462) | Character Consistency | `4:3` · `30s` | [详情](./prompts/mv2-81-7-reference-image-record-store-three-character.md) |
+| `mv2-82` | 竖屏剧情广告多模型同题横向对比 | [@paulhan_23](https://x.com/paulhan_23/status/2134048333522141333) | Cinematic Audio | `9:16` · `30s` | [详情](./prompts/mv2-82-vertical-drama-ad-side-by-side-engine.md) |
+| `mv2-83` | 提示词结构对竖屏视频质感与运镜的决定性影响 | [@OriSilver](https://x.com/OriSilver/status/2134336371326119961) | Cinematic Audio | `9:16` · `30s` | [详情](./prompts/mv2-83-prompt-structure-impact-on-vertical-video-fidelity.md) |
+| `mv2-84` | 法语零实拍 AI UGC 74 条批量测试精选 | [@Mattioo81](https://x.com/Mattioo81/status/2134345126852059329) | Product Ad | `9:16` · `30s` | [详情](./prompts/mv2-84-french-ai-ugc-zero-shoot-creator-benchmark.md) |
+| `mv2-85` | 单次直出 30 秒音画同步短片初体验 | [@okz_mo](https://x.com/okz_mo/status/2134364477521121485) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-85-one-shot-cinematic-audio-generation-first-impression.md) |
+| `mv2-86` | 夏日海岛悬崖剧场版动漫风 12 秒参考锁脸 MV | [@Rainandust](https://x.com/Rainandust/status/2134291294155378793) | Character Consistency | `16:9` · `12s` | [详情](./prompts/mv2-86-summer-coastal-cliff-anime-music-video-12s.md) |
+| `mv2-87` | 玩具小警官定格动画儿童短片 20 秒（完整提示词） | [@heywiktor](https://x.com/heywiktor/status/2134309052721123512) | Product Ad | `16:9` · `20s` | [详情](./prompts/mv2-87-stop-motion-toy-police-officer-kids-cartoon.md) |
+| `mv2-88` | 马拉卡纳球场多自拍融合 20 秒含解说与欢呼声 | [@Histriaenegcio1](https://x.com/Histriaenegcio1/status/2134368166620868818) | Character Consistency | `9:16` · `20s` | [详情](./prompts/mv2-88-maracana-stadium-multi-selfie-fan-insertion-20s.md) |
+| `mv2-89` | AI 健身博主竖屏运动课程推广短视频 | [@heyitskevinai](https://x.com/heyitskevinai/status/2134302088784212317) | Product Ad | `9:16` · `14s` | [详情](./prompts/mv2-89-ai-gym-influencer-vertical-workout-ad-clip.md) |
+| `mv2-90` | 零后期单提示词手机实拍感 UGC 短片 | [@JustFreshAI](https://x.com/JustFreshAI/status/2134323658445181277) | Product Ad | `9:16` · `29s` | [详情](./prompts/mv2-90-zero-edit-single-prompt-handheld-smartphone-ugc.md) |
+| `mv2-91` | 社区精选提示词一键直出 10 秒电影感测试 | [@nznmeshuzhela1](https://x.com/nznmeshuzhela1/status/2134273012543492276) | Cinematic Audio | `16:9` · `10s` | [详情](./prompts/mv2-91-one-click-community-prompt-cinematic-render-test.md) |
+| `mv2-92` | 260 万浏览爆款：肉眼难辨真假的写实视频实测 | [@andrewneel](https://x.com/andrewneel/status/2133774663591629294) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-92-indistinguishable-from-reality-viral-photorealism-showcase.md) |
+| `mv2-93` | 动漫英雄现身真实街头采访 30 秒破次元短片 | [@D_studioproject](https://x.com/D_studioproject/status/2133640083890970953) | Anime & Stylized | `16:9` · `30s` | [详情](./prompts/mv2-93-anime-hero-live-action-street-interview-crossover.md) |
+| `mv2-94` | 37 万浏览：竖屏物理动态与音频写实度实测 | [@otoide_a](https://x.com/otoide_a/status/2133506287694487738) | Cinematic Audio | `9:16` · `15s` | [详情](./prompts/mv2-94-vertical-motion-fidelity-audio-realism-first-test.md) |
+| `mv2-95` | 高燃动漫双强对决竖屏动作特效短片 | [@hirenthakore](https://x.com/hirenthakore/status/2134346482333405616) | Anime & Stylized | `9:16` · `28s` | [详情](./prompts/mv2-95-high-impact-anime-boss-battle-vertical-action.md) |
+| `mv2-96` | 松弛感氛围慢镜与环境声 20 秒测试 | [@NguynTu135869](https://x.com/NguynTu135869/status/2134345361238237487) | Cinematic Audio | `16:9` · `20s` | [详情](./prompts/mv2-96-chill-atmospheric-slow-motion-mood-sequence-20s.md) |
+| `mv2-97` | 肉眼难辨的 AI 播客对谈实景 30 秒实测 | [@mightyking](https://x.com/mightyking/status/2134014593743646893) | Cinematic Audio | `9:16` · `30s` | [详情](./prompts/mv2-97-hyper-realistic-ai-studio-podcast-conversation-clip.md) |
+| `mv2-98` | 日本创作者 13 万浏览初测：动态流畅度与音效表现 | [@nasuvit_z](https://x.com/nasuvit_z/status/2133400159258308933) | Cinematic Audio | `16:9` · `16s` | [详情](./prompts/mv2-98-japanese-creator-first-look-natural-motion-audio.md) |
+| `mv2-99` | 吉祥物列车旅途分镜叙事短片测试 | [@MeatMETAc](https://x.com/MeatMETAc/status/2133369759034974654) | Product Ad | `9:16` · `24s` | [详情](./prompts/mv2-99-mascot-train-ride-two-clip-narrative-sequence.md) |
+| `mv2-100` | 高能动作场面与电影级光影实测 | [@whatRanjuSaid](https://x.com/whatRanjuSaid/status/2133405339748126733) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-100-high-energy-action-cinematic-lighting-showcase.md) |
+| `mv2-101` | 拒绝 PPT 动漫：足球热血番流畅运动镜头实测 | [@Leviwoyun](https://x.com/Leviwoyun/status/2133830005528608927) | Anime & Stylized | `16:9` · `30s` | [详情](./prompts/mv2-101-fluid-high-frame-rate-sports-anime-match.md) |
+| `mv2-102` | 土耳其创作者实测：沉浸式动态与原生同步音效 | [@ozansihay](https://x.com/ozansihay/status/2133822450815389838) | Cinematic Audio | `16:9` · `20s` | [详情](./prompts/mv2-102-turkish-creator-review-lifelike-physics-sound-showcase.md) |
+| `mv2-103` | 4:3 复古童年回忆温情短片 | [@ozansihay](https://x.com/ozansihay/status/2134292250146615458) | Cinematic Audio | `4:3` · `14s` | [详情](./prompts/mv2-103-nostalgic-childhood-memory-retro-4-3-short.md) |
+| `mv2-104` | 单图参考迷你战争剧情短片《Koş Baba》实验 | [@ozansihay](https://x.com/ozansihay/status/2133482022085812714) | Multi-Shot | `16:9` · `30s` | [详情](./prompts/mv2-104-run-father-single-reference-mini-war-film.md) |
+| `mv2-105` | 俄语社区热议：突破真实感临界点的写实视频演示 | [@since1795](https://x.com/since1795/status/2134309799840174334) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-105-russian-creator-realism-threshold-demonstration.md) |
+| `mv2-106` | 随机脑洞变身 30 秒竖屏多场景冒险短片 | [@ChillaiKalan__](https://x.com/ChillaiKalan__/status/2133890964045623685) | Multi-Shot | `9:16` · `30s` | [详情](./prompts/mv2-106-vertical-30-second-multi-scene-cinematic-adventure.md) |
+| `mv2-107` | 复杂人类情绪与微表情特写深度实测 | [@azed_ai](https://x.com/azed_ai/status/2134288677107019797) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-107-complex-human-emotion-micro-expression-close-up.md) |
+| `mv2-108` | 90 年代卧室老电脑怀旧风 4:3 实拍感短片 | [@Ieventyasar](https://x.com/Ieventyasar/status/2134303029658784056) | Historical Realism | `4:3` · `30s` | [详情](./prompts/mv2-108-1990s-bedroom-retro-pc-gaming-nostalgia-4.md) |
+| `mv2-109` | 幽默讽刺社交推荐算法的 30 秒脱口秀短片 | [@rovvmut_](https://x.com/rovvmut_/status/2133771419582632029) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-109-comedic-satire-roasting-social-feed-algorithms-30s.md) |
+| `mv2-110` | 三张收藏卡宣传动画与多镜头剪辑实测 | [@0x0funky](https://x.com/0x0funky/status/2133605371780735324) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-110-trading-card-promo-animation-with-multi-take.md) |
+| `mv2-111` | Meta 核心负责人发布演示：从创意短梗到长镜头叙事 | [@vishalshahis](https://x.com/vishalshahis/status/2133328923102773656) | Official Launch | `16:9` · `30s` | [详情](./prompts/mv2-111-meta-leadership-launch-overview-memes-to-long.md) |
+| `mv2-112` | 多 Agent 协作打造虚拟流行歌手 MV 写实短片 | [@sappyalien](https://x.com/sappyalien/status/2134331750922981432) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-112-agent-orchestrated-virtual-pop-star-music-video.md) |
+| `mv2-113` | 《Runway》巴黎时装周后台突发危机微电影 | [@WorldEverett](https://x.com/WorldEverett/status/2134287944647139789) | Multi-Shot | `16:9` · `30s` | [详情](./prompts/mv2-113-runway-paris-fashion-week-backstage-crisis-short.md) |
+| `mv2-114` | 土耳其语对白与演唱文生视频原生音频测试 | [@ozansihay](https://x.com/ozansihay/status/2133335862767137186) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-114-turkish-dialogue-singing-text-to-video-audio.md) |
+| `mv2-115` | 生成、续写与原生音频全能力深度演示 | [@intheworldofai](https://x.com/intheworldofai/status/2133325253489172608) | Multi-Shot | `16:9` · `30s` | [详情](./prompts/mv2-115-multi-scene-extension-native-audio-launch-walkthrough.md) |
+| `mv2-116` | 上线首日 10 秒爆款短片质感实测 | [@thesoragirls](https://x.com/thesoragirls/status/2133323120572588151) | Cinematic Audio | `16:9` · `10s` | [详情](./prompts/mv2-116-launch-day-viral-short-clip-quality-test.md) |
+| `mv2-117` | 波斯语科技媒体实测：30 秒生成与视频编辑演示 | [@Digiato](https://x.com/Digiato/status/2133450054631367159) | Cinematic Audio | `4:3` · `30s` | [详情](./prompts/mv2-117-persian-tech-media-feature-30s-text-to.md) |
+| `mv2-118` | 2021 NFT 怀旧梗 10 秒搞笑情景短片 | [@Gratefulape](https://x.com/Gratefulape/status/2134399330215690473) | Cinematic Audio | `16:9` · `10s` | [详情](./prompts/mv2-118-crypto-nft-nostalgia-comedic-reaction-clip-10s.md) |
+| `mv2-119` | 法语超写实人物情感口述 30 秒测试 | [@SitgesFranck](https://x.com/SitgesFranck/status/2134305743540998328) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-119-french-hyper-realistic-emotional-testimony-clip-30s.md) |
+| `mv2-120` | 12 秒竖屏写实度与单秒成本横向评估 | [@simonecanciello](https://x.com/simonecanciello/status/2134343104379629788) | Cinematic Audio | `9:16` · `12s` | [详情](./prompts/mv2-120-vertical-side-by-side-cost-realism-evaluation.md) |
+| `mv2-121` | 无缝循环街头吉祥物视觉符号 10 秒创意动画 | [@tibiboard](https://x.com/tibiboard/status/2134285978642919443) | Cinematic Audio | `9:16` · `10s` | [详情](./prompts/mv2-121-seamless-looping-urban-mascot-brand-mark-animation.md) |
+| `mv2-122` | 冬季冰上花滑丝滑跟拍运镜 30 秒实测 | [@HeGuMeng](https://x.com/HeGuMeng/status/2133811550024581254) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-122-muse-winter-olympics-figure-skating-fluid-camera.md) |
+| `mv2-123` | 江南水乡浅蓝汉服古风写实 30 秒长镜头 | [@lxuao](https://x.com/lxuao/status/2133764581973737483) | Historical Realism | `16:9` · `30s` | [详情](./prompts/mv2-123-jiangnan-water-town-hanfu-historical-realism-showcase.md) |
+| `mv2-124` | 20 分钟快速技术复刻创意短片演示 | [@KevinRo90](https://x.com/KevinRo90/status/2133395123417575849) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-124-20-minute-rapid-technical-recreation-with-seafood.md) |
+| `mv2-125` | 一口气直出 30 秒萌宠吉祥物旅行短片 | [@Naittt](https://x.com/Naittt/status/2134337993175666767) | Cinematic Audio | `9:16` · `30s` | [详情](./prompts/mv2-125-30-second-continuous-mascot-adventure-travel-clip.md) |
+| `mv2-126` | 10 秒竖屏纯文生视频快速光影测试 | [@Salmaaboukarr](https://x.com/Salmaaboukarr/status/2133661659725959263) | Cinematic Audio | `9:16` · `10s` | [详情](./prompts/mv2-126-quick-vertical-text-to-video-motion-lighting.md) |
+| `mv2-127` | 16 秒 720p 人物一致性不崩盘音画实测 | [@HoneyBiu](https://x.com/HoneyBiu/status/2133385971836105157) | Character Consistency | `16:9` · `16s` | [详情](./prompts/mv2-127-720p-synced-audio-character-identity-lock-showcase.md) |
+| `mv2-128` | 坦诚边界实测：3D 白模参考与纯文生视频表现对比 | [@DerekAustin33](https://x.com/DerekAustin33/status/2133634514358255670) | Physics & VFX | `16:9` · `20s` | [详情](./prompts/mv2-128-honest-stress-test-3d-blockout-vs-text.md) |
+| `mv2-129` | 泰迪熊豪宅导览 28 秒趣味角色短片 | [@RichSilver](https://x.com/RichSilver/status/2134328714905219306) | Cinematic Audio | `16:9` · `28s` | [详情](./prompts/mv2-129-teddy-s-home-tour-playful-character-walkthrough.md) |
+| `mv2-130` | 第一视角经典点球大战历史瞬间 4:3 复现 | [@gefeye](https://x.com/gefeye/status/2134272633063797149) | Cinematic Audio | `4:3` · `19s` | [详情](./prompts/mv2-130-first-person-stadium-penalty-kick-historic-moment.md) |
+| `mv2-131` | 大肥鱼住豪宅私人泳池 22 秒脑洞写实短片 | [@Xiemaimai610](https://x.com/Xiemaimai610/status/2134292732034388184) | Cinematic Audio | `16:9` · `22s` | [详情](./prompts/mv2-131-luxury-villa-private-pool-whimsical-fish-showcase.md) |
+| `mv2-132` | 日本创作者热赞：音画连贯叙事短片体验 | [@niramayo2096](https://x.com/niramayo2096/status/2133344678405947459) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-132-japanese-creator-reaction-single-story-audio-visual.md) |
+| `mv2-133` | 单次直出街头快速约会搞笑社交短片 30 秒 | [@Manto_ai](https://x.com/Manto_ai/status/2134275755572084770) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-133-one-shot-viral-speed-dating-social-comedy.md) |
+| `mv2-134` | 角色细节与动作保真度 15 秒对比实测 | [@TomLikesRobots](https://x.com/TomLikesRobots/status/2133340326513250443) | Character Consistency | `3:4` · `15s` | [详情](./prompts/mv2-134-character-detail-motion-fidelity-side-by-side.md) |
+| `mv2-135` | 15 秒竖屏街头趣味挑战搞笑短视频 | [@Manto_ai](https://x.com/Manto_ai/status/2134276278115262501) | Cinematic Audio | `9:16` · `15s` | [详情](./prompts/mv2-135-one-shot-vertical-social-challenge-comedy-clip.md) |
+| `mv2-136` | 90 秒多段拼接视觉短片：为什么构建 Muse | [@ElaheDabir](https://x.com/ElaheDabir/status/2134323691123249317) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-136-90-second-illustrated-visual-essay-on-building.md) |
+| `mv2-137` | 星空草地奔跑回眸一笑 30 秒含风声草叶声 | [@e382b7e3838e](https://x.com/e382b7e3838e/status/2134302469383741628) | Cinematic Audio | `16:9` · `30s` | [详情](./prompts/mv2-137-starry-night-meadow-run-with-wind-grass.md) |
+| `mv2-138` | 30 秒音画同步与多场景自动拼接能力深度解读 | [@MaoXuuwux](https://x.com/MaoXuuwux/status/2133434518006628627) | Cinematic Audio | `16:9` · `10s` | [详情](./prompts/mv2-138-30-second-synchronized-audio-multi-scene-feature.md) |
+| `mv2-139` | 《毛绒真心话》播客 29 秒萌宠毒舌主播动画 | [@MrDasCreates](https://x.com/MrDasCreates/status/2134275246668849199) | Anime & Stylized | `16:9` · `29s` | [详情](./prompts/mv2-139-the-fluffy-truth-podcast-animated-tiny-host.md) |
+| `mv2-140` | 3:4 竖幅 30 秒写实动态对比实测 | [@codewithjerry01](https://x.com/codewithjerry01/status/2134454186817290372) | Cinematic Audio | `3:4` · `30s` | [详情](./prompts/mv2-140-30-second-portrait-format-realism-comparison-clip.md) |
+| `mv2-141` | 童年做客归途装睡让爸爸抱 4:3 温情短片 | [@harslan_ai](https://x.com/harslan_ai/status/2134365861750157461) | Cinematic Audio | `4:3` · `16s` | [详情](./prompts/mv2-141-nostalgic-childhood-car-ride-pretending-to-sleep.md) |
+| `mv2-142` | 动漫角色集装箱后喘息重振 6 秒动态分镜 | [@aoiro5079](https://x.com/aoiro5079/status/2134324502570172681) | Anime & Stylized | `3:4` · `6s` | [详情](./prompts/mv2-142-anime-character-recovery-behind-cargo-container-6s.md) |
 
 </details>
 
 <a name="muse-image-2-showcase"></a>
 
-## Muse Image 2 精选案例（38 条 · $0.008/张 · 全画幅同价）
+## Muse Image 2 精选案例（92 条 · $0.008/张 · 全画幅同价）
 
-精选 **10** 张高清实测案例图（3 列等宽视觉墙），下方折叠表包含全部 **38** 条图像案例与独立详情页。
+精选 **12** 张高清实测案例图（3 列等宽视觉墙），下方折叠表包含全部 **92** 条图像案例与独立详情页。
 
 <table>
 <tr>
@@ -374,13 +466,23 @@
 <a href="https://x.com/Jaidcel/status/2133441843685917022">@Jaidcel</a> · <a href="./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md">详情</a><br>
 <sub>16:9 · Photo Edit</sub>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-39-encyclopedia-of-light-75-curated-muse-image.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-39-uniyume-e09a8dc619f2.webp" alt="《光之图鉴》75 组窗边木漏日与四季光影精选" width="100%" /></a><br>
+<a href="./prompts/mi2-39-encyclopedia-of-light-75-curated-muse-image.md"><strong>《光之图鉴》75 组窗边木漏日与四季光影精选</strong></a><br>
+<a href="https://x.com/uniyume/status/2133767198573244791">@uniyume</a> · <a href="./prompts/mi2-39-encyclopedia-of-light-75-curated-muse-image.md">详情</a><br>
+<sub>3:4 · Stylized Art</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-41-structured-json-prompt-candid-9-16-smartphone.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-41-chrisonss-adc31385da32.webp" alt="结构化 JSON 提示词：9:16 手机随拍超写实生活人像" width="100%" /></a><br>
+<a href="./prompts/mi2-41-structured-json-prompt-candid-9-16-smartphone.md"><strong>结构化 JSON 提示词：9:16 手机随拍超写实生活人像</strong></a><br>
+<a href="https://x.com/chrisonss/status/2134261702250156428">@chrisonss</a> · <a href="./prompts/mi2-41-structured-json-prompt-candid-9-16-smartphone.md">详情</a><br>
+<sub>9:16 · Benchmark Leaderboard</sub>
+</td>
 </tr>
 </table>
 
 <details>
-<summary><strong>展开查看全部 38 条 Muse Image 2 完整索引表</strong></summary>
+<summary><strong>展开查看全部 92 条 Muse Image 2 完整索引表</strong></summary>
 
 | ID | 案例标题 | 原作者 | 分类 | 画幅 | 详情 |
 | --- | --- | --- | --- | --- | --- |
@@ -422,6 +524,60 @@
 | `mi2-36` | 高清晰度写实渲染初体验 | [@DylanBishopX](https://x.com/DylanBishopX/status/2133372877068226650) | Photorealism | `16:9` | [详情](./prompts/mi2-36-high-clarity-photorealistic-render-first-look.md) |
 | `mi2-37` | 写实表现与提示词遵循度盲测点评 | [@ImageGardener](https://x.com/ImageGardener/status/2133468912540954726) | Photorealism | `16:9` | [详情](./prompts/mi2-37-photorealism-prompt-adherence-blind-evaluation.md) |
 | `mi2-38` | 发布全景速览：规格、权威榜单与 API 价格 | [@qinmeng827](https://x.com/qinmeng827/status/2133416906832891904) | Infographic & Text | `16:9` | [详情](./prompts/mi2-38-release-summary-specs-benchmarks-api-pricing.md) |
+| `mi2-39` | 《光之图鉴》75 组窗边木漏日与四季光影精选 | [@uniyume](https://x.com/uniyume/status/2133767198573244791) | Stylized Art | `3:4` | [详情](./prompts/mi2-39-encyclopedia-of-light-75-curated-muse-image.md) |
+| `mi2-40` | 日语一图看懂 Muse Image 2 与 Video 2 能力及费用 | [@_made_by_joy](https://x.com/_made_by_joy/status/2133370137608847865) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-40-japanese-one-sheet-guide-muse-image-2.md) |
+| `mi2-41` | 结构化 JSON 提示词：9:16 手机随拍超写实生活人像 | [@chrisonss](https://x.com/chrisonss/status/2134261702250156428) | Benchmark Leaderboard | `9:16` | [详情](./prompts/mi2-41-structured-json-prompt-candid-9-16-smartphone.md) |
+| `mi2-42` | 圣诞冬日氛围人像场景迁移实测 | [@glum_ai](https://x.com/glum_ai/status/2133917521170629022) | Photorealism | `9:16` | [详情](./prompts/mi2-42-festive-holiday-scene-adaptation-portrait-study.md) |
+| `mi2-43` | 直出手机闪光灯与随性构图写实人像测试 | [@mukuarchives](https://x.com/mukuarchives/status/2133779254353768881) | Infographic & Text | `9:16` | [详情](./prompts/mi2-43-one-shot-phone-flash-candid-framing-realism.md) |
+| `mi2-44` | 广告素材批量生产单价与回报率拆解图 | [@ArefBuilder](https://x.com/ArefBuilder/status/2133926255775093151) | Benchmark Leaderboard | `3:4` | [详情](./prompts/mi2-44-ad-creative-unit-economics-performance-media-breakdown.md) |
+| `mi2-45` | 2026 年 12 月主流文生图模型核心能力对比总览 | [@kanamilinda](https://x.com/kanamilinda/status/2134499447019282900) | Benchmark Leaderboard | `3:4` | [详情](./prompts/mi2-45-december-2026-text-to-image-capability-matrix.md) |
+| `mi2-46` | 跨镜头角色与光影连贯性工业工作流图解 | [@vipxpf](https://x.com/vipxpf/status/2134250409451815149) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-46-continuity-first-production-pipeline-image-keyframes-to.md) |
+| `mi2-47` | 同题耗时与成本实测：窗台晨光小机器人浇花 | [@SAMHE2](https://x.com/SAMHE2/status/2133828094318567769) | Image -> Video Workflow | `1:1` | [详情](./prompts/mi2-47-same-prompt-latency-cost-study-desk-robot.md) |
+| `mi2-48` | Muse 双模型协同创意工作流发布速览 | [@ApollonVisual](https://x.com/ApollonVisual/status/2133523044417110475) | Image -> Video Workflow | `4:3` | [详情](./prompts/mi2-48-muse-image-2-video-2-unified-creative.md) |
+| `mi2-49` | 雨夜猫侦探分镜关键帧与 Agent 提示词工作流 | [@QingZai46511](https://x.com/QingZai46511/status/2133962446293340430) | Image -> Video Workflow | `1:1` | [详情](./prompts/mi2-49-rainy-night-cat-detective-storyboard-keyframe-prompt.md) |
+| `mi2-50` | Meta 全生态分发与 30 秒音画同步发布摘要 | [@MarcoCerux](https://x.com/MarcoCerux/status/2133688699460211017) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-50-cross-surface-distribution-30s-synced-media-release.md) |
+| `mi2-51` | 低像素手持夜景自拍颗粒感与肤质写实测试 | [@CratePW](https://x.com/CratePW/status/2134421501801558022) | Photorealism | `9:16` | [详情](./prompts/mi2-51-low-resolution-candid-nighttime-selfie-texture-study.md) |
+| `mi2-52` | 结构化 JSON 与自然语言提示词 A/B 效果对比 | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134468704759054753) | Benchmark Leaderboard | `9:16` | [详情](./prompts/mi2-52-json-vs-prose-prompt-a-b-evaluation.md) |
+| `mi2-53` | 零后期单提示词原图直出质感实测 | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134412358013579629) | Photo Edit | `9:16` | [详情](./prompts/mi2-53-zero-edit-straight-out-of-model-single.md) |
+| `mi2-54` | 热带雨林严格 JSON 结构化提示词生图验证 | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134535703241638097) | Infographic & Text | `3:4` | [详情](./prompts/mi2-54-rainforest-verbatim-json-structured-prompt-visual-proof.md) |
+| `mi2-55` | 云海凌空女术士与群鹤环绕奇幻插画 | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134521053510807824) | Stylized Art | `9:16` | [详情](./prompts/mi2-55-levitating-sorceress-over-cloud-sea-with-circling.md) |
+| `mi2-56` | 五人同框复杂战甲群像单帧构图压力测试 | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134521955705667924) | Benchmark Leaderboard | `9:16` | [详情](./prompts/mi2-56-five-character-coordinated-armor-lineup-single-frame.md) |
+| `mi2-57` | 泳池日光严格 JSON 提示词写实渲染验证 | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134532919591137493) | Infographic & Text | `9:16` | [详情](./prompts/mi2-57-poolside-verbatim-json-photorealism-proof.md) |
+| `mi2-58` | 官方演示：角色设定图直连多风格视频动画链路 | [@alexandr_wang](https://x.com/alexandr_wang/status/2133324285171421384) | Official Launch | `4:3` | [详情](./prompts/mi2-58-official-character-sheet-to-multi-style-video.md) |
+| `mi2-59` | 日语技术规格总览：10 图参考合成与高像素输出 | [@old_pgmrs_will](https://x.com/old_pgmrs_will/status/2133354819482218509) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-59-japanese-technical-spec-summary-10-ref-synthesis.md) |
+| `mi2-60` | 极致细节解析度与写实纹理初测惊艳样片 | [@ianmiles](https://x.com/ianmiles/status/2134085425291522211) | Photorealism | `16:9` | [详情](./prompts/mi2-60-ultra-detailed-high-resolution-photorealism-first-look.md) |
+| `mi2-61` | 周额度消耗实测与 API 按需计费成本对比 | [@sep_is_heim](https://x.com/sep_is_heim/status/2133352391164809445) | Photorealism | `16:9` | [详情](./prompts/mi2-61-weekly-usage-quota-high-volume-api-cost.md) |
+| `mi2-62` | 波斯语创作者写实人像与光影保真度样片 | [@itsavanik](https://x.com/itsavanik/status/2133834677639057615) | Photorealism | `1:1` | [详情](./prompts/mi2-62-persian-creator-photorealism-lighting-fidelity-showcase.md) |
+| `mi2-63` | 日本社区榜单速报：画质与性价比双优解析 | [@percell100](https://x.com/percell100/status/2133870487214133329) | Benchmark Leaderboard | `4:3` | [详情](./prompts/mi2-63-japanese-leaderboard-summary-dual-1-quality-cost.md) |
+| `mi2-64` | 冒险游戏四人组关键帧生成与 10 秒动画衔接 | [@emmyb0y](https://x.com/emmyb0y/status/2134078567789347102) | Image -> Video Workflow | `9:16` | [详情](./prompts/mi2-64-adventure-game-4-character-keyframe-sheet-for.md) |
+| `mi2-65` | 中文深度拆解：低价策略与续写计费细则分析 | [@willwang_xx](https://x.com/willwang_xx/status/2133895062643962042) | Benchmark Leaderboard | `16:9` | [详情](./prompts/mi2-65-chinese-editorial-breakdown-720p-pricing-edit-billing.md) |
+| `mi2-66` | 冬夜橘子天气图星形排列温馨插画 | [@riddi0908](https://x.com/riddi0908/status/2134235250352111617) | Stylized Art | `4:3` | [详情](./prompts/mi2-66-winter-citrus-weather-map-cozy-anime-illustration.md) |
+| `mi2-67` | 坦诚边界实测：中文生僻字「寰宇人生」排版压力测试 | [@Ralfhe0408](https://x.com/Ralfhe0408/status/2133541498633453743) | Infographic & Text | `16:9` | [详情](./prompts/mi2-67-honest-typography-stress-test-rare-chinese-character.md) |
+| `mi2-68` | 按秒明码标价拆解与视频生成成本指南 | [@AI_Wushuang](https://x.com/AI_Wushuang/status/2133570467529122075) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-68-per-second-api-pricing-transparency-workflow-cost.md) |
+| `mi2-69` | 独立创作者极速交付：关键帧分镜到音画成片 | [@nusagain](https://x.com/nusagain/status/2134109210409402432) | Image -> Video Workflow | `3:4` | [详情](./prompts/mi2-69-solo-creator-client-pitch-storyboard-frame-to.md) |
+| `mi2-70` | Arena.ai 视频榜全面登顶媒体解读图 | [@EugenioFierro3](https://x.com/EugenioFierro3/status/2133675742546239704) | Benchmark Leaderboard | `1:1` | [详情](./prompts/mi2-70-arena-ai-video-arena-sweep-editorial-summary.md) |
+| `mi2-71` | 连续续拍与 10 图参考局部改图能力图解 | [@langbenai](https://x.com/langbenai/status/2133595970030207226) | Image -> Video Workflow | `3:4` | [详情](./prompts/mi2-71-continuous-shot-extension-10-reference-image-editing.md) |
+| `mi2-72` | 截图喂图风格化角色重绘与配饰精修 | [@gachopopo](https://x.com/gachopopo/status/2134265931606208539) | Photo Edit | `9:16` | [详情](./prompts/mi2-72-screenshot-to-stylized-character-redesign-portrait-edit.md) |
+| `mi2-73` | 超高性价比写实人像样片实测 | [@largoRomance](https://x.com/largoRomance/status/2133422425862021512) | Photorealism | `3:4` | [详情](./prompts/mi2-73-high-value-to-quality-photorealistic-portrait-showcase.md) |
+| `mi2-74` | 全身动漫角色高端健身房对镜自拍一致性测试 | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134521499835129878) | Character Consistency | `9:16` | [详情](./prompts/mi2-74-full-body-anime-upscale-gym-mirror-selfie.md) |
+| `mi2-75` | 连贯图腾纹身电竞玩家肖像（6 抽精选最佳） | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134520526865670344) | Photorealism | `3:4` | [详情](./prompts/mi2-75-coherent-tribal-tattoo-gamer-portrait-best-of.md) |
+| `mi2-76` | 秋日特写关键帧：专为 Muse Video 2 动效打底 | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134523745125695518) | Image -> Video Workflow | `9:16` | [详情](./prompts/mi2-76-autumn-extreme-close-up-keyframe-for-video.md) |
+| `mi2-77` | 动漫 OP 关键帧：白金和服与竹笛角色定妆图 | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134524655465808214) | Benchmark Leaderboard | `3:4` | [详情](./prompts/mi2-77-anime-opening-keyframe-white-and-gold-kimono.md) |
+| `mi2-78` | 流行文化风格写实人物质感渲染测试 | [@r0b3r7jcr055](https://x.com/r0b3r7jcr055/status/2134404990139847036) | Photorealism | `3:4` | [详情](./prompts/mi2-78-stylized-pop-culture-character-realism-render-test.md) |
+| `mi2-79` | 三组大片盲测：普拉提自拍、红丝缎封面与日光泳池胶片 | [@sands321_](https://x.com/sands321_/status/2134466359295975501) | Benchmark Leaderboard | `4:3` | [详情](./prompts/mi2-79-blind-3-scene-studio-shoot-evaluation-pilates.md) |
+| `mi2-80` | 宽松毛衣与三只小猫温馨治愈动漫静帧 | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134522849176224209) | Stylized Art | `3:4` | [详情](./prompts/mi2-80-cozy-oversized-knit-sweater-anime-still-with.md) |
+| `mi2-81` | 半真人半手工折纸雕塑创意人像编辑实测 | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134532026246328417) | Photo Edit | `3:4` | [详情](./prompts/mi2-81-half-human-half-origami-paper-sculpture-portrait.md) |
+| `mi2-82` | 《猫与奶酪》黏土定格动画六宫格分镜表 | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134524201738686900) | Image -> Video Workflow | `3:4` | [详情](./prompts/mi2-82-the-cat-and-the-cheese-six-panel.md) |
+| `mi2-83` | 雕像收藏手办渲染与底座铭牌清晰文字实测 | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134523299044749400) | Stylized Art | `3:4` | [详情](./prompts/mi2-83-collectible-resin-statue-mockup-with-engraved-front.md) |
+| `mi2-84` | 高反差杂志风大字海报人像编辑实测 | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134522403627970562) | Photo Edit | `9:16` | [详情](./prompts/mi2-84-high-contrast-editorial-typography-poster-portrait.md) |
+| `mi2-85` | 工业化剪辑心得：AI 画面层与后期字幕图层彻底解耦 | [@vipxpf](https://x.com/vipxpf/status/2133949425785688095) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-85-production-workflow-guide-separating-ai-visuals-from.md) |
+| `mi2-86` | 阿拉伯语创作者解读：对话式音画一体创作体验 | [@KareemM0hamed0](https://x.com/KareemM0hamed0/status/2133921182583787981) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-86-arabic-creator-overview-conversational-image-video-studio.md) |
+| `mi2-87` | 冬日圣诞主题红绒装写实人像光影实测 | [@misakin883](https://x.com/misakin883/status/2134472358421483655) | Photorealism | `9:16` | [详情](./prompts/mi2-87-winter-holiday-santa-cosplay-photorealism-comparison.md) |
+| `mi2-88` | 原生协同设计：10 图参考生图直通音画视频 | [@_jayyy18_13k](https://x.com/_jayyy18_13k/status/2133345781310767560) | Image -> Video Workflow | `1:1` | [详情](./prompts/mi2-88-designed-together-10-reference-image-2-to.md) |
+| `mi2-89` | Meta 10 天连发 4 款多模态模型时间线盘点 | [@laopai1990](https://x.com/laopai1990/status/2133747975948321086) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-89-meta-december-2026-multimodal-release-timeline-summary.md) |
+| `mi2-90` | 开发者视角：音画同步生成 API 能力上线速览 | [@PayalKumar89652](https://x.com/PayalKumar89652/status/2133814834781356156) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-90-synchronized-visual-audio-generation-developer-launch-post.md) |
+| `mi2-91` | 1 美分低成本试错经济学与 720p 交付画质客观评价 | [@chenYijl](https://x.com/chenYijl/status/2133825229302735319) | Image -> Video Workflow | `4:3` | [详情](./prompts/mi2-91-sub-cent-image-trial-economics-720p-delivery.md) |
+| `mi2-92` | 宽屏写实光影与材质连贯性样片 | [@yash__patidar_](https://x.com/yash__patidar_/status/2133863791465304084) | Photorealism | `16:9` | [详情](./prompts/mi2-92-clean-widescreen-photorealism-lighting-coherence-sample.md) |
 
 </details>
 
@@ -437,7 +593,7 @@
 - [BeatAPI 开发者文档总览](https://beatapi.io/docs?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-docs)
 - [BeatAPI 控制台（创建 API Key）](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-dashboard)
 
-- [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) — 108 条 X 案例、视觉画廊与 cURL 详情页
+- [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) — 234 条 X 案例、永久 R2 视觉画廊与 cURL 详情页
 - [`BeatAPI/muse-video-2-api`](https://github.com/BeatAPI/muse-video-2-api) — Python / Node.js / TypeScript / cURL 起步包
 - [`BeatAPI/muse-video-2-mcp`](https://github.com/BeatAPI/muse-video-2-mcp) — 面向 AI Agent 的 MCP Server
 - [`BeatAPI/n8n-nodes-muse-video-2`](https://github.com/BeatAPI/n8n-nodes-muse-video-2) — n8n 自动化节点与工作流模板

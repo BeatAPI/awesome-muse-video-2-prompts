@@ -4,6 +4,8 @@
 
 [Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-46-car-interior-realism-comedic-motion-test) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-46-car-interior-realism-comedic-motion-test) · [Original X Post](https://x.com/aikokuyamatomin/status/2133481307997118944)
 
+<a href="https://x.com/aikokuyamatomin/status/2133481307997118944"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-46-aikokuyamatomin-4d0a870188d2.webp" alt="Car Interior Realism &amp; Comedic Motion Test" width="100%" /></a>
+
 ## Technical Notes
 
 Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 10s) with native synced audio for $0.10 (vs $0.80 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.
