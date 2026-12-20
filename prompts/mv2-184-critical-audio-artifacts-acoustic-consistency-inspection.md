@@ -1,0 +1,43 @@
+# Critical Audio Artifacts & Acoustic Consistency Inspection
+
+> **ID**: `mv2-184` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Product Ad` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-18` · **Author**: [@EZheng66099](https://x.com/EZheng66099/status/2133763564099739843)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-184-critical-audio-artifacts-acoustic-consistency-inspection) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-184-critical-audio-artifacts-acoustic-consistency-inspection) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/EZheng66099/status/2133763564099739843)
+
+<a href="https://x.com/EZheng66099/status/2133763564099739843"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-184-ezheng66099-1402cb740630.webp" alt="Critical Audio Artifacts &amp; Acoustic Consistency Inspection" width="100%" /></a>
+
+## Technical Notes
+
+Verified X creator sighting (2026-12-18, Product Ad) reproducible on BeatAPI `muse-video-2` at $0.01/sec (87.5% off Meta official $0.08/sec; 30s = $0.30). Supports 1-10 `reference_images` at $0 surcharge; output is 720p with always-on native audio.
+
+## Reproducible Prompt
+
+~~~~text
+Cinematic 30s 16:9 720p Muse Video 2 shot inspired by 'Critical Audio Artifacts & Acoustic Consistency Inspection': widescreen audiovisual stress test designed to inspect spoken dialogue clarity, ambient foley realism, and audio compression behavior, rendered with stable subject identity, believable physical motion, and native synchronized spatial audio.
+~~~~
+
+## Source Post Summary
+
+> Creator technical critique examining Muse Video 2's native audio characteristics alongside its high visual fidelity.
+
+— [@EZheng66099 on X](https://x.com/EZheng66099/status/2133763564099739843), 2026-12-18
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Cinematic 30s 16:9 720p Muse Video 2 shot inspired by '"'"'Critical Audio Artifacts & Acoustic Consistency Inspection'"'"': widescreen audiovisual stress test designed to inspect spoken dialogue clarity, ambient foley realism, and audio compression behavior, rendered with stable subject identity, believable physical motion, and native synchronized spatial audio.",
+  "duration": 30,
+  "aspect_ratio": "16:9"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; shorter delivered clips bill by actual seconds; already-succeeded steps in chained workflows are billed separately (reconcile final settlement via `data.usage`).

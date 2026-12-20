@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-125` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `9:16` · **Duration**: `30s` · **Date**: `2026-12-19` · **Author**: [@Naittt](https://x.com/Naittt/status/2134337993175666767)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-125-30-second-continuous-mascot-adventure-travel-clip) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-125-30-second-continuous-mascot-adventure-travel-clip) · [Original X Post](https://x.com/Naittt/status/2134337993175666767)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-125-30-second-continuous-mascot-adventure-travel-clip) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-125-30-second-continuous-mascot-adventure-travel-clip) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/Naittt/status/2134337993175666767)
 
 <a href="https://x.com/Naittt/status/2134337993175666767"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-125-naittt-12f001dd5e64.webp" alt="30-Second Continuous Mascot Adventure Travel Clip" width="100%" /></a>
 
@@ -24,7 +24,7 @@ Cinematic 30s 9:16 720p sequence inspired by '30-Second Continuous Mascot Advent
 
 ## Reproduce via BeatAPI (cURL)
 
-> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 
 ```bash
 curl --request POST \
@@ -40,4 +40,4 @@ curl --request POST \
 }'
 ```
 
-Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; shorter delivered clips bill by actual seconds; already-succeeded steps in chained workflows are billed separately (reconcile final settlement via `data.usage`).

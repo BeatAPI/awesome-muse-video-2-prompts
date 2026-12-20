@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-115` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Multi-Shot` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-16` · **Author**: [@intheworldofai](https://x.com/intheworldofai/status/2133325253489172608)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-115-multi-scene-extension-native-audio-launch-walkthrough) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-115-multi-scene-extension-native-audio-launch-walkthrough) · [Original X Post](https://x.com/intheworldofai/status/2133325253489172608)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-115-multi-scene-extension-native-audio-launch-walkthrough) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-115-multi-scene-extension-native-audio-launch-walkthrough) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/intheworldofai/status/2133325253489172608)
 
 <a href="https://x.com/intheworldofai/status/2133325253489172608"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-115-intheworldofai-db5f192bb27a.webp" alt="Multi-Scene Extension &amp; Native Audio Launch Walkthrough" width="100%" /></a>
 
@@ -18,13 +18,13 @@ Cinematic 30s 16:9 720p sequence inspired by 'Multi-Scene Extension & Native Aud
 
 ## Source Post Summary
 
-> Muse Video 2 and Muse Image 2 have just been released! @AIatMeta cooking! The new video model can generate, extend, and edit footage with native audio generation. We're quickly moving from AI-generated clips to full cinematic storytelling. Check out this incredible showcase
+> Creator launch demo highlighting Muse Video 2 and Muse Image 2 generating, extending, and editing footage with synchronized native audio.
 
 — [@intheworldofai on X](https://x.com/intheworldofai/status/2133325253489172608), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 
-> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 
 ```bash
 curl --request POST \
@@ -40,4 +40,4 @@ curl --request POST \
 }'
 ```
 
-Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; shorter delivered clips bill by actual seconds; already-succeeded steps in chained workflows are billed separately (reconcile final settlement via `data.usage`).

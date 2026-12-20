@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-84` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Product Ad` · **Aspect Ratio**: `9:16` · **Duration**: `30s` · **Date**: `2026-12-19` · **Author**: [@Mattioo81](https://x.com/Mattioo81/status/2134345126852059329)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-84-french-ai-ugc-zero-shoot-creator-benchmark) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-84-french-ai-ugc-zero-shoot-creator-benchmark) · [Original X Post](https://x.com/Mattioo81/status/2134345126852059329)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-84-french-ai-ugc-zero-shoot-creator-benchmark) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-84-french-ai-ugc-zero-shoot-creator-benchmark) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/Mattioo81/status/2134345126852059329)
 
 <a href="https://x.com/Mattioo81/status/2134345126852059329"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-84-mattioo81-5f973c9aa1dd.webp" alt="French AI UGC Zero-Shoot Creator Benchmark (74-Clip Test)" width="100%" /></a>
 
@@ -24,7 +24,7 @@ Cinematic 30s 9:16 720p sequence inspired by 'French AI UGC Zero-Shoot Creator B
 
 ## Reproduce via BeatAPI (cURL)
 
-> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 
 ```bash
 curl --request POST \
@@ -40,4 +40,4 @@ curl --request POST \
 }'
 ```
 
-Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; shorter delivered clips bill by actual seconds; already-succeeded steps in chained workflows are billed separately (reconcile final settlement via `data.usage`).

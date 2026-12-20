@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-141` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `4:3` · **Duration**: `16s` · **Date**: `2026-12-19` · **Author**: [@harslan_ai](https://x.com/harslan_ai/status/2134365861750157461)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-141-nostalgic-childhood-car-ride-pretending-to-sleep) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-141-nostalgic-childhood-car-ride-pretending-to-sleep) · [Original X Post](https://x.com/harslan_ai/status/2134365861750157461)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-141-nostalgic-childhood-car-ride-pretending-to-sleep) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-141-nostalgic-childhood-car-ride-pretending-to-sleep) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/harslan_ai/status/2134365861750157461)
 
 <a href="https://x.com/harslan_ai/status/2134365861750157461"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-141-harslan_ai-1e82ac60f778.webp" alt="Nostalgic Childhood Car-Ride Pretending-to-Sleep Short (4:3)" width="100%" /></a>
 
@@ -24,7 +24,7 @@ Cinematic 16s 4:3 720p sequence inspired by 'Nostalgic Childhood Car-Ride Preten
 
 ## Reproduce via BeatAPI (cURL)
 
-> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Video output is 720p with native synced audio.
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 
 ```bash
 curl --request POST \
@@ -40,4 +40,4 @@ curl --request POST \
 }'
 ```
 
-Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; shorter delivered clips bill by actual seconds; already-succeeded steps in chained workflows are billed separately (reconcile final settlement via `data.usage`).

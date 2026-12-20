@@ -1,0 +1,43 @@
+# Markerless Motion-Capture + Muse Video 2 Hybrid Pipeline (12s)
+
+> **ID**: `mv2-203` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `3:4` · **Duration**: `12s` · **Date**: `2026-12-19` · **Author**: [@RedSessionGames](https://x.com/RedSessionGames/status/2134314959328673832)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-203-markerless-motion-capture-muse-video-2-hybrid) · [API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-203-markerless-motion-capture-muse-video-2-hybrid) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/RedSessionGames/status/2134314959328673832)
+
+<a href="https://x.com/RedSessionGames/status/2134314959328673832"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-203-redsessiongames-31b405f6ea28.webp" alt="Markerless Motion-Capture + Muse Video 2 Hybrid Pipeline (12s)" width="100%" /></a>
+
+## Technical Notes
+
+Verified X creator sighting (2026-12-19, Cinematic Audio) reproducible on BeatAPI `muse-video-2` at $0.01/sec (87.5% off Meta official $0.08/sec; 12s = $0.12). Supports 1-10 `reference_images` at $0 surcharge; output is 720p with always-on native audio.
+
+## Reproducible Prompt
+
+~~~~text
+Cinematic 12s 3:4 720p Muse Video 2 shot inspired by 'Markerless Motion-Capture + Muse Video 2 Hybrid Pipeline (12s)': 12-second vertical 3:4 character animation blending real-time motion-capture performance cues with Muse Video 2 photorealistic lighting and sound, rendered with stable subject identity, believable physical motion, and native synchronized spatial audio.
+~~~~
+
+## Source Post Summary
+
+> Game developer workflow note demonstrating strong results pairing markerless mocap references with Muse Video 2.
+
+— [@RedSessionGames on X](https://x.com/RedSessionGames/status/2134314959328673832), 2026-12-19
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-video-2",
+  "prompt": "Cinematic 12s 3:4 720p Muse Video 2 shot inspired by '"'"'Markerless Motion-Capture + Muse Video 2 Hybrid Pipeline (12s)'"'"': 12-second vertical 3:4 character animation blending real-time motion-capture performance cues with Muse Video 2 photorealistic lighting and sound, rendered with stable subject identity, believable physical motion, and native synchronized spatial audio.",
+  "duration": 12,
+  "aspect_ratio": "3:4"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 8s). For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount; shorter delivered clips bill by actual seconds; already-succeeded steps in chained workflows are billed separately (reconcile final settlement via `data.usage`).

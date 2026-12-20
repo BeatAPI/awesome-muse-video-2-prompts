@@ -1,45 +1,45 @@
-<p align="center"><a href="https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-hero"><img src="./assets/readme-hero.webp" alt="Awesome Muse Video 2 and Muse Image 2 Prompts" width="100%" /></a></p>
+<p align="center"><a href="https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-hero"><img src="./assets/readme-hero.webp" alt="Awesome Muse Video 2 Prompts" width="100%" /></a></p>
 
-# Awesome Muse Video 2 & Muse Image 2 Prompts
+# Awesome Muse Video 2 Prompts
 
-> **[Muse Video 2 API](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-video-api) · [Muse Image 2 API](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-image-api) · [Muse Video 2 Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-video-docs) · [Muse Image 2 Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-image-docs) · [Pricing ($0.01/s & $0.008/img)](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-pricing) · [API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-docs) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-dashboard) · [RapidAPI](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)**
+> **[Muse Video 2 API ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-video-api) · [Muse Video 2 Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-video-docs) · [Quick Guide](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-quick-guide) · [Pricing (87.5% Off)](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-pricing) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-dashboard) · [Sister Gallery: Muse Image 2 (213)](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [RapidAPI](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)**
 
 [Simplified Chinese](./README.zh-CN.md)
 
-**Watch Walkthroughs & Pricing Breakdowns (YouTube):** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [Muse Image 2 API: $0.008 Pricing, Text & 10-Image Edit Live Test](https://www.youtube.com/watch?v=APan4yUcGqQ) · [Muse Video 2 API Pricing: 125 Clips for $10? Real Costs at $0.01/s](https://www.youtube.com/watch?v=l9SFnLskI_A) · [Muse Video 2 API — 125 clips for 833.20 RUB (RU)](https://www.youtube.com/watch?v=Ugxzk2jEmuI) (`00:00` Live Test · `00:35` Image 2 Prompts · `01:12` `reference_images` JSON · `03:00` Pricing & Retries)
+**Watch Walkthroughs & Pricing Breakdowns (YouTube):** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [Muse Video 2 API Pricing: 125 Clips for $10? Real Costs at $0.01/s](https://www.youtube.com/watch?v=l9SFnLskI_A) · [Muse Video 2 API — 125 clips for 833.20 RUB (RU)](https://www.youtube.com/watch?v=Ugxzk2jEmuI) (`00:00` Live Test · `01:12` `reference_images` JSON · `03:00` Pricing & Retries)
 
-Curated, source-attributed prompt gallery of **234 verified X creator sightings** (**142** Muse Video 2 + **92** Muse Image 2, all backed by permanent R2 WebP previews) for **Meta Muse Video 2** (`muse-video-2`) and **Meta Muse Image 2** (`muse-image-2`) — built for reproducible API workflows on **BeatAPI**.
+Curated, source-attributed prompt gallery of **214 verified X creator sightings** for **Meta Muse Video 2** (`muse-video-2`) — all backed by permanent R2 WebP previews and copy-ready cURL payloads for **BeatAPI** (`$0.01/s`, **87.5% off** Meta's `$0.08/s` list price). Looking for still generation & 10-image editing? See our sister gallery: **[`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts)** (213 verified Muse Image 2 cases).
 
-## Independent Leaderboard Performance (Dec 2026 Release Window)
+## Independent Video Leaderboard Performance (Dec 2026 Release Window)
 
 - **Arena.ai Video Arena (blind human preference)**: **#1 Text-to-Video** (Elo `1,595` across 52 models), **#1 Image-to-Video** (Elo `1,580 ± 18`), and **#1 Video Edit** (Elo `1,451 ± 21`).
 - **Artificial Analysis Video Arena (AA-Video v2.1, 720p)**: **#1 Text-to-Video with Audio** (Elo `1,260`, 95% CI `1,247–1,273`), **#1 Video Edit** (Elo `1,255`), and **#3 Image-to-Video** (Elo `1,185`).
 - **DesignArena (Intelligence.ai multimodal blind eval)**: **#1 Multi-Image-to-Video** (Elo `~1,416`), leading second place by **more than 100 Elo points**.
-- **Arena.ai Image Arena (`muse-image-2`)**: **#4 Multi-Image Edit** (Elo `1,480 ± 6`), **#7 Single-Image Edit** (Elo `1,459 ± 7`), and **#7 Text-to-Image** (Elo `1,368 ± 8`).
 
-## Why Build With Muse Video 2 & Muse Image 2 on BeatAPI
+## Why Build With Muse Video 2 on BeatAPI
 
-| Capability | Meta Muse Video 2 (`muse-video-2`) | Meta Muse Image 2 (`muse-image-2`) |
-| --- | --- | --- |
-| **BeatAPI Endpoint** | `POST https://api.beatapi.io/v1/videos/tasks` | `POST https://api.beatapi.io/v1/images/tasks` |
-| **BeatAPI List Price** | **`$0.01 / sec`** (`4s = $0.04`, `10s = $0.10`, `30s = $0.30`) | **`$0.008 / image`** flat across all aspect ratios |
-| **vs Meta Official API** | **87.5% off / 8x cheaper** (Meta official `$0.08/sec`) | **20% off** (Meta official `$0.01/image`) |
-| **Resolution & Output** | 4–30 whole seconds, 720p / 24fps, **native synced spatial audio** | 1 image per task at native high-res output |
-| **Reference Inputs** | `reference_images`: 1–10 public HTTPS URLs (≤40 MB, `$0` surcharge) | `images`: 1–10 public HTTPS URLs (≤40 MB, `$0` surcharge) |
-| **Aspect Ratios** | `21:9`, `16:9` (default), `4:3`, `1:1`, `3:4`, `9:16` | `auto` (default), `1:1`, `16:9`, `9:16`, `4:3`, `3:4` |
-| **Failed Task Policy** | For `muse-video-2` (per-second billing), a failed task refunds that task's reserved amount (shorter delivered clips billed by actual seconds; already-succeeded steps in chained workflows are billed separately; final settlement in `data.usage`) | For `muse-image-2` (per-image billing), a failed task refunds that task's reserved amount (already-succeeded steps in chained workflows are billed separately; final settlement in `data.usage`) |
+| Capability | Meta Muse Video 2 (`muse-video-2`) on BeatAPI |
+| --- | --- |
+| **BeatAPI Endpoint** | `POST https://api.beatapi.io/v1/videos/tasks` |
+| **BeatAPI List Price** | **`$0.01 / sec`** (`4s = $0.04`, `10s = $0.10`, `30s = $0.30`) |
+| **vs Meta Official API** | **87.5% off / 8x cheaper** (Meta official `$0.08/sec`) |
+| **Resolution & Output** | `4`–`30` whole seconds, `720p` / `24fps`, **always-on native synced spatial audio** |
+| **Reference Inputs** | `reference_images`: `1`–`10` public HTTPS URLs (`≤40 MB` each, **`$0` surcharge**) |
+| **Aspect Ratios** | `21:9`, `16:9` (default), `4:3`, `1:1`, `3:4`, `9:16` |
+| **Failed Task Policy** | Per-second billing: a failed task refunds that task's reserved amount; shorter delivered clips bill by actual seconds; already-succeeded steps in chained workflows bill separately (final settlement in `data.usage`) |
 
 ## End-to-End Muse Image 2 -> Muse Video 2 Loop (`$0.108` for 10s)
 
-1. Generate or multi-reference edit hero keyframes with **`muse-image-2`** (`$0.008/img`, passing up to 10 references via `images`).
-2. Pass the returned HTTPS `output.url` straight into **`muse-video-2`** via `reference_images` (`$0.01/s`, 4–30s 720p with native dialogue, SFX, and spatial audio — **87.5% cheaper** than Meta's `$0.08/s` list rate).
-3. Upload local reference files first via `POST https://api.beatapi.io/v1/files`, attach an `Idempotency-Key` header for 24h retry safety, and poll `GET https://api.beatapi.io/v1/tasks/{task_id}` (or receive `callback_url` webhooks).
+1. Lock character, product, or layout keyframes first with **`muse-image-2`** (`$0.008/img` flat; see [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts)).
+2. Pass the returned HTTPS image URL directly into **`muse-video-2`** via `reference_images` (`$0.01/s`, 4–30s 720p with native dialogue, SFX, and spatial audio — **87.5% cheaper** than Meta's `$0.08/s` list rate).
+3. Upload local reference files via `POST https://api.beatapi.io/v1/files`, attach an `Idempotency-Key` header for 24h retry safety, and poll `GET https://api.beatapi.io/v1/tasks/{task_id}` (or use `callback_url` webhooks).
 
-## BeatAPI Muse 2 Open-Source Ecosystem (5 Repositories)
+## BeatAPI Muse 2 Open-Source Ecosystem (6 Repositories)
 
 | Repository | Purpose |
 | --- | --- |
-| [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) | This repo — 234 source-attributed X cases, permanent R2 visual gallery & copy-ready cURL pages |
+| [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) | This repo — 214 verified Muse Video 2 X cases, permanent R2 visual wall & copy-ready cURL pages |
+| [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts) | Sister gallery — 213 verified Muse Image 2 X cases (`$0.008/img`, 10-image edit `$0` surcharge) |
 | [`BeatAPI/muse-video-2-api`](https://github.com/BeatAPI/muse-video-2-api) | Production API starter kit (Python, Node.js, TypeScript, cURL) for `muse-video-2` & `muse-image-2` |
 | [`BeatAPI/muse-video-2-mcp`](https://github.com/BeatAPI/muse-video-2-mcp) | Model Context Protocol (MCP) server for AI coding agents & creative assistants |
 | [`BeatAPI/n8n-nodes-muse-video-2`](https://github.com/BeatAPI/n8n-nodes-muse-video-2) | Native n8n workflow templates & community node for automated video/image pipelines |
@@ -47,17 +47,16 @@ Curated, source-attributed prompt gallery of **234 verified X creator sightings*
 
 ## Contents
 
-- [Muse Video 2 Showcase (142 Cases · 27 Featured Visuals)](#muse-video-2-showcase)
-- [Muse Image 2 Showcase (92 Cases · 12 Featured Visuals)](#muse-image-2-showcase)
-- [BeatAPI Official Resources & 5-Repo Ecosystem](#beatapi-official-resources)
+- [Muse Video 2 Showcase (214 Cases · 30 Featured Visuals)](#muse-video-2-showcase)
+- [BeatAPI Official Resources & 6-Repo Ecosystem](#beatapi-official-resources)
 
-Cataloging **234** verified X creator sightings (**142** Muse Video 2 + **92** Muse Image 2, all **234/234** backed by permanent R2 WebP thumbnails, with **39** curated visual showcase cards above the full tables; [download structured catalog data/cases.json](./data/cases.json)).
+Cataloging **214** verified Muse Video 2 X creator sightings (all **214/214** backed by permanent R2 WebP thumbnails, with **30** curated full-row 3-column showcase cards above the complete index; [download structured catalog data/cases.json](./data/cases.json)).
 
 <a name="muse-video-2-showcase"></a>
 
-## Muse Video 2 Showcase (142 Cases · $0.01/s · 720p + Native Synced Audio)
+## Muse Video 2 Showcase (214 Cases · $0.01/s · 720p + Native Synced Audio)
 
-**27** curated high-resolution visual showcases in a 3-column grid. Click any card for the full reproducible prompt and BeatAPI cURL snippet, or expand the table below for all **142** video cases.
+**30** curated high-resolution visual showcases in a 3-column × 10-row grid. Click any card for the full reproducible prompt and BeatAPI cURL snippet, or expand the table below for all **214** video cases.
 
 <table>
 <tr>
@@ -240,10 +239,30 @@ Cataloging **234** verified X creator sightings (**142** Muse Video 2 + **92** M
 <sub>16:9 · 20s · Product Ad</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mv2-147-red-light-30s-one-shot-neon-anime.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-147-drew_ai_arts-73ac406268ba.webp" alt="Red Light: 30s One-Shot Neon Anime Street Race" width="100%" /></a><br>
+<a href="./prompts/mv2-147-red-light-30s-one-shot-neon-anime.md"><strong>Red Light: 30s One-Shot Neon Anime Street Race</strong></a><br>
+<a href="https://x.com/Drew_AI_Arts/status/2134514532760289429">@Drew_AI_Arts</a> · <a href="./prompts/mv2-147-red-light-30s-one-shot-neon-anime.md">Details</a><br>
+<sub>16:9 · 30s · Anime &amp; Stylized</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mv2-164-two-character-natural-dialogue-performance-breakdown.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-164-victorinfocus-a2b6b75ae149.webp" alt="Two-Character Natural Dialogue Performance Breakdown" width="100%" /></a><br>
+<a href="./prompts/mv2-164-two-character-natural-dialogue-performance-breakdown.md"><strong>Two-Character Natural Dialogue Performance Breakdown</strong></a><br>
+<a href="https://x.com/VictorInFocus/status/2134439680439448038">@VictorInFocus</a> · <a href="./prompts/mv2-164-two-character-natural-dialogue-performance-breakdown.md">Details</a><br>
+<sub>16:9 · 30s · Product Ad</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mv2-191-early-access-holiday-narrative-short-film-snowy.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-191-jasonzada-8dacbe7570ab.webp" alt="Early-Access Holiday Narrative Short Film (Snowy Night)" width="100%" /></a><br>
+<a href="./prompts/mv2-191-early-access-holiday-narrative-short-film-snowy.md"><strong>Early-Access Holiday Narrative Short Film (Snowy Night)</strong></a><br>
+<a href="https://x.com/jasonzada/status/2133697300182741116">@jasonzada</a> · <a href="./prompts/mv2-191-early-access-holiday-narrative-short-film-snowy.md">Details</a><br>
+<sub>16:9 · 30s · Character Consistency</sub>
+</td>
+</tr>
 </table>
 
 <details>
-<summary><strong>Browse all 142 Muse Video 2 cases (full index table)</strong></summary>
+<summary><strong>Browse all 214 Muse Video 2 cases (full index table)</strong></summary>
 
 | ID | Case | Author | Category | Specs | Details |
 | --- | --- | --- | --- | --- | --- |
@@ -359,7 +378,7 @@ Cataloging **234** verified X creator sightings (**142** Muse Video 2 + **92** M
 | `mv2-110` | Trading Card Promo Animation With Multi-Take Editing | [@0x0funky](https://x.com/0x0funky/status/2133605371780735324) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-110-trading-card-promo-animation-with-multi-take.md) |
 | `mv2-111` | Meta Leadership Launch Overview: Memes to Long-Form Video | [@vishalshahis](https://x.com/vishalshahis/status/2133328923102773656) | Official Launch | `16:9` · `30s` | [Details](./prompts/mv2-111-meta-leadership-launch-overview-memes-to-long.md) |
 | `mv2-112` | Agent-Orchestrated Virtual Pop Star Music Video Showcase | [@sappyalien](https://x.com/sappyalien/status/2134331750922981432) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-112-agent-orchestrated-virtual-pop-star-music-video.md) |
-| `mv2-113` | Runway: Paris Fashion Week Backstage Crisis Short Film | [@WorldEverett](https://x.com/WorldEverett/status/2134287944647139789) | Multi-Shot | `16:9` · `30s` | [Details](./prompts/mv2-113-runway-paris-fashion-week-backstage-crisis-short.md) |
+| `mv2-113` | Catwalk: Paris Fashion Week Backstage Crisis Short Film | [@WorldEverett](https://x.com/WorldEverett/status/2134287944647139789) | Multi-Shot | `16:9` · `30s` | [Details](./prompts/mv2-113-catwalk-paris-fashion-week-backstage-crisis.md) |
 | `mv2-114` | Turkish Dialogue & Singing Text-to-Video Audio Test | [@ozansihay](https://x.com/ozansihay/status/2133335862767137186) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-114-turkish-dialogue-singing-text-to-video-audio.md) |
 | `mv2-115` | Multi-Scene Extension & Native Audio Launch Walkthrough | [@intheworldofai](https://x.com/intheworldofai/status/2133325253489172608) | Multi-Shot | `16:9` · `30s` | [Details](./prompts/mv2-115-multi-scene-extension-native-audio-launch-walkthrough.md) |
 | `mv2-116` | Launch Day Viral Short Clip Quality Test (10s) | [@thesoragirls](https://x.com/thesoragirls/status/2133323120572588151) | Cinematic Audio | `16:9` · `10s` | [Details](./prompts/mv2-116-launch-day-viral-short-clip-quality-test.md) |
@@ -389,211 +408,93 @@ Cataloging **234** verified X creator sightings (**142** Muse Video 2 + **92** M
 | `mv2-140` | 30-Second Portrait Format Realism Comparison Clip | [@codewithjerry01](https://x.com/codewithjerry01/status/2134454186817290372) | Cinematic Audio | `3:4` · `30s` | [Details](./prompts/mv2-140-30-second-portrait-format-realism-comparison-clip.md) |
 | `mv2-141` | Nostalgic Childhood Car-Ride Pretending-to-Sleep Short (4:3) | [@harslan_ai](https://x.com/harslan_ai/status/2134365861750157461) | Cinematic Audio | `4:3` · `16s` | [Details](./prompts/mv2-141-nostalgic-childhood-car-ride-pretending-to-sleep.md) |
 | `mv2-142` | Anime Character Recovery Behind Cargo Container (6s) | [@aoiro5079](https://x.com/aoiro5079/status/2134324502570172681) | Anime & Stylized | `3:4` · `6s` | [Details](./prompts/mv2-142-anime-character-recovery-behind-cargo-container-6s.md) |
-
-</details>
-
-<a name="muse-image-2-showcase"></a>
-
-## Muse Image 2 Showcase (92 Cases · $0.008/img Flat Across All Aspect Ratios)
-
-**12** curated high-resolution image showcases in a 3-column grid, followed by the full index of all **92** Muse Image 2 cases and individual detail pages.
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-03-official-launch-showcase-muse-image-2.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-03-hjshah9-cd22de06ed6c.webp" alt="Official Launch Showcase: Muse Image 2 &amp; Video 2" width="100%" /></a><br>
-<a href="./prompts/mi2-03-official-launch-showcase-muse-image-2.md"><strong>Official Launch Showcase: Muse Image 2 &amp; Video 2</strong></a><br>
-<a href="https://x.com/hjshah9/status/2133344301606441077">@hjshah9</a> · <a href="./prompts/mi2-03-official-launch-showcase-muse-image-2.md">Details</a><br>
-<sub>16:9 · Official Launch</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-05-precision-face-swap-preserving-natural-hairline.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-05-tomlikesrobots-d741ce2ed73f.webp" alt="Precision Face Swap Preserving Natural Hairline" width="100%" /></a><br>
-<a href="./prompts/mi2-05-precision-face-swap-preserving-natural-hairline.md"><strong>Precision Face Swap Preserving Natural Hairline</strong></a><br>
-<a href="https://x.com/TomLikesRobots/status/2133516805977055387">@TomLikesRobots</a> · <a href="./prompts/mi2-05-precision-face-swap-preserving-natural-hairline.md">Details</a><br>
-<sub>16:9 · Photo Edit</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-06-hinakelos-4b6e6bf354af.webp" alt="Warm Photorealistic Character Portrait Generation" width="100%" /></a><br>
-<a href="./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md"><strong>Warm Photorealistic Character Portrait Generation</strong></a><br>
-<a href="https://x.com/hinakelos/status/2133543703654625528">@hinakelos</a> · <a href="./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md">Details</a><br>
-<sub>16:9 · Photorealism</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-07-taa0802-69414e1c70fb.webp" alt="Snowy Shopping Street Crimson Coat Dual-Reference Edit" width="100%" /></a><br>
-<a href="./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md"><strong>Snowy Shopping Street Crimson Coat Dual-Reference Edit</strong></a><br>
-<a href="https://x.com/taa0802/status/2133503721560748498">@taa0802</a> · <a href="./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md">Details</a><br>
-<sub>16:9 · Infographic &amp; Text</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-09-text-to-image-typography-detail-fidelity.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-09-jinosabu1999-d0221705edc3.webp" alt="Text-to-Image Typography &amp; Detail Fidelity Test" width="100%" /></a><br>
-<a href="./prompts/mi2-09-text-to-image-typography-detail-fidelity.md"><strong>Text-to-Image Typography &amp; Detail Fidelity Test</strong></a><br>
-<a href="https://x.com/JinoSabu1999/status/2133384197771571521">@JinoSabu1999</a> · <a href="./prompts/mi2-09-text-to-image-typography-detail-fidelity.md">Details</a><br>
-<sub>16:9 · Infographic &amp; Text</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-10-solving-multi-shot-character-consistency-for.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-10-braintivity_x-1d864a1ce53d.webp" alt="Solving Multi-Shot Character Consistency for YouTube" width="100%" /></a><br>
-<a href="./prompts/mi2-10-solving-multi-shot-character-consistency-for.md"><strong>Solving Multi-Shot Character Consistency for YouTube</strong></a><br>
-<a href="https://x.com/Braintivity_X/status/2133549166672458051">@Braintivity_X</a> · <a href="./prompts/mi2-10-solving-multi-shot-character-consistency-for.md">Details</a><br>
-<sub>16:9 · Photo Edit</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-11-timliu92-f554072a36c0.webp" alt="Chinese Poster, Hand Realism, Counting &amp; Infographic Test" width="100%" /></a><br>
-<a href="./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md"><strong>Chinese Poster, Hand Realism, Counting &amp; Infographic Test</strong></a><br>
-<a href="https://x.com/timliu92/status/2133424287424164341">@timliu92</a> · <a href="./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md">Details</a><br>
-<sub>16:9 · Photorealism</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-14-season-only-edit-while-locking-street.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-14-xxmanprompts-554154e5dc9f.webp" alt="Season-Only Edit While Locking Street Sign Text" width="100%" /></a><br>
-<a href="./prompts/mi2-14-season-only-edit-while-locking-street.md"><strong>Season-Only Edit While Locking Street Sign Text</strong></a><br>
-<a href="https://x.com/XXmanPrompts/status/2133444874309648871">@XXmanPrompts</a> · <a href="./prompts/mi2-14-season-only-edit-while-locking-street.md">Details</a><br>
-<sub>16:9 · Infographic &amp; Text</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-17-hyper-realistic-handwritten-note-typography-test.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-17-rishabhxai-6466d24632db.webp" alt="Hyper-Realistic Handwritten Note Typography Test" width="100%" /></a><br>
-<a href="./prompts/mi2-17-hyper-realistic-handwritten-note-typography-test.md"><strong>Hyper-Realistic Handwritten Note Typography Test</strong></a><br>
-<a href="https://x.com/rishabhxAi/status/2133334751096528979">@rishabhxAi</a> · <a href="./prompts/mi2-17-hyper-realistic-handwritten-note-typography-test.md">Details</a><br>
-<sub>16:9 · Infographic &amp; Text</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-18-jaidcel-46e643b47c7f.webp" alt="Editorial Visual Style &amp; Lighting Consistency Study" width="100%" /></a><br>
-<a href="./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md"><strong>Editorial Visual Style &amp; Lighting Consistency Study</strong></a><br>
-<a href="https://x.com/Jaidcel/status/2133441843685917022">@Jaidcel</a> · <a href="./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md">Details</a><br>
-<sub>16:9 · Photo Edit</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-39-encyclopedia-of-light-75-curated-muse-image.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-39-uniyume-e09a8dc619f2.webp" alt="Encyclopedia of Light: 75 Curated Muse Image 2 Lighting Prompts" width="100%" /></a><br>
-<a href="./prompts/mi2-39-encyclopedia-of-light-75-curated-muse-image.md"><strong>Encyclopedia of Light: 75 Curated Muse Image 2 Lighting Prompts</strong></a><br>
-<a href="https://x.com/uniyume/status/2133767198573244791">@uniyume</a> · <a href="./prompts/mi2-39-encyclopedia-of-light-75-curated-muse-image.md">Details</a><br>
-<sub>3:4 · Stylized Art</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-41-structured-json-prompt-candid-9-16-smartphone.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-41-chrisonss-adc31385da32.webp" alt="Structured JSON Prompt: Candid 9:16 Smartphone Lifestyle Portrait" width="100%" /></a><br>
-<a href="./prompts/mi2-41-structured-json-prompt-candid-9-16-smartphone.md"><strong>Structured JSON Prompt: Candid 9:16 Smartphone Lifestyle Portrait</strong></a><br>
-<a href="https://x.com/chrisonss/status/2134261702250156428">@chrisonss</a> · <a href="./prompts/mi2-41-structured-json-prompt-candid-9-16-smartphone.md">Details</a><br>
-<sub>9:16 · Benchmark Leaderboard</sub>
-</td>
-</tr>
-</table>
-
-<details>
-<summary><strong>Browse all 92 Muse Image 2 cases (full index table)</strong></summary>
-
-| ID | Case | Author | Category | Aspect | Details |
-| --- | --- | --- | --- | --- | --- |
-| `mi2-01` | DesignArena #1 Multi-Image-to-Video & Benchmark Report | [@Intelligence_ai](https://x.com/Intelligence_ai/status/2133322075997983214) | Benchmark Leaderboard | `16:9` | [Details](./prompts/mi2-01-designarena-1-multi-image-to-video.md) |
-| `mi2-02` | Arena.ai Video Arena Triple #1 Announcement | [@arena](https://x.com/arena/status/2133330905263702017) | Benchmark Leaderboard | `16:9` | [Details](./prompts/mi2-02-arena-ai-video-arena-triple-1.md) |
-| `mi2-03` | Official Launch Showcase: Muse Image 2 & Video 2 | [@hjshah9](https://x.com/hjshah9/status/2133344301606441077) | Official Launch | `16:9` | [Details](./prompts/mi2-03-official-launch-showcase-muse-image-2.md) |
-| `mi2-04` | Arena.ai Image Arena Top-Tier Ranking & Cost Report | [@arena](https://x.com/arena/status/2133339114162512208) | Benchmark Leaderboard | `16:9` | [Details](./prompts/mi2-04-arena-ai-image-arena-top-tier.md) |
-| `mi2-05` | Precision Face Swap Preserving Natural Hairline | [@TomLikesRobots](https://x.com/TomLikesRobots/status/2133516805977055387) | Photo Edit | `16:9` | [Details](./prompts/mi2-05-precision-face-swap-preserving-natural-hairline.md) |
-| `mi2-06` | Warm Photorealistic Character Portrait Generation | [@hinakelos](https://x.com/hinakelos/status/2133543703654625528) | Photorealism | `16:9` | [Details](./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md) |
-| `mi2-07` | Snowy Shopping Street Crimson Coat Dual-Reference Edit | [@taa0802](https://x.com/taa0802/status/2133503721560748498) | Infographic & Text | `16:9` | [Details](./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md) |
-| `mi2-08` | Closed-Loop AI Creative Workflow Analysis | [@U9gjt](https://x.com/U9gjt/status/2133383317089353898) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-08-closed-loop-ai-creative-workflow-analysis.md) |
-| `mi2-09` | Text-to-Image Typography & Detail Fidelity Test | [@JinoSabu1999](https://x.com/JinoSabu1999/status/2133384197771571521) | Infographic & Text | `16:9` | [Details](./prompts/mi2-09-text-to-image-typography-detail-fidelity.md) |
-| `mi2-10` | Solving Multi-Shot Character Consistency for YouTube | [@Braintivity_X](https://x.com/Braintivity_X/status/2133549166672458051) | Photo Edit | `16:9` | [Details](./prompts/mi2-10-solving-multi-shot-character-consistency-for.md) |
-| `mi2-11` | Chinese Poster, Hand Realism, Counting & Infographic Test | [@timliu92](https://x.com/timliu92/status/2133424287424164341) | Photorealism | `16:9` | [Details](./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md) |
-| `mi2-12` | Rainy Convenience Store Multi-Clip Continuity Guide | [@Viho_Huangg](https://x.com/Viho_Huangg/status/2133496957859725430) | Infographic & Text | `16:9` | [Details](./prompts/mi2-12-rainy-convenience-store-multi-clip-continuity.md) |
-| `mi2-13` | Rapid Iteration Economics at Sub-Cent Image Pricing | [@mhykhael](https://x.com/mhykhael/status/2133510015428473005) | Stylized Art | `16:9` | [Details](./prompts/mi2-13-rapid-iteration-economics-at-sub-cent.md) |
-| `mi2-14` | Season-Only Edit While Locking Street Sign Text | [@XXmanPrompts](https://x.com/XXmanPrompts/status/2133444874309648871) | Infographic & Text | `16:9` | [Details](./prompts/mi2-14-season-only-edit-while-locking-street.md) |
-| `mi2-15` | AI Media Release Roundup: Muse Video 2 & Image 2 | [@aiZttt__](https://x.com/aiZttt__/status/2133399154122764384) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-15-ai-media-release-roundup-muse-video.md) |
-| `mi2-16` | Video Extension & Targeted Outfit Editing Breakdown | [@CrisSL0617](https://x.com/CrisSL0617/status/2133554484886265994) | Infographic & Text | `16:9` | [Details](./prompts/mi2-16-video-extension-targeted-outfit-editing-breakdown.md) |
-| `mi2-17` | Hyper-Realistic Handwritten Note Typography Test | [@rishabhxAi](https://x.com/rishabhxAi/status/2133334751096528979) | Infographic & Text | `16:9` | [Details](./prompts/mi2-17-hyper-realistic-handwritten-note-typography-test.md) |
-| `mi2-18` | Editorial Visual Style & Lighting Consistency Study | [@Jaidcel](https://x.com/Jaidcel/status/2133441843685917022) | Photo Edit | `16:9` | [Details](./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md) |
-| `mi2-19` | Generational Leap: Same-Prompt Layout & Quality Upgrade | [@eiji_who](https://x.com/eiji_who/status/2133535242778780126) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-19-generational-leap-same-prompt-layout-quality.md) |
-| `mi2-20` | Photorealistic Portrait Lighting & Texture Showcase | [@nxrskyz](https://x.com/nxrskyz/status/2133409275326410867) | Photorealism | `16:9` | [Details](./prompts/mi2-20-photorealistic-portrait-lighting-texture-showcase.md) |
-| `mi2-21` | Multi-Turn Identity Lock & Natural-Language Edit Overview | [@Node_Park](https://x.com/Node_Park/status/2133356770060034391) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-21-multi-turn-identity-lock-natural-language.md) |
-| `mi2-22` | Cross-Platform Image & Video Creation Rollout | [@AndruEdwards](https://x.com/AndruEdwards/status/2133384302071103743) | Photo Edit | `16:9` | [Details](./prompts/mi2-22-cross-platform-image-video-creation-rollout.md) |
-| `mi2-23` | Arena.ai #7 Text-to-Image & High-Value Unit Cost | [@DavidAmal](https://x.com/DavidAmal/status/2133385969349128559) | Infographic & Text | `16:9` | [Details](./prompts/mi2-23-arena-ai-7-text-to-image.md) |
-| `mi2-24` | Stylized Character Consistency Benchmark Pass | [@c4chaos](https://x.com/c4chaos/status/2133459952626975141) | Character Consistency | `16:9` | [Details](./prompts/mi2-24-stylized-character-consistency-benchmark-pass.md) |
-| `mi2-25` | Major Realism & Editing Upgrade Highlights | [@thestherfaith](https://x.com/thestherfaith/status/2133451027730890825) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-25-major-realism-editing-upgrade-highlights.md) |
-| `mi2-26` | API Cost Breakdown for Video & Image Production | [@lis1091fu](https://x.com/lis1091fu/status/2133527376583709067) | Photo Edit | `16:9` | [Details](./prompts/mi2-26-api-cost-breakdown-for-video-image.md) |
-| `mi2-27` | 30-Second Short-Form Video & Image Pipeline Impact | [@xminipopo](https://x.com/xminipopo/status/2133353365388349457) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-27-30-second-short-form-video-image.md) |
-| `mi2-28` | Photorealistic Portrait Composition Experiment | [@burakbuilds](https://x.com/burakbuilds/status/2133392150469689717) | Photorealism | `16:9` | [Details](./prompts/mi2-28-photorealistic-portrait-composition-experiment.md) |
-| `mi2-29` | Stylized Illustration Polish & Color Harmony Test | [@AI_Akari_AI](https://x.com/AI_Akari_AI/status/2133488127935426813) | Stylized Art | `16:9` | [Details](./prompts/mi2-29-stylized-illustration-polish-color-harmony-test.md) |
-| `mi2-30` | From Static Image Generation to Unified Video Stories | [@zabracloud](https://x.com/zabracloud/status/2133472737696026747) | Character Consistency | `16:9` | [Details](./prompts/mi2-30-from-static-image-generation-to-unified.md) |
-| `mi2-31` | Dawnbird Character Posters & Animated Worldbuilding | [@Rundudu](https://x.com/Rundudu/status/2133446074903982566) | Infographic & Text | `16:9` | [Details](./prompts/mi2-31-dawnbird-character-posters-animated-worldbuilding.md) |
-| `mi2-32` | Closed-Loop Marketing Pipeline: Image 2 to Video 2 | [@vadimchoi](https://x.com/vadimchoi/status/2133460380412444689) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-32-closed-loop-marketing-pipeline-image-2.md) |
-| `mi2-33` | Arabic Infographic Layout Generated Inside Chat | [@Als3ditec](https://x.com/Als3ditec/status/2133458422544691363) | Infographic & Text | `16:9` | [Details](./prompts/mi2-33-arabic-infographic-layout-generated-inside-chat.md) |
-| `mi2-34` | Triple Arena #1 Comeback & Sub-Cent Image Pricing | [@chlovelyn](https://x.com/chlovelyn/status/2133484846605345027) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-34-triple-arena-1-comeback-sub-cent.md) |
-| `mi2-35` | Hands-On Dual Test of Muse Image 2 & Video 2 | [@dalao10944075](https://x.com/dalao10944075/status/2133372298120114402) | Photo Edit | `16:9` | [Details](./prompts/mi2-35-hands-on-dual-test-of-muse.md) |
-| `mi2-36` | High-Clarity Photorealistic Render First Look | [@DylanBishopX](https://x.com/DylanBishopX/status/2133372877068226650) | Photorealism | `16:9` | [Details](./prompts/mi2-36-high-clarity-photorealistic-render-first-look.md) |
-| `mi2-37` | Photorealism & Prompt Adherence Blind Evaluation | [@ImageGardener](https://x.com/ImageGardener/status/2133468912540954726) | Photorealism | `16:9` | [Details](./prompts/mi2-37-photorealism-prompt-adherence-blind-evaluation.md) |
-| `mi2-38` | Release Summary: Specs, Benchmarks & API Pricing | [@qinmeng827](https://x.com/qinmeng827/status/2133416906832891904) | Infographic & Text | `16:9` | [Details](./prompts/mi2-38-release-summary-specs-benchmarks-api-pricing.md) |
-| `mi2-39` | Encyclopedia of Light: 75 Curated Muse Image 2 Lighting Prompts | [@uniyume](https://x.com/uniyume/status/2133767198573244791) | Stylized Art | `3:4` | [Details](./prompts/mi2-39-encyclopedia-of-light-75-curated-muse-image.md) |
-| `mi2-40` | Japanese One-Sheet Guide: Muse Image 2 & Video 2 Capabilities | [@_made_by_joy](https://x.com/_made_by_joy/status/2133370137608847865) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-40-japanese-one-sheet-guide-muse-image-2.md) |
-| `mi2-41` | Structured JSON Prompt: Candid 9:16 Smartphone Lifestyle Portrait | [@chrisonss](https://x.com/chrisonss/status/2134261702250156428) | Benchmark Leaderboard | `9:16` | [Details](./prompts/mi2-41-structured-json-prompt-candid-9-16-smartphone.md) |
-| `mi2-42` | Festive Holiday Scene Adaptation Portrait Study | [@glum_ai](https://x.com/glum_ai/status/2133917521170629022) | Photorealism | `9:16` | [Details](./prompts/mi2-42-festive-holiday-scene-adaptation-portrait-study.md) |
-| `mi2-43` | One-Shot Phone Flash & Candid Framing Realism Study | [@mukuarchives](https://x.com/mukuarchives/status/2133779254353768881) | Infographic & Text | `9:16` | [Details](./prompts/mi2-43-one-shot-phone-flash-candid-framing-realism.md) |
-| `mi2-44` | Ad Creative Unit Economics & Performance Media Breakdown | [@ArefBuilder](https://x.com/ArefBuilder/status/2133926255775093151) | Benchmark Leaderboard | `3:4` | [Details](./prompts/mi2-44-ad-creative-unit-economics-performance-media-breakdown.md) |
-| `mi2-45` | December 2026 Text-to-Image Capability Matrix Overview | [@kanamilinda](https://x.com/kanamilinda/status/2134499447019282900) | Benchmark Leaderboard | `3:4` | [Details](./prompts/mi2-45-december-2026-text-to-image-capability-matrix.md) |
-| `mi2-46` | Continuity-First Production Pipeline: Image Keyframes to 30s Video | [@vipxpf](https://x.com/vipxpf/status/2134250409451815149) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-46-continuity-first-production-pipeline-image-keyframes-to.md) |
-| `mi2-47` | Same-Prompt Latency & Cost Study: Desk Robot Watering Plant | [@SAMHE2](https://x.com/SAMHE2/status/2133828094318567769) | Image -> Video Workflow | `1:1` | [Details](./prompts/mi2-47-same-prompt-latency-cost-study-desk-robot.md) |
-| `mi2-48` | Muse Image 2 & Video 2 Unified Creative Agent Launch Brief | [@ApollonVisual](https://x.com/ApollonVisual/status/2133523044417110475) | Image -> Video Workflow | `4:3` | [Details](./prompts/mi2-48-muse-image-2-video-2-unified-creative.md) |
-| `mi2-49` | Rainy-Night Cat Detective Storyboard Keyframe Prompt Workflow | [@QingZai46511](https://x.com/QingZai46511/status/2133962446293340430) | Image -> Video Workflow | `1:1` | [Details](./prompts/mi2-49-rainy-night-cat-detective-storyboard-keyframe-prompt.md) |
-| `mi2-50` | Cross-Surface Distribution & 30s Synced Media Release Summary | [@MarcoCerux](https://x.com/MarcoCerux/status/2133688699460211017) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-50-cross-surface-distribution-30s-synced-media-release.md) |
-| `mi2-51` | Low-Resolution Candid Nighttime Selfie Texture Study | [@CratePW](https://x.com/CratePW/status/2134421501801558022) | Photorealism | `9:16` | [Details](./prompts/mi2-51-low-resolution-candid-nighttime-selfie-texture-study.md) |
-| `mi2-52` | JSON vs Prose Prompt A/B Evaluation on Muse Image 2 | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134468704759054753) | Benchmark Leaderboard | `9:16` | [Details](./prompts/mi2-52-json-vs-prose-prompt-a-b-evaluation.md) |
-| `mi2-53` | Zero-Edit Straight-Out-of-Model Single-Prompt Portrait | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134412358013579629) | Photo Edit | `9:16` | [Details](./prompts/mi2-53-zero-edit-straight-out-of-model-single.md) |
-| `mi2-54` | Rainforest Verbatim-JSON Structured Prompt Visual Proof | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134535703241638097) | Infographic & Text | `3:4` | [Details](./prompts/mi2-54-rainforest-verbatim-json-structured-prompt-visual-proof.md) |
-| `mi2-55` | Levitating Sorceress Over Cloud Sea With Circling Cranes | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134521053510807824) | Stylized Art | `9:16` | [Details](./prompts/mi2-55-levitating-sorceress-over-cloud-sea-with-circling.md) |
-| `mi2-56` | Five-Character Coordinated Armor Lineup Single-Frame Test | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134521955705667924) | Benchmark Leaderboard | `9:16` | [Details](./prompts/mi2-56-five-character-coordinated-armor-lineup-single-frame.md) |
-| `mi2-57` | Poolside Verbatim-JSON Photorealism Proof | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134532919591137493) | Infographic & Text | `9:16` | [Details](./prompts/mi2-57-poolside-verbatim-json-photorealism-proof.md) |
-| `mi2-58` | Official Character Sheet to Multi-Style Video Workflow | [@alexandr_wang](https://x.com/alexandr_wang/status/2133324285171421384) | Official Launch | `4:3` | [Details](./prompts/mi2-58-official-character-sheet-to-multi-style-video.md) |
-| `mi2-59` | Japanese Technical Spec Summary: 10-Ref Synthesis & 4.6MP Output | [@old_pgmrs_will](https://x.com/old_pgmrs_will/status/2133354819482218509) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-59-japanese-technical-spec-summary-10-ref-synthesis.md) |
-| `mi2-60` | Ultra-Detailed High-Resolution Photorealism First Look | [@ianmiles](https://x.com/ianmiles/status/2134085425291522211) | Photorealism | `16:9` | [Details](./prompts/mi2-60-ultra-detailed-high-resolution-photorealism-first-look.md) |
-| `mi2-61` | Weekly Usage Quota & High-Volume API Cost Comparison Note | [@sep_is_heim](https://x.com/sep_is_heim/status/2133352391164809445) | Photorealism | `16:9` | [Details](./prompts/mi2-61-weekly-usage-quota-high-volume-api-cost.md) |
-| `mi2-62` | Persian Creator Photorealism & Lighting Fidelity Showcase | [@itsavanik](https://x.com/itsavanik/status/2133834677639057615) | Photorealism | `1:1` | [Details](./prompts/mi2-62-persian-creator-photorealism-lighting-fidelity-showcase.md) |
-| `mi2-63` | Japanese Leaderboard Summary: Dual #1 Quality & Cost-Efficiency | [@percell100](https://x.com/percell100/status/2133870487214133329) | Benchmark Leaderboard | `4:3` | [Details](./prompts/mi2-63-japanese-leaderboard-summary-dual-1-quality-cost.md) |
-| `mi2-64` | Adventure Game 4-Character Keyframe Sheet for 10s Animation | [@emmyb0y](https://x.com/emmyb0y/status/2134078567789347102) | Image -> Video Workflow | `9:16` | [Details](./prompts/mi2-64-adventure-game-4-character-keyframe-sheet-for.md) |
-| `mi2-65` | Chinese Editorial Breakdown: 720p Pricing & Edit Billing Nuances | [@willwang_xx](https://x.com/willwang_xx/status/2133895062643962042) | Benchmark Leaderboard | `16:9` | [Details](./prompts/mi2-65-chinese-editorial-breakdown-720p-pricing-edit-billing.md) |
-| `mi2-66` | Winter Citrus Weather-Map Cozy Anime Illustration | [@riddi0908](https://x.com/riddi0908/status/2134235250352111617) | Stylized Art | `4:3` | [Details](./prompts/mi2-66-winter-citrus-weather-map-cozy-anime-illustration.md) |
-| `mi2-67` | Honest Typography Stress Test: Rare Chinese Character Rendering | [@Ralfhe0408](https://x.com/Ralfhe0408/status/2133541498633453743) | Infographic & Text | `16:9` | [Details](./prompts/mi2-67-honest-typography-stress-test-rare-chinese-character.md) |
-| `mi2-68` | Per-Second API Pricing Transparency & Workflow Cost Guide | [@AI_Wushuang](https://x.com/AI_Wushuang/status/2133570467529122075) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-68-per-second-api-pricing-transparency-workflow-cost.md) |
-| `mi2-69` | Solo Creator Client Pitch: Storyboard Frame to Synced Video | [@nusagain](https://x.com/nusagain/status/2134109210409402432) | Image -> Video Workflow | `3:4` | [Details](./prompts/mi2-69-solo-creator-client-pitch-storyboard-frame-to.md) |
-| `mi2-70` | Arena.ai Video Arena Sweep Editorial Summary Card | [@EugenioFierro3](https://x.com/EugenioFierro3/status/2133675742546239704) | Benchmark Leaderboard | `1:1` | [Details](./prompts/mi2-70-arena-ai-video-arena-sweep-editorial-summary.md) |
-| `mi2-71` | Continuous Shot Extension & 10-Reference Image Editing Overview | [@langbenai](https://x.com/langbenai/status/2133595970030207226) | Image -> Video Workflow | `3:4` | [Details](./prompts/mi2-71-continuous-shot-extension-10-reference-image-editing.md) |
-| `mi2-72` | Screenshot-to-Stylized Character Redesign Portrait Edit | [@gachopopo](https://x.com/gachopopo/status/2134265931606208539) | Photo Edit | `9:16` | [Details](./prompts/mi2-72-screenshot-to-stylized-character-redesign-portrait-edit.md) |
-| `mi2-73` | High Value-to-Quality Photorealistic Portrait Showcase | [@largoRomance](https://x.com/largoRomance/status/2133422425862021512) | Photorealism | `3:4` | [Details](./prompts/mi2-73-high-value-to-quality-photorealistic-portrait-showcase.md) |
-| `mi2-74` | Full-Body Anime Upscale Gym Mirror Selfie Character Study | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134521499835129878) | Character Consistency | `9:16` | [Details](./prompts/mi2-74-full-body-anime-upscale-gym-mirror-selfie.md) |
-| `mi2-75` | Coherent Tribal Tattoo Gamer Portrait (Best of 6 Rolls) | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134520526865670344) | Photorealism | `3:4` | [Details](./prompts/mi2-75-coherent-tribal-tattoo-gamer-portrait-best-of.md) |
-| `mi2-76` | Autumn Extreme Close-Up Keyframe for Video Animation | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134523745125695518) | Image -> Video Workflow | `9:16` | [Details](./prompts/mi2-76-autumn-extreme-close-up-keyframe-for-video.md) |
-| `mi2-77` | Anime Opening Keyframe: White-and-Gold Kimono With Bamboo Flute | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134524655465808214) | Benchmark Leaderboard | `3:4` | [Details](./prompts/mi2-77-anime-opening-keyframe-white-and-gold-kimono.md) |
-| `mi2-78` | Stylized Pop-Culture Character Realism Render Test | [@r0b3r7jcr055](https://x.com/r0b3r7jcr055/status/2134404990139847036) | Photorealism | `3:4` | [Details](./prompts/mi2-78-stylized-pop-culture-character-realism-render-test.md) |
-| `mi2-79` | Blind 3-Scene Studio Shoot Evaluation (Pilates, Magazine, Pool) | [@sands321_](https://x.com/sands321_/status/2134466359295975501) | Benchmark Leaderboard | `4:3` | [Details](./prompts/mi2-79-blind-3-scene-studio-shoot-evaluation-pilates.md) |
-| `mi2-80` | Cozy Oversized Knit Sweater Anime Still With Three Kittens | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134522849176224209) | Stylized Art | `3:4` | [Details](./prompts/mi2-80-cozy-oversized-knit-sweater-anime-still-with.md) |
-| `mi2-81` | Half-Human Half-Origami Paper Sculpture Portrait Replication | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134532026246328417) | Photo Edit | `3:4` | [Details](./prompts/mi2-81-half-human-half-origami-paper-sculpture-portrait.md) |
-| `mi2-82` | The Cat and the Cheese: Six-Panel Claymation Storyboard Sheet | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134524201738686900) | Image -> Video Workflow | `3:4` | [Details](./prompts/mi2-82-the-cat-and-the-cheese-six-panel.md) |
-| `mi2-83` | Collectible Resin Statue Mockup With Engraved Front Plaque | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134523299044749400) | Stylized Art | `3:4` | [Details](./prompts/mi2-83-collectible-resin-statue-mockup-with-engraved-front.md) |
-| `mi2-84` | High-Contrast Editorial Typography Poster Portrait | [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134522403627970562) | Photo Edit | `9:16` | [Details](./prompts/mi2-84-high-contrast-editorial-typography-poster-portrait.md) |
-| `mi2-85` | Production Workflow Guide: Separating AI Visuals From Post Titles | [@vipxpf](https://x.com/vipxpf/status/2133949425785688095) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-85-production-workflow-guide-separating-ai-visuals-from.md) |
-| `mi2-86` | Arabic Creator Overview: Conversational Image & Video Studio | [@KareemM0hamed0](https://x.com/KareemM0hamed0/status/2133921182583787981) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-86-arabic-creator-overview-conversational-image-video-studio.md) |
-| `mi2-87` | Winter Holiday Santa Cosplay Photorealism Comparison | [@misakin883](https://x.com/misakin883/status/2134472358421483655) | Photorealism | `9:16` | [Details](./prompts/mi2-87-winter-holiday-santa-cosplay-photorealism-comparison.md) |
-| `mi2-88` | Designed Together: 10-Reference Image 2 to Synced Video 2 | [@_jayyy18_13k](https://x.com/_jayyy18_13k/status/2133345781310767560) | Image -> Video Workflow | `1:1` | [Details](./prompts/mi2-88-designed-together-10-reference-image-2-to.md) |
-| `mi2-89` | Meta December 2026 Multimodal Release Timeline Summary | [@laopai1990](https://x.com/laopai1990/status/2133747975948321086) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-89-meta-december-2026-multimodal-release-timeline-summary.md) |
-| `mi2-90` | Synchronized Visual & Audio Generation Developer Launch Post | [@PayalKumar89652](https://x.com/PayalKumar89652/status/2133814834781356156) | Image -> Video Workflow | `16:9` | [Details](./prompts/mi2-90-synchronized-visual-audio-generation-developer-launch-post.md) |
-| `mi2-91` | Sub-Cent Image Trial Economics & 720p Delivery Assessment | [@chenYijl](https://x.com/chenYijl/status/2133825229302735319) | Image -> Video Workflow | `4:3` | [Details](./prompts/mi2-91-sub-cent-image-trial-economics-720p-delivery.md) |
-| `mi2-92` | Clean Widescreen Photorealism & Lighting Coherence Sample | [@yash__patidar_](https://x.com/yash__patidar_/status/2133863791465304084) | Photorealism | `16:9` | [Details](./prompts/mi2-92-clean-widescreen-photorealism-lighting-coherence-sample.md) |
+| `mv2-143` | Remixed High-Energy Action Clip With Native Audio | [@Drake5112](https://x.com/Drake5112/status/2134521977784434960) | Cinematic Audio | `16:9` · `15s` | [Details](./prompts/mv2-143-remixed-high-energy-action-clip-with-native.md) |
+| `mv2-144` | Pocket Film Studio Vertical Storytelling Showcase | [@CeoMustafa4146](https://x.com/CeoMustafa4146/status/2134521894028144799) | Cinematic Audio | `9:16` · `30s` | [Details](./prompts/mv2-144-pocket-film-studio-vertical-storytelling-showcase.md) |
+| `mv2-145` | High-Speed Widescreen Motion & Audio Fidelity Study | [@animac_JAM](https://x.com/animac_JAM/status/2134521798830285075) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-145-high-speed-widescreen-motion-audio-fidelity-study.md) |
+| `mv2-146` | Above the Water: Elemental Collectible Card Animation | [@Kiithverse](https://x.com/Kiithverse/status/2134519902421852529) | Physics & VFX | `3:4` · `15s` | [Details](./prompts/mv2-146-above-the-water-elemental-collectible-card-animation.md) |
+| `mv2-147` | Red Light: 30s One-Shot Neon Anime Street Race | [@Drew_AI_Arts](https://x.com/Drew_AI_Arts/status/2134514532760289429) | Anime & Stylized | `16:9` · `30s` | [Details](./prompts/mv2-147-red-light-30s-one-shot-neon-anime.md) |
+| `mv2-148` | Honest Gen-2 Upgrade Review: Spoken Dialogue & Extended Clips | [@shiori_ai_diary](https://x.com/shiori_ai_diary/status/2134510569122369646) | Character Consistency | `9:16` · `15s` | [Details](./prompts/mv2-148-honest-gen-2-upgrade-review-spoken-dialogue.md) |
+| `mv2-149` | Single-Reference Anime Character Motion & Skin Texture Lock | [@kabumajinzoku](https://x.com/kabumajinzoku/status/2134507317685367261) | Cinematic Audio | `3:4` · `30s` | [Details](./prompts/mv2-149-single-reference-anime-character-motion-skin-texture.md) |
+| `mv2-150` | Pacing & Motion-Speed Stability Evaluation (4:3) | [@zhang_baoqing](https://x.com/zhang_baoqing/status/2134507190975393980) | Cinematic Audio | `4:3` · `10s` | [Details](./prompts/mv2-150-pacing-motion-speed-stability-evaluation-4-3.md) |
+| `mv2-151` | Continuous One-Minute Seamless Multi-Shot Short Film | [@KevinFox1959176](https://x.com/KevinFox1959176/status/2134504219365527578) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-151-continuous-one-minute-seamless-multi-shot-short.md) |
+| `mv2-152` | Hyper-Real Vertical Street Realism Test (Italian) | [@domenicopanacea](https://x.com/domenicopanacea/status/2134484711867035865) | Cinematic Audio | `9:16` · `30s` | [Details](./prompts/mv2-152-hyper-real-vertical-street-realism-test-italian.md) |
+| `mv2-153` | Quick Visual Hook 10-Second Concept Clip | [@abdiisan](https://x.com/abdiisan/status/2134482559086268497) | Cinematic Audio | `16:9` · `10s` | [Details](./prompts/mv2-153-quick-visual-hook-10-second-concept-clip.md) |
+| `mv2-154` | Xi'an to Tang Dynasty Chang'an Time-Travel Transition (15s) | [@Xiemaimai610](https://x.com/Xiemaimai610/status/2134482485874737365) | Cinematic Audio | `9:16` · `15s` | [Details](./prompts/mv2-154-xi-an-to-tang-dynasty-chang-an.md) |
+| `mv2-155` | Dual-Pistol Gun-Fu Boss Battle Character Reference (27s) | [@lucky_note_lab](https://x.com/lucky_note_lab/status/2134479101578912134) | Character Consistency | `16:9` · `27s` | [Details](./prompts/mv2-155-dual-pistol-gun-fu-boss-battle-character.md) |
+| `mv2-156` | High-Fidelity Reference Preservation & Quota Efficiency Test | [@tategj_](https://x.com/tategj_/status/2134478075211731176) | Cinematic Audio | `16:9` · `15s` | [Details](./prompts/mv2-156-high-fidelity-reference-preservation-quota-efficiency-test.md) |
+| `mv2-157` | Jolly Motion Guide: Six Seamless Character Loops From One Sheet | [@MeatMETAc](https://x.com/MeatMETAc/status/2134472889332089044) | Cinematic Audio | `1:1` · `30s` | [Details](./prompts/mv2-157-jolly-motion-guide-six-seamless-character-loops.md) |
+| `mv2-158` | Crisp 6-Second Dynamic Physics VFX Micro-Clip | [@OmegaUpdatesX](https://x.com/OmegaUpdatesX/status/2134469878581285263) | Physics & VFX | `1:1` · `6s` | [Details](./prompts/mv2-158-crisp-6-second-dynamic-physics-vfx-micro.md) |
+| `mv2-159` | Mythological Ocean Hero Action Scene Direct Render (30s) | [@lolwhu](https://x.com/lolwhu/status/2134467984827797991) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-159-mythological-ocean-hero-action-scene-direct-render.md) |
+| `mv2-160` | Atmospheric Suspense & Horror Tension Study (30s) | [@Tomw852](https://x.com/Tomw852/status/2134445865301344765) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-160-atmospheric-suspense-horror-tension-study-30s.md) |
+| `mv2-161` | Zero Cherry-Picking Multi-Engine Timing & Motion Benchmark | [@wistudiopro](https://x.com/wistudiopro/status/2134444280009863459) | Multi-Shot | `9:16` · `26s` | [Details](./prompts/mv2-161-zero-cherry-picking-multi-engine-timing-motion.md) |
+| `mv2-162` | Classic 4:3 Experimental Creative Kitchen Short (30s) | [@JasonRink](https://x.com/JasonRink/status/2134442156626436321) | Cinematic Audio | `4:3` · `30s` | [Details](./prompts/mv2-162-classic-4-3-experimental-creative-kitchen-short.md) |
+| `mv2-163` | 21:9 Widescreen Action Pacing & Ground-Fight Breakdown | [@wistudiopro](https://x.com/wistudiopro/status/2134440865594753126) | Multi-Shot | `21:9` · `26s` | [Details](./prompts/mv2-163-21-9-widescreen-action-pacing-ground-fight.md) |
+| `mv2-164` | Two-Character Natural Dialogue Performance Breakdown | [@VictorInFocus](https://x.com/VictorInFocus/status/2134439680439448038) | Product Ad | `16:9` · `30s` | [Details](./prompts/mv2-164-two-character-natural-dialogue-performance-breakdown.md) |
+| `mv2-165` | Three-Engine Blind Vertical Prompt Stress Test | [@wistudiopro](https://x.com/wistudiopro/status/2134438304708005943) | Multi-Shot | `9:16` · `26s` | [Details](./prompts/mv2-165-three-engine-blind-vertical-prompt-stress-test.md) |
+| `mv2-166` | Music & Voice-Synced Short Anime Animation Test | [@circleback](https://x.com/circleback/status/2134436029407101113) | Anime & Stylized | `16:9` · `4s` | [Details](./prompts/mv2-166-music-voice-synced-short-anime-animation-test.md) |
+| `mv2-167` | Multi-Scene Commercial Ad Workflow & 6-Ratio Spec Overview | [@daigomiyoshi_ai](https://x.com/daigomiyoshi_ai/status/2134434900963217567) | Product Ad | `16:9` · `30s` | [Details](./prompts/mv2-167-multi-scene-commercial-ad-workflow-6-ratio.md) |
+| `mv2-168` | Monochrome Street Comedy: When the Prompt Takes a Twist | [@gizakdag](https://x.com/gizakdag/status/2134024400714522961) | Cinematic Audio | `9:16` · `25s` | [Details](./prompts/mv2-168-monochrome-street-comedy-when-the-prompt-takes.md) |
+| `mv2-169` | French Viral AI UGC Realism & Unit-Cost Breakdown (15s) | [@billelxyz](https://x.com/billelxyz/status/2133573191066861898) | Product Ad | `9:16` · `15s` | [Details](./prompts/mv2-169-french-viral-ai-ugc-realism-unit-cost.md) |
+| `mv2-170` | Single-Prompt Multi-Shot Acting & Reference-Guided Showcase | [@ideogram_ai](https://x.com/ideogram_ai/status/2133631288321950182) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-170-single-prompt-multi-shot-acting-reference-guided.md) |
+| `mv2-171` | Close-Up Dramatic Acting Realism & Micro-Expression Study (30s) | [@gillesguerraz](https://x.com/gillesguerraz/status/2133648217438847404) | Multi-Shot | `16:9` · `30s` | [Details](./prompts/mv2-171-close-up-dramatic-acting-realism-micro-expression.md) |
+| `mv2-172` | Generation Speed & Motion Detail Side-by-Side Test (30s) | [@sakatayasha](https://x.com/sakatayasha/status/2134150037894770777) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-172-generation-speed-motion-detail-side-by-side.md) |
+| `mv2-173` | Native French Spoken Audio & Dialect Fidelity Stress Test | [@gerem_x](https://x.com/gerem_x/status/2133581271574188364) | Cinematic Audio | `16:9` · `20s` | [Details](./prompts/mv2-173-native-french-spoken-audio-dialect-fidelity-stress.md) |
+| `mv2-174` | High-Density Multi-Object Single-Prompt Sequence (Spanish) | [@jumaterron_](https://x.com/jumaterron_/status/2134052587129205136) | Product Ad | `16:9` · `30s` | [Details](./prompts/mv2-174-high-density-multi-object-single-prompt-sequence.md) |
+| `mv2-175` | Zero-Reference Single-Shot Vertical UGC Realism Clip (20s) | [@gangadhar__s](https://x.com/gangadhar__s/status/2133563782270218342) | Product Ad | `9:16` · `20s` | [Details](./prompts/mv2-175-zero-reference-single-shot-vertical-ugc-realism.md) |
+| `mv2-176` | Latte Photo to Backyard Dinosaur Comedy Twist (15s) | [@tomreilly_ai](https://x.com/tomreilly_ai/status/2133928478009622862) | Cinematic Audio | `9:16` · `15s` | [Details](./prompts/mv2-176-latte-photo-to-backyard-dinosaur-comedy-twist.md) |
+| `mv2-177` | Zero-Edit 30-Second One-Pass Stylized Anime Short | [@crowdswin](https://x.com/crowdswin/status/2133582633573478731) | Anime & Stylized | `16:9` · `30s` | [Details](./prompts/mv2-177-zero-edit-30-second-one-pass-stylized.md) |
+| `mv2-178` | Modern vs Retro 90s Sci-Fi Anime Chase Benchmark (30s) | [@TopviewAIhq](https://x.com/TopviewAIhq/status/2133510215849156708) | Anime & Stylized | `1:1` · `30s` | [Details](./prompts/mv2-178-modern-vs-retro-90s-sci-fi-anime.md) |
+| `mv2-179` | Polish Football Stadium Stands Photo-to-Video Test (10s) | [@swiat_ai](https://x.com/swiat_ai/status/2133633820075372658) | Cinematic Audio | `16:9` · `10s` | [Details](./prompts/mv2-179-polish-football-stadium-stands-photo-to-video.md) |
+| `mv2-180` | Three-Prompt Vertical Music-Ad Visual Format Experiment | [@Ranmawz](https://x.com/Ranmawz/status/2133771460061917496) | Product Ad | `9:16` · `30s` | [Details](./prompts/mv2-180-three-prompt-vertical-music-ad-visual-format.md) |
+| `mv2-181` | British Brummie Accent Vertical AI UGC Dialogue Test (15s) | [@Alex_TCTR](https://x.com/Alex_TCTR/status/2134228129019273656) | Product Ad | `9:16` · `15s` | [Details](./prompts/mv2-181-british-brummie-accent-vertical-ai-ugc-dialogue.md) |
+| `mv2-182` | Background Crowd & Natural NPC Eye-Line Realism Test (30s) | [@Cupang1997](https://x.com/Cupang1997/status/2133840861410762958) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-182-background-crowd-natural-npc-eye-line-realism.md) |
+| `mv2-183` | Single-Prompt Widescreen Atmospheric Short Showcase (28s) | [@Drewfromweb3](https://x.com/Drewfromweb3/status/2134375379259502877) | Cinematic Audio | `16:9` · `28s` | [Details](./prompts/mv2-183-single-prompt-widescreen-atmospheric-short-showcase-28s.md) |
+| `mv2-184` | Critical Audio Artifacts & Acoustic Consistency Inspection | [@EZheng66099](https://x.com/EZheng66099/status/2133763564099739843) | Product Ad | `16:9` · `30s` | [Details](./prompts/mv2-184-critical-audio-artifacts-acoustic-consistency-inspection.md) |
+| `mv2-185` | 21:9 Cinema VFX Prototyping & Seamless Extension Roundup | [@DataChaz](https://x.com/DataChaz/status/2133845868327608568) | Physics & VFX | `21:9` · `21s` | [Details](./prompts/mv2-185-21-9-cinema-vfx-prototyping-seamless-extension.md) |
+| `mv2-186` | Multi-Reference Prompt-to-Sound Video Production Demo | [@eachlabs](https://x.com/eachlabs/status/2133585475277394295) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-186-multi-reference-prompt-to-sound-video-production.md) |
+| `mv2-187` | 8-Second Native-Audio BeatAPI Live Cost Showcase ($0.08) | [@beatapiHQ](https://x.com/beatapiHQ/status/2133813374828068960) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-187-8-second-native-audio-beatapi-live-cost.md) |
+| `mv2-188` | Official Feature Reel: Characters, Physics & Matching Audio | [@charlieholtz](https://x.com/charlieholtz/status/2133333739694604405) | Official Launch | `4:3` · `30s` | [Details](./prompts/mv2-188-official-feature-reel-characters-physics-matching-audio.md) |
+| `mv2-189` | Agent-Driven Camera Skills: Fisheye & Multi-Shot Presets (24s) | [@skillry_dev](https://x.com/skillry_dev/status/2134241800562860078) | Multi-Shot | `16:9` · `24s` | [Details](./prompts/mv2-189-agent-driven-camera-skills-fisheye-multi-shot.md) |
+| `mv2-190` | 4:3 Camera Style & Synchronized Audio Creative Demo (15s) | [@makingendless](https://x.com/makingendless/status/2133360383666888824) | Cinematic Audio | `4:3` · `15s` | [Details](./prompts/mv2-190-4-3-camera-style-synchronized-audio-creative.md) |
+| `mv2-191` | Early-Access Holiday Narrative Short Film (Snowy Night) | [@jasonzada](https://x.com/jasonzada/status/2133697300182741116) | Character Consistency | `16:9` · `30s` | [Details](./prompts/mv2-191-early-access-holiday-narrative-short-film-snowy.md) |
+| `mv2-192` | Lifestyle Portrait Motion Gen-1 vs Gen-2 Realism Upgrade (30s) | [@SUOHA_AI](https://x.com/SUOHA_AI/status/2134569983120212199) | Cinematic Audio | `3:4` · `30s` | [Details](./prompts/mv2-192-lifestyle-portrait-motion-gen-1-vs-gen.md) |
+| `mv2-193` | Full-Body Beat-Synced Character Dance Continuity (30s) | [@rascal8023](https://x.com/rascal8023/status/2134568663298535568) | Character Consistency | `9:16` · `30s` | [Details](./prompts/mv2-193-full-body-beat-synced-character-dance-continuity.md) |
+| `mv2-194` | Expressive 20-Second Widescreen Motion Experiment | [@kai_ryo_mint](https://x.com/kai_ryo_mint/status/2134567905438384454) | Cinematic Audio | `16:9` · `20s` | [Details](./prompts/mv2-194-expressive-20-second-widescreen-motion-experiment.md) |
+| `mv2-195` | Square 1:1 Outfit-Check Realism & API Cost Comparison (8s) | [@gianlucasrgnt](https://x.com/gianlucasrgnt/status/2134558150561071569) | Cinematic Audio | `1:1` · `8s` | [Details](./prompts/mv2-195-square-1-1-outfit-check-realism-api.md) |
+| `mv2-196` | Four-Engine Shared Prompt Motion & Lighting Benchmark (10s) | [@HitPawVikpea700](https://x.com/HitPawVikpea700/status/2134557413629993399) | Product Ad | `16:9` · `10s` | [Details](./prompts/mv2-196-four-engine-shared-prompt-motion-lighting-benchmark.md) |
+| `mv2-197` | Double-Expectation Widescreen Motion Quality Test (23s) | [@x_sanjin](https://x.com/x_sanjin/status/2134555400410112427) | Cinematic Audio | `16:9` · `23s` | [Details](./prompts/mv2-197-double-expectation-widescreen-motion-quality-test-23s.md) |
+| `mv2-198` | One-Shot High-Precision Widescreen Motion Trial (24s) | [@AirYuu210](https://x.com/AirYuu210/status/2134504124570034296) | Cinematic Audio | `16:9` · `24s` | [Details](./prompts/mv2-198-one-shot-high-precision-widescreen-motion-trial.md) |
+| `mv2-199` | 30-Second Consistent Character With Natural Regional Accent | [@msjiaozhu](https://x.com/msjiaozhu/status/2134502568089018453) | Character Consistency | `16:9` · `30s` | [Details](./prompts/mv2-199-30-second-consistent-character-with-natural-regional.md) |
+| `mv2-200` | Skin Pores & Micro-Expression Photorealism Milestone (30s) | [@ziyouzhixu](https://x.com/ziyouzhixu/status/2134499891334558118) | Character Consistency | `16:9` · `30s` | [Details](./prompts/mv2-200-skin-pores-micro-expression-photorealism-milestone-30s.md) |
+| `mv2-201` | Jolly in a Black Suit: 4-Scene Action Noir in One Prompt (22s) | [@HeGuMeng](https://x.com/HeGuMeng/status/2134316096991760586) | Product Ad | `16:9` · `22s` | [Details](./prompts/mv2-201-jolly-in-a-black-suit-4-scene.md) |
+| `mv2-202` | Gothic Romance Candlelit Dinner Casting Benchmark (20s) | [@milalolli](https://x.com/milalolli/status/2134315633709838526) | Product Ad | `9:16` · `20s` | [Details](./prompts/mv2-202-gothic-romance-candlelit-dinner-casting-benchmark-20s.md) |
+| `mv2-203` | Markerless Motion-Capture + Muse Video 2 Hybrid Pipeline (12s) | [@RedSessionGames](https://x.com/RedSessionGames/status/2134314959328673832) | Cinematic Audio | `3:4` · `12s` | [Details](./prompts/mv2-203-markerless-motion-capture-muse-video-2-hybrid.md) |
+| `mv2-204` | Agentic Media Creation Workflow Reflection (30s) | [@moongrove92](https://x.com/moongrove92/status/2134312502502781429) | Cinematic Audio | `9:16` · `30s` | [Details](./prompts/mv2-204-agentic-media-creation-workflow-reflection-30s.md) |
+| `mv2-205` | Zero-Retry Blind Portrait Motion Benchmark (30s) | [@itsphotogptai](https://x.com/itsphotogptai/status/2134310290195992922) | Cinematic Audio | `3:4` · `30s` | [Details](./prompts/mv2-205-zero-retry-blind-portrait-motion-benchmark-30s.md) |
+| `mv2-206` | Multi-Camera Style Showcase: Phone Selfie to 90s Camcorder (30s) | [@AdventureGenAI](https://x.com/AdventureGenAI/status/2134301545973846270) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-206-multi-camera-style-showcase-phone-selfie-to.md) |
+| `mv2-207` | Two Bouquets of Roses: 30s Dialogue-Free Visual Short | [@Jackson47996575](https://x.com/Jackson47996575/status/2134301295712555495) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-207-two-bouquets-of-roses-30s-dialogue-free.md) |
+| `mv2-208` | 1986 Goal of the Century Full-Color Historical Recreation (20s) | [@mceccaranii](https://x.com/mceccaranii/status/2134301259679268970) | Historical Realism | `16:9` · `20s` | [Details](./prompts/mv2-208-1986-goal-of-the-century-full-color.md) |
+| `mv2-209` | One-Shot Widescreen Visual Quality Bar Test (30s) | [@Saxam_](https://x.com/Saxam_/status/2134298406613090709) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-209-one-shot-widescreen-visual-quality-bar-test.md) |
+| `mv2-210` | Vietnamese Creator Widescreen Realism & Audio Benchmark (30s) | [@PsyDuckisking](https://x.com/PsyDuckisking/status/2134296040140669317) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-210-vietnamese-creator-widescreen-realism-audio-benchmark-30s.md) |
+| `mv2-211` | Beijing Winter 2002: Nostalgic School Commute Time Machine (30s) | [@LinZheng924](https://x.com/LinZheng924/status/2134295649000869913) | Cinematic Audio | `4:3` · `30s` | [Details](./prompts/mv2-211-beijing-winter-2002-nostalgic-school-commute-time.md) |
+| `mv2-212` | Classic Japanese Storytelling Surreal Twist Clip (18s) | [@shimojik](https://x.com/shimojik/status/2134295337930252297) | Cinematic Audio | `16:9` · `18s` | [Details](./prompts/mv2-212-classic-japanese-storytelling-surreal-twist-clip-18s.md) |
+| `mv2-213` | Rainy Night Cafe Native-Audio One-Sentence Clip (10s) | [@Jayker012](https://x.com/Jayker012/status/2134294763159564798) | Cinematic Audio | `16:9` · `10s` | [Details](./prompts/mv2-213-rainy-night-cafe-native-audio-one-sentence.md) |
+| `mv2-214` | Extended 30-Second Widescreen Cinematic Motion Showcase | [@kyrraviper3](https://x.com/kyrraviper3/status/2134291906960220607) | Cinematic Audio | `16:9` · `30s` | [Details](./prompts/mv2-214-extended-30-second-widescreen-cinematic-motion-showcase.md) |
 
 </details>
 
 <a name="beatapi-official-resources"></a>
 
-## BeatAPI Official Resources & 5-Repo Ecosystem
+## BeatAPI Official Resources & 6-Repo Ecosystem
 
-- **[Muse Video 2 API (Main Page)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-video-api)**
-- **[Muse Image 2 API (Main Page)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-image-api)**
+- **[Muse Video 2 API Main Page ($0.01/s · 87.5% Off)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-video-api)**
 - [Muse Video 2 API Reference](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-video-docs)
-- [Muse Image 2 API Reference](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-image-docs)
+- [BeatAPI Quick Guide](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-quick-guide)
 - [BeatAPI Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-pricing)
-- [BeatAPI Docs Portal](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-docs)
 - [BeatAPI Dashboard (Create API Key)](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-dashboard)
 
-- [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) — 234 X cases, permanent R2 visual gallery & cURL recipes
+- [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) — 214 Muse Video 2 X cases, permanent R2 visual gallery & cURL recipes
+- [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts) — Sister gallery — 213 Muse Image 2 X cases ($0.008/img, 10-image edit)
 - [`BeatAPI/muse-video-2-api`](https://github.com/BeatAPI/muse-video-2-api) — Python, Node.js, TypeScript & cURL starter kit
 - [`BeatAPI/muse-video-2-mcp`](https://github.com/BeatAPI/muse-video-2-mcp) — MCP server for AI coding & creative agents
 - [`BeatAPI/n8n-nodes-muse-video-2`](https://github.com/BeatAPI/n8n-nodes-muse-video-2) — n8n community node & workflow templates
