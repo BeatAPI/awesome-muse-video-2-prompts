@@ -301,9 +301,13 @@ function renderReadme({ lang, intro, cases }) {
     'https://beatapi.io/muse-video-2-api',
     `${lang}-hero`,
   );
-  const nav = OFFICIAL_LINKS.map(
+  const navParts = OFFICIAL_LINKS.map(
     ([key, enLabel, zhLabel, url]) => `[${zh ? zhLabel : enLabel}](${tracked(url, `${lang}-nav-${key}`)})`,
-  ).join(' · ');
+  );
+  if (!zh) {
+    navParts.push('[RapidAPI](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)');
+  }
+  const nav = navParts.join(' · ');
 
   const videoCases = cases.filter((c) => c.modelTag === 'Muse Video 2');
   const imageCases = cases.filter((c) => c.modelTag === 'Muse Image 2');
@@ -375,6 +379,14 @@ function renderReadme({ lang, intro, cases }) {
       ...ECOSYSTEM_REPOS.map(([name, url, enDesc, zhDesc]) => `- [\`${name}\`](${url}) — ${zh ? zhDesc : enDesc}`),
     ].join('\n'),
   );
+
+  if (!zh) {
+    sections.push(
+      '## Also Available On',
+      '[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)',
+      '- **RapidAPI Hub:** [Muse Video 2 & Muse Image 2 API on RapidAPI](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi) — official BeatAPI access channel on RapidAPI Hub',
+    );
+  }
 
   return `${sections.join('\n\n').trimEnd()}\n`;
 }
