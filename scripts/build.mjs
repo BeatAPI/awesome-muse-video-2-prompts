@@ -8,7 +8,7 @@ const ROOT = path.resolve(__dirname, '..');
 const CHECK_MODE = process.argv.includes('--check');
 
 // Flip to true after beatapi.io PR #292 merges and /muse-video-2-prompts returns HTTP 200.
-const SITE_GALLERY_LIVE = false;
+const SITE_GALLERY_LIVE = true;
 
 const REPO_SLUG = 'awesome-muse-video-2-prompts';
 const SITE_API_URL = 'https://beatapi.io/muse-video-2-api';
