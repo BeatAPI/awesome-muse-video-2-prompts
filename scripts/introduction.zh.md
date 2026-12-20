@@ -1,38 +1,41 @@
-**实战视频讲解与预算拆解（YouTube）：** [Muse Video 2 API + Muse Image 2 API: Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [Muse Video 2 API Pricing: 125 Clips for $10? Real Costs at $0.01/s](https://www.youtube.com/watch?v=l9SFnLskI_A) · [Muse Video 2 API — 125 clips for 833.20 RUB (RU)](https://www.youtube.com/watch?v=Ugxzk2jEmuI)（`00:00` 原生音频实测 · `01:12` `reference_images` JSON · `03:00` 价格与重试）
-
-面向 **Meta Muse Video 2**（`muse-video-2`）的专属开源提示词与实战案例画廊，全量收录 **214 条经核验的 X 精选公开视频帖子与改编提示词**（全量永久 R2 WebP 托管），全部保留原作者署名并可直接通过 **BeatAPI** 一键复现（`$0.01/秒`，比 Meta 官方 `$0.08/秒` **直省 87.5%**）。如需图像生成与 10 图编辑案例，请访问姊妹仓：**[`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts)**（213 条纯 Muse Image 2 案例）。
-
-## 公开独立视频盲测榜首成绩（2026 年 12 月发布窗口实测）
+### 公开独立视频盲测榜首成绩（2026 年 12 月发布窗口实测）
 
 - **Arena.ai Video Arena（匿名人类偏好盲测）**：**文生视频 #1**（Elo `1,595`，52 个模型）、**图生视频 #1**（Elo `1,580 ± 18`）、**视频编辑 #1**（Elo `1,451 ± 21`）三榜登顶。
 - **Artificial Analysis Video Arena（AA-Video v2.1, 720p）**：**带音频文生视频 #1**（Elo `1,260`，95% CI `1,247–1,273`）、**视频编辑 #1**（Elo `1,255`）、**图生视频 #3**（Elo `1,185`）。
 - **DesignArena（Intelligence.ai 多模态盲测）**：**多图参考生视频 #1**（Elo `~1,416`），领先第二名 **超过 100 Elo 分**。
 
-## 为什么通过 BeatAPI 调用 Muse Video 2
+### 为什么通过 BeatAPI 调用 Muse Video 2
 
 | 核心能力 | Meta Muse Video 2 (`muse-video-2`) @ BeatAPI |
 | --- | --- |
 | **BeatAPI 接口** | `POST https://api.beatapi.io/v1/videos/tasks` |
-| **BeatAPI 公开价格** | **`$0.01 / 秒`**（4 秒 `$0.04`，10 秒 `$0.10`，30 秒 `$0.30`） |
+| **BeatAPI 公开价格** | **`$0.01 / 秒`**（4 秒 `$0.04`，10 秒 `$0.10`，30 秒 `$0.30`）— [实时价格表](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-pricing) |
 | **对比 Meta 官方 API** | **直省 87.5% / 便宜 8 倍**（Meta 官方 `$0.08/秒`） |
 | **输出规格** | `4`–`30` 整秒、`720p` / `24fps`、**自带原生同步空间音频** |
 | **多图参考输入** | `reference_images`：`1`–`10` 条公开 HTTPS 图链（≤40 MB，**0 加价**） |
 | **支持画幅** | `21:9`、`16:9`（默认）、`4:3`、`1:1`、`3:4`、`9:16` |
 | **失败退款保障** | 按秒计费：单任务失败退回该任务预留金额；实出更短按实际秒数扣费；链式流程中已成功步骤单独计费，最终结算以 `data.usage` 为准 |
 
-## Muse Image 2 -> Muse Video 2 黄金闭环（10 秒成片仅 `$0.108`）
+### Muse Image 2 -> Muse Video 2 黄金闭环（10 秒成片仅 `$0.108`）
 
-1. 先用 **`muse-image-2`**（`$0.008/张`，详见姊妹仓 [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts)）锁死角色、商品与构图关键帧。
+1. 先用 **`muse-image-2`**（**`$0.008/张`**，详见 [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts) 与 [Muse Image 2 API](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-image-api)）锁死角色、商品与构图关键帧。
 2. 将返回的 HTTPS `output.url` 直接传入 **`muse-video-2`** 的 `reference_images` 字段，一次生成 4–30 秒 720p 原生同步音频大片（`$0.01/秒`，比官方 `$0.08/秒` 直省 **87.5%**）。
 3. 本地参考图可先经 `POST https://api.beatapi.io/v1/files` 上传获取公网 URL，配合 `Idempotency-Key`（24h 防重扣）与 `GET https://api.beatapi.io/v1/tasks/{task_id}` 轮询或 `callback_url` Webhook 完成生产级接入。
 
-## BeatAPI Muse 2 开源开发生态（6 仓联动）
+### 快速接入（`curl`）
 
-| 仓库 | 定位 |
-| --- | --- |
-| [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) | 本仓 — 214 条纯 Muse Video 2 精选 X 案例、永久 R2 高清视觉墙与即拷即用 cURL 详情页 |
-| [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts) | 姊妹仓 — 213 条纯 Muse Image 2 精选 X 案例（`$0.008/张`，10 图编辑 0 加价） |
-| [`BeatAPI/muse-video-2-api`](https://github.com/BeatAPI/muse-video-2-api) | 生产级 API 起步包（Python / Node.js / TypeScript / cURL） |
-| [`BeatAPI/muse-video-2-mcp`](https://github.com/BeatAPI/muse-video-2-mcp) | 面向 AI 编程与创意 Agent 的 MCP Server |
-| [`BeatAPI/n8n-nodes-muse-video-2`](https://github.com/BeatAPI/n8n-nodes-muse-video-2) | n8n 自动化视频/生图节点与工作流模板 |
-| [`BeatAPI/comfyui-muse-video-2`](https://github.com/BeatAPI/comfyui-muse-video-2) | ComfyUI 自定义节点（支持 Muse Image 2 -> Muse Video 2 多图参考链路） |
+前往 [BeatAPI 控制台](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-dashboard) 获取 API Key，完整参数见 [Muse Video 2 API 文档](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-docs)：
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/videos/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+    "model": "muse-video-2",
+    "prompt": "Rainy Tokyo alley at midnight, steady handheld tracking shot behind a courier under neon signs, realistic footsteps and distant train audio.",
+    "aspect_ratio": "16:9",
+    "duration": 10
+  }'
+```

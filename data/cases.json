@@ -20,7 +20,7 @@
     "prompt": "Cinematic 30s 4:3 720p showcase inspired by 'Official Launch: Muse Video 2 & Muse Image 2 Rollout': sweeping establishing shot transitioning into intimate character action with cohesive lighting, realistic motion physics, and native synchronized spatial audio.",
     "originalText": "Introducing Muse Video 2 and Muse Image 2. Major advances in longer and multi-turn generation and editing. Starting to roll out in Muse and the Meta API today.",
     "notes": "Verified X sighting (2026-12-16, category: Official Launch). Reproducible on BeatAPI `muse-video-2` at 720p (4:3, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "featured-visual",
+    "visualQualityTier": "text-indexed",
     "duration_sec": 30,
     "model_family": "muse-video-2"
   },
@@ -170,7 +170,7 @@
     "prompt": "Cinematic 30s 9:16 720p showcase inspired by 'Cross-App Creative Launch Demo Reel': sweeping establishing shot transitioning into intimate character action with cohesive lighting, realistic motion physics, and native synchronized spatial audio.",
     "originalText": "Official launch announcement for Muse Video 2 and Muse Image 2 rolling out across Meta creative surfaces, highlighting multi-scene generation and expressive video storytelling.",
     "notes": "Verified X sighting (2026-12-16, category: Official Launch). Reproducible on BeatAPI `muse-video-2` at 720p (9:16, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "featured-visual",
+    "visualQualityTier": "text-indexed",
     "duration_sec": 30,
     "model_family": "muse-video-2"
   },
@@ -220,7 +220,7 @@
     "prompt": "Cinematic 30s 16:9 720p sequence inspired by 'Hyper-Real Handheld Street Clip With Native Audio': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.",
     "originalText": "Meta Muse Video 2 is a bit scary because it is too real!",
     "notes": "Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "featured-visual",
+    "visualQualityTier": "text-indexed",
     "duration_sec": 30,
     "model_family": "muse-video-2"
   },
@@ -295,7 +295,7 @@
     "prompt": "Reference-guided 30s 16:9 720p character sequence inspired by 'Early-Access Multi-Reference Character Consistency Test': lock the subject's facial features, hair, and outfit from reference_images across dynamic camera tracking and natural movement with synchronized ambient audio.",
     "originalText": "Meta just dropped Muse Video 2 and I've spent the last few days testing it in early access.. and now I can tell you the AI video race just got a lot more interesting! What makes it different + my full workflow for creating music videos like this one 👇 What stood out to me: • This model is genuinely smart. It can actually solve problems on its own (I'll show you some examples soon) • Spatial understanding unlike anything I've seen in other video models • Incredible understanding of culture and time periods. Everything feels authentic and in the right place. No weird artifacts • Huge potentia...",
     "notes": "Verified X sighting (2026-12-16, category: Character Consistency). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "featured-visual",
+    "visualQualityTier": "text-indexed",
     "duration_sec": 30,
     "model_family": "muse-video-2"
   },
@@ -320,7 +320,7 @@
     "prompt": "Cinematic 30s 1:1 720p sequence inspired by '720p Cinematic Motion & Lighting Benchmark Clip': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.",
     "originalText": "Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (1:1, 30s) — 720p Cinematic Motion & Lighting Benchmark Clip. Original non-English X post summarized in English for the BeatAPI catalog.",
     "notes": "Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (1:1, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "featured-visual",
+    "visualQualityTier": "text-indexed",
     "duration_sec": 30,
     "model_family": "muse-video-2"
   },
@@ -370,7 +370,7 @@
     "prompt": "Cinematic 20s 16:9 720p sequence inspired by 'Household Olympics: 10 Wild 100% AI Video Examples': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.",
     "originalText": "Meta just dropped Muse Video 2. This is 100% AI. 10 wild examples: 1. Household Olympics",
     "notes": "Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 20s) with native synced audio for $0.20 (vs $1.60 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "featured-visual",
+    "visualQualityTier": "text-indexed",
     "duration_sec": 20,
     "model_family": "muse-video-2"
   },
@@ -395,7 +395,7 @@
     "prompt": "Cinematic 15s 9:16 720p sequence inspired by 'Photorealistic Motion & Natural Physics Side-Test': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.",
     "originalText": "Muse video 2. other video models Which looks more realistic?",
     "notes": "Verified X sighting (2026-12-16, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (9:16, 15s) with native synced audio for $0.15 (vs $1.20 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "featured-visual",
+    "visualQualityTier": "text-indexed",
     "duration_sec": 15,
     "model_family": "muse-video-2"
   },
@@ -520,7 +520,7 @@
     "prompt": "High-coherence 10s 1:1 720p motion study inspired by 'Realistic Fur Physics & Grounded Motion Study': realistic material weight, fluid/fur dynamics, grounded contact physics, and crisp camera tracking with matched directional foley audio.",
     "originalText": "Same prompt. Muse Video 2 vs another video model 🎬 🔝 Top: Muse Video 2 ⬇️ Bottom: another video model 🧸 Muse goes for real fur, real weight and a natural step forward ✨ Astra keeps it cute 3D animated 🔋 Making the Muse clip didn't even use 1% of my usage My take: Muse Video 2 is a massive step up. A clip this real for under 1% is wild 🔥",
     "notes": "Verified X sighting (2026-12-17, category: Physics & VFX). Reproducible on BeatAPI `muse-video-2` at 720p (1:1, 10s) with native synced audio for $0.10 (vs $0.80 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "featured-visual",
+    "visualQualityTier": "text-indexed",
     "duration_sec": 10,
     "model_family": "muse-video-2"
   },
@@ -545,7 +545,7 @@
     "prompt": "High-coherence 15s 9:16 720p motion study inspired by 'Stress Test: Close-Up Finger Counting & Hand Physics': realistic material weight, fluid/fur dynamics, grounded contact physics, and crisp camera tracking with matched directional foley audio.",
     "originalText": "Muse Video 2 fails the finger counting test.",
     "notes": "Verified X sighting (2026-12-17, category: Physics & VFX). Reproducible on BeatAPI `muse-video-2` at 720p (9:16, 15s) with native synced audio for $0.15 (vs $1.20 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "featured-visual",
+    "visualQualityTier": "text-indexed",
     "duration_sec": 15,
     "model_family": "muse-video-2"
   },
@@ -570,7 +570,7 @@
     "prompt": "Multi-shot 10s 16:9 720p narrative sequence inspired by 'CENSUS: Multi-Shot Sci-Fi Short Film Sequence': open with an establishing wide shot, cut cleanly to mid-action character motion, and close on an expressive detail shot while maintaining consistent wardrobe, lighting, and synced dialogue/SFX.",
     "originalText": "Presenting: CENSUS A Short Film in Two Acts, Created with Meta Muse Video 2 I was given early access to Meta's new video model and invited to make a short film with it. With CENSUS, I wanted to build the testing process into the structure of the film itself. Act I showcases the model's Text-to-Video capabilities, while Act II focuses on Image-to-Video and Reference-to-Video. I'll have more details on the channel later this week in my usual behind-the-scenes breakdown. But for now, I hope you enjoy this Census report...",
     "notes": "Verified X sighting (2026-12-16, category: Multi-Shot). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 10s) with native synced audio for $0.10 (vs $0.80 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "featured-visual",
+    "visualQualityTier": "text-indexed",
     "duration_sec": 10,
     "model_family": "muse-video-2"
   },
@@ -645,7 +645,7 @@
     "prompt": "November 10, 1938, in Türkiye.",
     "originalText": "I tested Muse Video 2 with just one simple prompt. No reference images, no lengthy prompts. Prompt: November 10, 1938, in Türkiye.",
     "notes": "Verified X sighting (2026-12-16, category: Historical Realism). Reproducible on BeatAPI `muse-video-2` at 720p (21:9, 20s) with native synced audio for $0.20 (vs $1.60 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "featured-visual",
+    "visualQualityTier": "text-indexed",
     "duration_sec": 20,
     "model_family": "muse-video-2"
   },
@@ -695,7 +695,7 @@
     "prompt": "Commercial 22s 16:9 720p product showcase inspired by 'Natural-Language Video Editing & Scene Preservation': crisp studio and lifestyle lighting preserving packaging details and talent continuity across smooth camera sweeps, paired with punchy synchronized SFX and voice ambience.",
     "originalText": "Muse Video 2 is insane at video editing here are the prompts I've used 👇 · Original video: [STYLE + CAMERA + ATMOSPHERE] Real live-action skate footage in a public park on a clear late afternoon. One continuous take, smooth and level, with the camera moving beside the skater at her speed and staying close: her body fills almost the full height of the frame from helmet to board. Natural skin and cotton texture, soft real sunlight, clean image, real speed from start to finish. [CAST + PROPS — LOCKED] One skateboarder in her 20s: yellow helmet, long dark braid, plain white cotton T-shirt with...",
     "notes": "Verified X sighting (2026-12-17, category: Product Ad). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 22s) with native synced audio for $0.22 (vs $1.76 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "featured-visual",
+    "visualQualityTier": "text-indexed",
     "duration_sec": 22,
     "model_family": "muse-video-2"
   },
@@ -720,7 +720,7 @@
     "prompt": "Reference-guided 17s 21:9 720p character sequence inspired by 'Widescreen 21:9 Character Continuity Film Clip': lock the subject's facial features, hair, and outfit from reference_images across dynamic camera tracking and natural movement with synchronized ambient audio.",
     "originalText": "Engineering team launch thread introducing Muse Video 2 with text and multi-reference conditioning (image, audio, video), multi-turn editing, and clip extension.",
     "notes": "Verified X sighting (2026-12-16, category: Character Consistency). Reproducible on BeatAPI `muse-video-2` at 720p (21:9, 17s) with native synced audio for $0.17 (vs $1.36 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "featured-visual",
+    "visualQualityTier": "text-indexed",
     "duration_sec": 17,
     "model_family": "muse-video-2"
   },
@@ -795,7 +795,7 @@
     "prompt": "Cinematic 30s 16:9 720p sequence inspired by 'Chill Visual Mood Piece (Image 2 -> Video 2)': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.",
     "originalText": "too much excitement and fun, here's something chill visual: muse video 2 and muse image 2 music: custom soundtrack",
     "notes": "Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "text-indexed",
+    "visualQualityTier": "featured-visual",
     "duration_sec": 30,
     "model_family": "muse-video-2"
   },
@@ -920,7 +920,7 @@
     "prompt": "Commercial 30s 9:16 720p product showcase inspired by 'Vertical 9:16 Social UGC Ad Realism Test': crisp studio and lifestyle lighting preserving packaging details and talent continuity across smooth camera sweeps, paired with punchy synchronized SFX and voice ambience.",
     "originalText": "Okay Instagram UGC creators might actually be cooked - no joke 💀 I made this ad in 5 minutes using Muse Video 2",
     "notes": "Verified X sighting (2026-12-17, category: Product Ad). Reproducible on BeatAPI `muse-video-2` at 720p (9:16, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "text-indexed",
+    "visualQualityTier": "featured-visual",
     "duration_sec": 30,
     "model_family": "muse-video-2"
   },
@@ -1020,7 +1020,7 @@
     "prompt": "A ten-second, 16:9 anime hand-to-hand fight between two women, in ONE CONTINUOUS SHOT with no cuts, drawn as a polished modern anime illustration, never live action and never 3D. @Image1 is the reference sheet of CHARACTER A and @Image2 is the reference sheet of CHARACTER B. Each sheet shows the same character from the front, the side and the back. Use the s",
     "originalText": "Creator showcase (2026-12-17, Anime & Stylized) demonstrating Muse Video 2 (16:9, 10s) — 10-Second One-Take Anime Hand-to-Hand Fight Scene. Original non-English X post summarized in English for the BeatAPI catalog.",
     "notes": "Verified X sighting (2026-12-17, category: Anime & Stylized). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 10s) with native synced audio for $0.10 (vs $0.80 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "text-indexed",
+    "visualQualityTier": "featured-visual",
     "duration_sec": 10,
     "model_family": "muse-video-2"
   },
@@ -1120,7 +1120,7 @@
     "prompt": "Reference-guided 10s 16:9 720p character sequence inspired by 'Zero-Shot Reference-Image Hair & Lighting Lock': lock the subject's facial features, hair, and outfit from reference_images across dynamic camera tracking and natural movement with synchronized ambient audio.",
     "originalText": "Muse video 2 is debuted and served! 🎬 Zero-shot Muse Video 2 with just a reference image - it keeps the reference locked in, while the light and hair look real. Reference Image: Muse Image 2 Video: Muse Video 2",
     "notes": "Verified X sighting (2026-12-17, category: Character Consistency). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 10s) with native synced audio for $0.10 (vs $0.80 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "text-indexed",
+    "visualQualityTier": "featured-visual",
     "duration_sec": 10,
     "model_family": "muse-video-2"
   },
@@ -1220,7 +1220,7 @@
     "prompt": "Cinematic 10s 16:9 720p sequence inspired by 'Night Sky Pyrotechnics Festival Motion Study': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.",
     "originalText": "Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (16:9, 10s) — Night Sky Pyrotechnics Festival Motion Study. Original non-English X post summarized in English for the BeatAPI catalog.",
     "notes": "Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 10s) with native synced audio for $0.10 (vs $0.80 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "text-indexed",
+    "visualQualityTier": "featured-visual",
     "duration_sec": 10,
     "model_family": "muse-video-2"
   },
@@ -1370,7 +1370,7 @@
     "prompt": "Cinematic 8s 9:16 720p sequence inspired by 'Vertical Glass Elevator Descent to the Deep Sea': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.",
     "originalText": "Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (9:16, 8s) — Vertical Glass Elevator Descent to the Deep Sea. Original non-English X post summarized in English for the BeatAPI catalog.",
     "notes": "Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (9:16, 8s) with native synced audio for $0.08 (vs $0.64 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "text-indexed",
+    "visualQualityTier": "featured-visual",
     "duration_sec": 8,
     "model_family": "muse-video-2"
   },
@@ -1445,7 +1445,7 @@
     "prompt": "Cinematic 10s 4:3 720p sequence inspired by 'CLI-Driven Muse Image 2 & Video 2 Pipeline Test': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.",
     "originalText": "Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (4:3, 10s) — CLI-Driven Muse Image 2 & Video 2 Pipeline Test. Original non-English X post summarized in English for the BeatAPI catalog.",
     "notes": "Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (4:3, 10s) with native synced audio for $0.10 (vs $0.80 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "text-indexed",
+    "visualQualityTier": "featured-visual",
     "duration_sec": 10,
     "model_family": "muse-video-2"
   },
@@ -2520,7 +2520,7 @@
     "prompt": "Cinematic 30s 16:9 720p sequence inspired by 'Fluid High-Frame-Rate Sports Anime Match Sequence': 30-second kinetic sports anime soccer sequence with dynamic field tracking, crisp cel-shaded animation, dramatic stadium spotlights, and roaring crowd audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.",
     "originalText": "Creator showcase (2026-12-18, Anime & Stylized) demonstrating Muse Video 2 (16:9, 30s) — Fluid High-Frame-Rate Sports Anime Match Sequence. Original non-English X post summarized in English for the BeatAPI catalog.",
     "notes": "Verified X sighting (2026-12-18, category: Anime & Stylized). Reproducible on BeatAPI `muse-video-2` at 720p (16:9, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "text-indexed",
+    "visualQualityTier": "featured-visual",
     "duration_sec": 30,
     "model_family": "muse-video-2"
   },
@@ -3120,7 +3120,7 @@
     "prompt": "Cinematic 30s 9:16 720p sequence inspired by '30-Second Continuous Mascot Adventure Travel Clip': 30-second vertical travel vignette following an adorable mascot character exploring scenic stops with buoyant camera movement and cheerful ambient audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.",
     "originalText": "Creator showcase (2026-12-19, Cinematic Audio) demonstrating Muse Video 2 (9:16, 30s) — 30-Second Continuous Mascot Adventure Travel Clip. Original non-English X post summarized in English for the BeatAPI catalog.",
     "notes": "Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (9:16, 30s) with native synced audio for $0.30 (vs $2.40 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "text-indexed",
+    "visualQualityTier": "featured-visual",
     "duration_sec": 30,
     "model_family": "muse-video-2"
   },
@@ -3370,7 +3370,7 @@
     "prompt": "Cinematic 15s 9:16 720p sequence inspired by 'One-Shot Vertical Social Challenge Comedy Clip (15s)': 15-second vertical handheld comedy challenge clip with authentic crowd reactions, lively pacing, and punchy synchronized audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.",
     "originalText": "Here is another example. One shotted this viral slap challenge video with Meta Muse Video 2.",
     "notes": "Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on BeatAPI `muse-video-2` at 720p (9:16, 15s) with native synced audio for $0.15 (vs $1.20 on Meta official API — 87.5% savings). Supports 1-10 `reference_images` at $0 surcharge.",
-    "visualQualityTier": "text-indexed",
+    "visualQualityTier": "featured-visual",
     "duration_sec": 15,
     "model_family": "muse-video-2"
   },
@@ -4147,7 +4147,7 @@
     "prompt": "Cinematic 4s 16:9 720p Muse Video 2 shot inspired by 'Music & Voice-Synced Short Anime Animation Test': widescreen stylized anime clip combining smooth character lip-sync, expressive cel shading, and cohesive original background music, rendered with stable subject identity, believable physical motion, and native synchronized spatial audio.",
     "originalText": "Japanese creator anime test noting that Muse Video 2's built-in music and voice synthesis make it a standout option for animated clips.",
     "notes": "Verified X creator sighting (2026-12-19, Anime & Stylized) reproducible on BeatAPI `muse-video-2` at $0.01/sec (87.5% off Meta official $0.08/sec; 4s = $0.04). Supports 1-10 `reference_images` at $0 surcharge; output is 720p with always-on native audio.",
-    "visualQualityTier": "text-indexed"
+    "visualQualityTier": "featured-visual"
   },
   {
     "id": "mv2-167",
@@ -4422,7 +4422,7 @@
     "prompt": "Cinematic 30s 16:9 720p Muse Video 2 shot inspired by 'Zero-Edit 30-Second One-Pass Stylized Anime Short': 30-second widescreen stylized anime narrative rendered in a single pass with cohesive scene continuity, expressive character motion, and synced score, rendered with stable subject identity, believable physical motion, and native synchronized spatial audio.",
     "originalText": "Creator 30-second unedited one-pass anime test evaluating long-clip story coherence and integrated soundtrack performance.",
     "notes": "Verified X creator sighting (2026-12-17, Anime & Stylized) reproducible on BeatAPI `muse-video-2` at $0.01/sec (87.5% off Meta official $0.08/sec; 30s = $0.30). Supports 1-10 `reference_images` at $0 surcharge; output is 720p with always-on native audio.",
-    "visualQualityTier": "text-indexed"
+    "visualQualityTier": "featured-visual"
   },
   {
     "id": "mv2-178",
@@ -4747,7 +4747,7 @@
     "prompt": "Cinematic 15s 4:3 720p Muse Video 2 shot inspired by '4:3 Camera Style & Synchronized Audio Creative Demo (15s)': 15-second classic 4:3 visual showcase demonstrating reference-guided framing, natural movement, and cohesive synced sound, rendered with stable subject identity, believable physical motion, and native synchronized spatial audio.",
     "originalText": "Launch capability overview showcasing 4:3 reference-guided video generation and synchronized audio in Muse Video 2.",
     "notes": "Verified X creator sighting (2026-12-17, Cinematic Audio) reproducible on BeatAPI `muse-video-2` at $0.01/sec (87.5% off Meta official $0.08/sec; 15s = $0.15). Supports 1-10 `reference_images` at $0 surcharge; output is 720p with always-on native audio.",
-    "visualQualityTier": "text-indexed"
+    "visualQualityTier": "featured-visual"
   },
   {
     "id": "mv2-191",
