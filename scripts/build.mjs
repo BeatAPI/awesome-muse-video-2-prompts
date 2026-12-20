@@ -190,6 +190,15 @@ function validateCases(cases) {
         throw new Error(`Rival model mention matched in ${item.slug}`);
       }
     }
+    const displayName = String(item.authorDisplayName || '');
+    const handleNorm = String(item.author || '').replace(/^@/, '').toLowerCase();
+    for (const rawB64 of RIVAL_MODELS_B64) {
+      const term = decodeB64(rawB64);
+      const rx = new RegExp(`(?<![a-z])${term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![a-z])`, 'i');
+      if (rx.test(displayName) && !handleNorm.includes(term.replace(/\s+/g, '')) && !handleNorm.includes(term)) {
+        throw new Error(`Non-handle rival promo tail detected in authorDisplayName: ${item.slug}`);
+      }
+    }
     if (PROMO_PHRASE_RE.test(englishFields)) {
       throw new Error(`Promotional call-to-action phrase matched in ${item.slug}`);
     }
