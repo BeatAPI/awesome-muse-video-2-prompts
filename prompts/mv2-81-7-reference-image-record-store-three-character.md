@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Character Consistency). Reproducible 
 Cinematic 30s 4:3 720p sequence inspired by '7-Reference-Image Record Store Three-Character Drama (30s One-Take)': 30-second uninterrupted one-take drama inside a cozy vinyl record store featuring three consistent characters exchanging natural dialogue across warm tungsten lighting. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Same prompt. Same 7 reference images. Two AI video models. A: Muse Video 2 B: HappyWan 30 seconds, one take each, no edits. A short drama scene in a record store with 3 characters and dialogue. Which one did it better, A or B?
+> Blind 30-second one-take comparison using the same prompt and 7 reference images across Muse Video 2 and another AI video model for a three-character record-store dialogue scene.
 
-— [Zazzy (@zazzygfx) on X](https://x.com/zazzygfx/status/2134275983691657462), 2026-12-19
+— [@zazzygfx on X](https://x.com/zazzygfx/status/2134275983691657462), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

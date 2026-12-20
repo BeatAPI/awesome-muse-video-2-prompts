@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Official Launch). Reproducible on Bea
 Cinematic 20s 9:16 720p showcase inspired by 'Multi-Scene Character & Environment Launch Reel': sweeping establishing shot transitioning into intimate character action with cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Excited for the team launching Muse Video 2 and Muse Image 2! It’s our most capable video and image generation models yet. Can’t wait to see what people make:
 
-— [Naomi Gleit (@naomigleit) on X](https://x.com/naomigleit/status/2133361378908164408), 2026-12-17
+— [@naomigleit on X](https://x.com/naomigleit/status/2133361378908164408), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

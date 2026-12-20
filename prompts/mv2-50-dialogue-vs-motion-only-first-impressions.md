@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 3:4 720p sequence inspired by 'Dialogue vs Motion-Only First Impressions Test': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Barusan nyoba rilisan Muse Video 2 dan Muse Image 2, hasilnya boleh juga nih si Muse ☕ Video pertama tanpa percakapan, cuma gerak doang, hasilnya lumayan bagus, walau nampak inkonsistensi dibeberapa gambar adegannya. Video kedua full percakapan dari awal sampai akhir adegan. Banyak inkonsistensinya, terutama suara. Karakter penguin harusnya cowok, malah digambar kayak cewek pakai bulu mata yang lentik pula haha Sementara suaranya duo, di awal cewek, di tengah jadi cowok, di akhir kembali suara cewek lagi. Ini sebenarnya lagi meranin apa sih karakter Penguin itu haha Beberapa gambar dalam ad...
 
-— [Edy Jayakarya (@edyjayakarya) on X](https://x.com/edyjayakarya/status/2133456484348616968), 2026-12-17
+— [@edyjayakarya on X](https://x.com/edyjayakarya/status/2133456484348616968), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

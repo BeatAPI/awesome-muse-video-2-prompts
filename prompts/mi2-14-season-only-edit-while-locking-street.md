@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Infographic & Text). Reproducible on 
 Editorial 16:9 high-resolution infographic and typography render inspired by 'Season-Only Edit While Locking Street Sign Text': razor-sharp legible lettering, structured visual hierarchy, accurate data labels, balanced margins, and crisp studio finish.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse Image 2 just dropped. My test: change ONLY the season, keep the sign text identical. Most models quietly rewrite the words. AI-generated, results vary by tool. Try both prompts and drop your before/after 👇
 
-— [XXman (@XXmanPrompts) on X](https://x.com/XXmanPrompts/status/2133444874309648871), 2026-12-17
+— [@XXmanPrompts on X](https://x.com/XXmanPrompts/status/2133444874309648871), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

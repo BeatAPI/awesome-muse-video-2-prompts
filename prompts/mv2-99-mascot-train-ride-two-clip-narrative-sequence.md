@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Product Ad). Reproducible on BeatAPI 
 Cinematic 24s 9:16 720p sequence inspired by 'Mascot Train Ride Two-Clip Narrative Sequence': charming vertical narrative clip following a whimsical mascot character riding a commuter train with gentle carriage rumble, warm window light, and steady character design. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> First project with Muse Video 2. Short and simple video as a test. Jolly on a train. Had a better experience with Muse Video 2 than ChatGPT video. Muse made less mistakes and followed direction better. It struggled with one 30 second shot so I split it into two shorter clips. 10 second clips may be the best route. I can see this potentially doing some of the same work as Seedance 2.5 or HappyWan Prime. Made with the monthly Muse sub, not the API.
+> First Muse Video 2 test project following a mascot character on a train ride; the creator notes stronger prompt adherence than another AI video model and splits a 30-second idea into two tighter clips.
 
-— [Meat (@MeatMETAc) on X](https://x.com/MeatMETAc/status/2133369759034974654), 2026-12-17
+— [@MeatMETAc on X](https://x.com/MeatMETAc/status/2133369759034974654), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

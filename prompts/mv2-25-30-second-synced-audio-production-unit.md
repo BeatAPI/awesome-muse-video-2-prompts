@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Multi-Shot). Reproducible on BeatAPI 
 Multi-shot 30s 4:3 720p narrative sequence inspired by '30-Second Synced-Audio Production Unit Economics': open with an establishing wide shot, cut cleanly to mid-action character motion, and close on an expressive detail shot while maintaining consistent wardrobe, lighting, and synced dialogue/SFX.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > 30 seconds of AI video for $2.40. Meta's Muse Video 2 API is $0.08/sec with synced audio. Muse Image 2 is $0.01/image. the next gen of creative apps is going to be very fun to build. Another day. Another new model. Great more competition for other labs and other labs the better
 
-— [Justin Wu (@hackapreneur) on X](https://x.com/hackapreneur/status/2133437796295602594), 2026-12-17
+— [@hackapreneur on X](https://x.com/hackapreneur/status/2133437796295602594), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

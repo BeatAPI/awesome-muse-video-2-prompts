@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Character Consistency). Reproducible 
 Cinematic 15s 3:4 720p sequence inspired by 'Character Detail & Motion Fidelity Side-by-Side Test (15s)': 15-second 3:4 character showcase preserving fine clothing details, facial expression stability, and fluid gestures with synced ambient sound. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> SeeDance 2.5 wasn't too far away but in my eyes Muse video 2 wins in terms of character and detail here.
+> Character detail and motion fidelity comparison noting that Muse Video 2 leads on facial consistency and fine texture over another AI video model.
 
-— [TomLikesRobots🤖 (@TomLikesRobots) on X](https://x.com/TomLikesRobots/status/2133340326513250443), 2026-12-16
+— [@TomLikesRobots on X](https://x.com/TomLikesRobots/status/2133340326513250443), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

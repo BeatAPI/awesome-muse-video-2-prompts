@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Product Ad). Reproducible on BeatAPI 
 Commercial 10s 16:9 720p product showcase inspired by 'Early-Access Commercial Brand Film Partnership Demo': crisp studio and lifestyle lighting preserving packaging details and talent continuity across smooth camera sweeps, paired with punchy synchronized SFX and voice ambience.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > 🧵 I had the opportunity to partner with Meta for early access testing of Muse Image 2 and Muse Video 2 through their direct API and and I put together a video, sharing some of my learnings. In this short music video called “Neon Bloom” I tested movement, wide shots with multiple people, character consistency, realistic camera shots, and how magical elements blend with realistic generations. Here’s how I made it, what worked well, and one area I’d love to see improve.
 
-— [Everett World (@WorldEverett) on X](https://x.com/WorldEverett/status/2133326526158405841), 2026-12-16
+— [@WorldEverett on X](https://x.com/WorldEverett/status/2133326526158405841), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

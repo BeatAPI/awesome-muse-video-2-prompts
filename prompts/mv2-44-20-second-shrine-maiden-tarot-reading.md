@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 20s 9:16 720p sequence inspired by '20-Second Shrine Maiden Tarot Reading Short Clip': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse Image 2とMuse Video 2きたぁ ざっくりいうと「画像→動きと音→次のシーンへ継続」という流れが作りやすくなったぽい。PV・ショート動画等を画像から動画まで生成する精度が上がった。巫女がタロットカード占いする20秒動画作ったがお試しでこれ。 順次展開なので、自分の環境で確認するには、
+> Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (9:16, 20s) — 20-Second Shrine Maiden Tarot Reading Short Clip. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [くわばら (@kuwabara_ai_) on X](https://x.com/kuwabara_ai_/status/2133410697950450022), 2026-12-17
+— [@kuwabara_ai_ on X](https://x.com/kuwabara_ai_/status/2133410697950450022), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

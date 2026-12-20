@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Multi-Shot). Reproducible on BeatAPI 
 Cinematic 30s 16:9 720p sequence inspired by 'Multi-Scene Extension & Native Audio Launch Walkthrough': 30-second widescreen showcase illustrating multi-scene continuity, seamless clip extension, and matched environmental sound. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse Video 2 and Muse Image 2 have just been released! @AIatMeta cooking! The new video model can generate, extend, and edit footage with native audio generation. We're quickly moving from AI-generated clips to full cinematic storytelling. Check out this incredible showcase
 
-— [WorldofAI (@intheworldofai) on X](https://x.com/intheworldofai/status/2133325253489172608), 2026-12-16
+— [@intheworldofai on X](https://x.com/intheworldofai/status/2133325253489172608), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

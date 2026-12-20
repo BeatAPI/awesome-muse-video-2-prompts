@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Benchmark Leaderboard). Reproducible 
 High-resolution 1:1 visual inspired by 'Arena.ai Video Arena Sweep Editorial Summary Card': clean square tech news visual celebrating independent blind-evaluation leaderboard breakthroughs in generative video and image models. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meta's Muse Video 2 Takes Over The AI Video Arena Meta just pulled off a surprise upset in AI video generation. Its new Muse Video 2 model shot straight to #1 across every major category on Arena, the independent platform where real people vote blind on which AI output looks better. 🎬 According to Arena's rankings updated on December 16, Muse Video 2 now leads Text-to-Video with 1,595 points, Image-to-Video with 1,580 points, and Video Editing with 1,451 points, outscoring every other model in the race, including offerings from Google, ByteDance, Alibaba and xAI. 📊 The gap is what makes thi...
 
-— [Eugenio Fierro (@EugenioFierro3) on X](https://x.com/EugenioFierro3/status/2133675742546239704), 2026-12-17
+— [@EugenioFierro3 on X](https://x.com/EugenioFierro3/status/2133675742546239704), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

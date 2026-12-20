@@ -46,11 +46,11 @@ Precise, natural lip synchronization for every spoken line. Dialogue must be spo
 One continuous shot for the full 30 seconds. No flashbacks, reenactments, cutaways, camera movements, music, subtitles, captions, text overlays or visual effects. The entire scene should feel like genuine documentary footage, not a glossy film scene.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse Video 2 looks ridiculously realistic Prompt: A photorealistic, 30-second excerpt from a documentary interview with an American man around 79 years old, recalling an unsettling experience from the summer of 1962 involving a small rural Montana settlement he remembers visiting. The man is sitting in an old armchair inside his modest farmhouse. He wears a faded brown cardigan over a white undershirt. His face is deeply lined, with sun-weathered skin, uneven stubble and tired blue eyes. Behind him are dark wooden walls, an old wall clock, framed family photographs, a dusty bookshelf and a...
 
-— [Oogie (@oggii_0) on X](https://x.com/oggii_0/status/2134290736325529717), 2026-12-19
+— [@oggii_0 on X](https://x.com/oggii_0/status/2134290736325529717), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

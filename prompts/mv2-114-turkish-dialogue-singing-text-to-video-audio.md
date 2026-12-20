@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'Turkish Dialogue & Singing Text-to-Video Audio Test': 30-second widescreen performance clip testing non-English spoken dialogue and melodic singing synchronization with natural acoustics. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse Video 2 ile Türkçe diyaloglu ve Türkçe şarkılı text to video denedim.. Sonuçlar eh işte..
+> Turkish creator audio evaluation testing non-English spoken dialogue and singing generation natively inside Muse Video 2.
 
-— [Ozan Sihay (@ozansihay) on X](https://x.com/ozansihay/status/2133335862767137186), 2026-12-16
+— [@ozansihay on X](https://x.com/ozansihay/status/2133335862767137186), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

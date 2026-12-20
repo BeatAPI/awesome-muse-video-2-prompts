@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Official Launch). Reproducible on Bea
 Cinematic 20s 9:16 720p showcase inspired by 'Expressive Character Meme & Dialogue Demo': sweeping establishing shot transitioning into intimate character action with cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> you wanna know the secret behind my memes? muse video 2 and muse image 2 💥 try it out yourself on muse:
+> Creator launch demo highlighting Muse Video 2 and Muse Image 2 for expressive character dialogue, comedic timing, and synchronized audio.
 
-— [Alexandr Wang (@alexandr_wang) on X](https://x.com/alexandr_wang/status/2133328235463365060), 2026-12-16
+— [@alexandr_wang on X](https://x.com/alexandr_wang/status/2133328235463365060), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by '20-Minute Rapid Technical Recreation With Seafood Scene': playful 30-second widescreen kitchen and creature visual effects clip with crisp reflections, lively movement, and matching foley audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> @splucksp 做的太好了！忍不住用 Muse Video 2 复刻了一下……你的是艺术，muse这个是 20 分钟做出来的技术演示。好在两边的虾都活下来了🤭
+> Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (16:9, 30s) — 20-Minute Rapid Technical Recreation With Seafood Scene. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [KR9 (@KevinRo90) on X](https://x.com/KevinRo90/status/2133395123417575849), 2026-12-17
+— [@KevinRo90 on X](https://x.com/KevinRo90/status/2133395123417575849), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

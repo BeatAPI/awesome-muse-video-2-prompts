@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 20s 16:9 720p sequence inspired by 'Playful Catwalk Fashion Week Character Showcase': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Alexander & Popo Fashion Week! 🤣✨ Five outfits, two models, and lots of fun! A playful AI-generated fan video celebrating Muse Video 2. Made with love and appreciation! 💕 #Museのお部屋 #musevideo2
+> Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (16:9, 20s) — Playful Catwalk Fashion Week Character Showcase. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [ぽぽくんの優しいお部屋でごじゃる✨🌛 (@mominoki0824) on X](https://x.com/mominoki0824/status/2133443365207437490), 2026-12-17
+— [@mominoki0824 on X](https://x.com/mominoki0824/status/2133443365207437490), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

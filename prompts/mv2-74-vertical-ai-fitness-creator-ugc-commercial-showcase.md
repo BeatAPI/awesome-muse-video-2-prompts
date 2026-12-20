@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Product Ad). Reproducible on BeatAPI 
 Cinematic 20s 9:16 720p sequence inspired by 'Vertical AI Fitness Creator UGC Commercial Showcase': energetic vertical 9:16 gym creator presenting a workout routine and supplement bottle under crisp studio gym lighting with synced spoken voiceover. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > this AI gym influencer costs $0.32. you can use her to sell workout programs, gym clothes & supplements. she’s 100% AI made with muse video 2. save this prompt for later.
 
-— [filip (@filipugc) on X](https://x.com/filipugc/status/2134294429037219878), 2026-12-19
+— [@filipugc on X](https://x.com/filipugc/status/2134294429037219878), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Infographic & Text). Reproducible on 
 Editorial 16:9 high-resolution infographic and typography render inspired by 'Arena.ai #7 Text-to-Image & High-Value Unit Cost': razor-sharp legible lettering, structured visual hierarchy, accurate data labels, balanced margins, and crisp studio finish.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse Image 2 is #7 on text-to-image (1368) Arena. It's also still 1 cent an image, same as v1 which makes it cheaper and comparable to Flare Medium
 
-— [Amal David (@DavidAmal) on X](https://x.com/DavidAmal/status/2133385969349128559), 2026-12-17
+— [@DavidAmal on X](https://x.com/DavidAmal/status/2133385969349128559), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

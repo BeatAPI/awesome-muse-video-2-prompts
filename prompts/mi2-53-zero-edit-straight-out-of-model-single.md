@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Photo Edit). Reproducible on BeatAPI 
 High-resolution 9:16 visual inspired by 'Zero-Edit Straight-Out-of-Model Single-Prompt Portrait': clean unretouched vertical editorial portrait generated from a single prompt with balanced exposure, realistic clothing folds, and natural depth of field. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > How did this do using Muse Image 2? One prompt, straight out of the model, no edit. Prompt in the comments.
 
-— [SSG REAPER (@SSGREAPER_) on X](https://x.com/SSGREAPER_/status/2134412358013579629), 2026-12-19
+— [@SSGREAPER_ on X](https://x.com/SSGREAPER_/status/2134412358013579629), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Multi-Shot). Reproducible on BeatAPI 
 an Italian mechanic, an espresso, and a line about AI replacing mechanics. One continuous shot, native audio, no cuts. Honestly? I'm impressed. This looks like real smartphone footage @Meta @Muse
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > I just tested Meta's new Muse Video 2 with a 30-second prompt: an Italian mechanic, an espresso, and a line about AI replacing mechanics. One continuous shot, native audio, no cuts. Honestly? I'm impressed. This looks like real smartphone footage @Meta @Muse
 
-— [Raffaele Acanfora (@raffaeleacanf85) on X](https://x.com/raffaeleacanf85/status/2133342790343872524), 2026-12-16
+— [@raffaeleacanf85 on X](https://x.com/raffaeleacanf85/status/2133342790343872524), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'Comedic Satire Roasting Social Feed Algorithms (30s)': witty 30-second satirical comedy sketch with expressive deadpan monologue, tight comedic timing, and crisp synchronized dialogue audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > I told Muse Video 2 to roast X algorithm and here's the result
 
-— [Heisenberg (@rovvmut_) on X](https://x.com/rovvmut_/status/2133771419582632029), 2026-12-18
+— [@rovvmut_ on X](https://x.com/rovvmut_/status/2133771419582632029), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -62,11 +62,11 @@ No facial identity drift, face morphing, body deformation, changing clothes, dis
 The final result must look indistinguishable from a genuine, unedited iPhone selfie video of the exact woman in the attached image, casually walking through a parking garage, playing with her hair and smiling at the camera.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > f**k it, i'm leaking my AI UGC prompts. Muse Image 2 + Muse Video 2. consistent AI characters turned into hyperrealistic videos. everything you see is 100% AI. here's the exact video prompt: === VIDEO & REFERENCE CONSISTENCY === Vertical 9:16 ultra-realistic iPhone front-camera selfie video, 11.33 seconds, 30 FPS, single continuous take. Use the attached image as the exact starting frame and visual reference. Preserve the woman's facial identity, facial proportions, skin texture, body shape, hairstyle, clothing, red shoulder bag, heart-shaped pendant and all accessories throughout the entir...
 
-— [chris (@chrisonss) on X](https://x.com/chrisonss/status/2133991893981671463), 2026-12-18
+— [@chrisonss on X](https://x.com/chrisonss/status/2133991893981671463), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Product Ad). Reproducible on BeatAPI 
 Commercial 30s 16:9 720p product showcase inspired by '30s Multi-Scene Storytelling & Keyframe Edit Breakdown': crisp studio and lifestyle lighting preserving packaging details and talent continuity across smooth camera sweeps, paired with punchy synchronized SFX and voice ambience.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Museちゃんが進化したぞ！！ザッカーバーグ氏が「Muse Video 2」と「Muse Image 2」を発表した！！ これ、今までの動画AIのめんどくさいところを一気に潰しに来てる↓ 【Muse Video 2（動画）】 ・1本で最長30秒まで生成OK（4〜30秒・720p・6つの縦横比に対応） ・1回の指示で、複数シーンをつないだ長尺ストーリーを組み立てられる ・既存動画のラストから動き・光・音をつなげて自然に「延長」できる ・動画の途中（キーフレーム）を指定して「ここだけ光を変えて」「引きの画にして」と部分修正できる ・参考画像／動画でキャラや商品の見た目をキープ ・セリフや効果音も動きに合わせて自動で音声同期 【Muse Image 2（画像）】 ・人物・商品・ポスター・イラストのリアルさと文字描画が大幅アップ ・会話しながら何往復「ここだけ直して」と修正しても、元の構図やキャラが崩れにくい さらにMuseアプリやMeta APIだけでなく、Instagram・Edits・WhatsApp（Meta AI）・広告ツールにも順次入ってくる（生成物には目に見えない透かし「Content Seal」入り）。 今まで10秒ずつコツコツ繋いでた動画制作が、「最長30秒＋自動延長＋途中だけピンポイント編集」で一気に別ゲーになるな…！！
+> Creator showcase (2026-12-17, Product Ad) demonstrating Muse Video 2 (16:9, 30s) — 30s Multi-Scene Storytelling & Keyframe Edit Breakdown. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [にく (@29meat_ai) on X](https://x.com/29meat_ai/status/2133374366352363813), 2026-12-17
+— [@29meat_ai on X](https://x.com/29meat_ai/status/2133374366352363813), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Photorealism). Reproducible on BeatAP
 High-resolution 16:9 visual inspired by 'Weekly Usage Quota & High-Volume API Cost Comparison Note': clean widescreen visual illustrating a dual image-and-video generation workflow with realistic lighting and crisp composition. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse Image 2, Video 2で画像1枚、30秒動画2本を作ったら、昨日リセットされたはずの週の使用量が32%使用済みになってしまった・・！ 調子乗っていると塩対応のチャットすら反応してもらえなくなる可能性がある・・。
+> Creator showcase (2026-12-17, Photorealism) demonstrating Muse Image 2 (16:9) — Weekly Usage Quota & High-Volume API Cost Comparison Note. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Kamimoto(かみもと) (@sep_is_heim) on X](https://x.com/sep_is_heim/status/2133352391164809445), 2026-12-17
+— [@sep_is_heim on X](https://x.com/sep_is_heim/status/2133352391164809445), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

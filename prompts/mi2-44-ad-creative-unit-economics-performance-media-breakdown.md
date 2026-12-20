@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Benchmark Leaderboard). Reproducible 
 High-resolution 3:4 visual inspired by 'Ad Creative Unit Economics & Performance Media Breakdown': clean vertical marketing infographic comparing per-asset creative production costs for performance ad teams. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Do you pay too much for ad videos and images? Meta's new Muse Video 2 makes 720p clips with sound for $0.08 per second. Muse Image 2 costs $0.01 per image. What changed: • Muse Video 2 turns text, images, video or audio into clips that run four to 30 seconds. • Artificial Analysis ranks it first in five of its six video rankings. • At $4.80 per minute, it costs less than other video models V7 ($8.45) and HappyWan ($12). 5 ways it helps your business: 1/ Type your product idea -> get a 720p ad clip with sound 2/ Add up to 20 reference images -> keep your characters and locations the same 3/...
+> Performance-ad unit economics breakdown highlighting Meta's $0.08/sec official video rate ($0.01/sec on BeatAPI) and $0.01/image official image rate ($0.008/img on BeatAPI) alongside top independent video benchmarks.
 
-— [Aref's Building (@ArefBuilder) on X](https://x.com/ArefBuilder/status/2133926255775093151), 2026-12-18
+— [@ArefBuilder on X](https://x.com/ArefBuilder/status/2133926255775093151), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

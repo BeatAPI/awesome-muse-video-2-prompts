@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Image -> Video Workflow). Reproducibl
 Production-ready 16:9 hero keyframe inspired by 'Major Realism & Editing Upgrade Highlights': crisp subject framing, clean depth separation, and consistent lighting designed to pass directly into Muse Video 2 via reference_images.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Omooo! Meta is bringing some serious upgrades🔥 Muse Video 2 and Muse Image 2 are getting major advancements, including the ability to generate longer videos and improved video and image capabilities. I'm honestly excited to see what these updates bring
 
-— [The Estherfaith (@thestherfaith) on X](https://x.com/thestherfaith/status/2133451027730890825), 2026-12-17
+— [@thestherfaith on X](https://x.com/thestherfaith/status/2133451027730890825), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

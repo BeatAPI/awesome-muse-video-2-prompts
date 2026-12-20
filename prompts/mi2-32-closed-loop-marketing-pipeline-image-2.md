@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Image -> Video Workflow). Reproducibl
 Production-ready 16:9 hero keyframe inspired by 'Closed-Loop Marketing Pipeline: Image 2 to Video 2': crisp subject framing, clean depth separation, and consistent lighting designed to pass directly into Muse Video 2 via reference_images.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meta just closed the full marketing loop with Muse Image 2 and Video 2. Now muse can make video and images post it to your Instagram, runs Meta ads on it, and reads the results. All in one chat.
 
-— [Vadim Choi (@vadimchoi) on X](https://x.com/vadimchoi/status/2133460380412444689), 2026-12-17
+— [@vadimchoi on X](https://x.com/vadimchoi/status/2133460380412444689), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

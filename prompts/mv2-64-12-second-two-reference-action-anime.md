@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Product Ad). Reproducible on BeatAPI 
 Use Muse Video 2 to generate one 12-second, 16:9 landscape video at 720p with synchronized sound. Return one standalone, full-screen color clip. Begin in motion on the first frame. IMAGE 1 is the color and character reference. Start with its composition. Eren’s Attack Titan is low on the left, with long dark hair, pointed ears, green eyes and exposed teeth.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 其他视频模型 用不了的，就用muse去生成吧！！ 你看看这小分镜，你看看这小动画做的！ 提示词： Use Muse Video 2 to generate one 12-second, 16:9 landscape video at 720p with synchronized sound. Return one standalone, full-screen color clip. Begin in motion on the first frame. IMAGE 1 is the color and character reference. Start with its composition. Eren’s Attack Titan is low on the left, with long dark hair, pointed ears, green eyes and exposed teeth. Reiner’s Armored Titan is on the right, with a blond crop and ivory plates over dark red muscle. Preserve the proportions, armor pattern, clear blue sky, sunlit meadow and distant pale wal...
+> Creator showcase (2026-12-17, Product Ad) demonstrating Muse Video 2 (16:9, 12s) — 12-Second Two-Reference Action Anime Throw Storyboard. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Leaf Yeah! (@leaf_sanren) on X](https://x.com/leaf_sanren/status/2133507496279195742), 2026-12-17
+— [@leaf_sanren on X](https://x.com/leaf_sanren/status/2133507496279195742), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

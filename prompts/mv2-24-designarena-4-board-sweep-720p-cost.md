@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Product Ad). Reproducible on BeatAPI 
 Commercial 15s 1:1 720p product showcase inspired by 'DesignArena 4-Board Sweep & 720p Cost Efficiency': crisp studio and lifestyle lighting preserving packaging details and talent continuity across smooth camera sweeps, paired with punchy synchronized SFX and voice ambience.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meta’s Muse Video 2 just crushed other video models across all four DesignArena video benchmarks while costing roughly 71% less per second at 720p Meta is now sitting at #1 in video generation, image to video, multi image to video and multimodal to video, outperforming other video models, other video models and other leading video models. The gap in multi image to video alone is 106 Elo points over other video models and here’s the part I still can’t get over, generating 30 seconds of video with native audio using Muse costs less than generating 10 seconds with other video models who had Me...
 
-— [Iam_ (@SPAC89) on X](https://x.com/SPAC89/status/2133326923451277450), 2026-12-16
+— [@SPAC89 on X](https://x.com/SPAC89/status/2133326923451277450), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

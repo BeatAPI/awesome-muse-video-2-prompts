@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Photorealism). Reproducible on BeatAP
 High-resolution 3:4 visual inspired by 'High Value-to-Quality Photorealistic Portrait Showcase': 3:4 photorealistic editorial portrait featuring soft natural window light, realistic fabric weave, and clean shallow depth of field. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse Image 2就是现在性价比最高的作图模型
+> Creator showcase (2026-12-17, Photorealism) demonstrating Muse Image 2 (3:4) — High Value-to-Quality Photorealistic Portrait Showcase. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [yxj (@largoRomance) on X](https://x.com/largoRomance/status/2133422425862021512), 2026-12-17
+— [@largoRomance on X](https://x.com/largoRomance/status/2133422425862021512), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

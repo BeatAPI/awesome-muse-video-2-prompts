@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 3:4 720p sequence inspired by '30-Second Portrait Format Realism Comparison Clip': 30-second 3:4 portrait cinematic clip demonstrating steady subject identity, natural lighting transitions, and balanced ambient sound. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Seedance 2.6 ⚔️ Muse Video 2
+> 30-second 3:4 portrait realism benchmark placing Muse Video 2 head-to-head against another AI video model.
 
-— [Jerry | AI (@codewithjerry01) on X](https://x.com/codewithjerry01/status/2134454186817290372), 2026-12-20
+— [@codewithjerry01 on X](https://x.com/codewithjerry01/status/2134454186817290372), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

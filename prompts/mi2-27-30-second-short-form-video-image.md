@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Image -> Video Workflow). Reproducibl
 Production-ready 16:9 hero keyframe inspired by '30-Second Short-Form Video & Image Pipeline Impact': crisp subject framing, clean depth separation, and consistent lighting designed to pass directly into Muse Video 2 via reference_images.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Meta 放大招了：刚推出 Muse Video 2 和 Muse Image 2 视频生成时长直接干到最长 30 秒！ 30 秒一条的 AI 视频，拿来各平台短视频已经完全够用了 你觉得这波会先卷死哪类创作者？
+> Creator showcase (2026-12-17, Image -> Video Workflow) demonstrating Muse Image 2 (16:9) — 30-Second Short-Form Video & Image Pipeline Impact. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [小炮叫个蛋啊！ (@xminipopo) on X](https://x.com/xminipopo/status/2133353365388349457), 2026-12-17
+— [@xminipopo on X](https://x.com/xminipopo/status/2133353365388349457), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

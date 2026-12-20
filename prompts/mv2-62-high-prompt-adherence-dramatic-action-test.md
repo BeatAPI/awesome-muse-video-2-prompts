@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'High Prompt Adherence & Dramatic Action Test': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > i see your spice, and raise you spice muse video 2 vs other video models (early access)... muse video 2 has the best prompt adherence compared to any other model AND it made a better movie than Doomsday
 
-— [David Ko (@kodavid) on X](https://x.com/kodavid/status/2133545027481551204), 2026-12-17
+— [@kodavid on X](https://x.com/kodavid/status/2133545027481551204), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

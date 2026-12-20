@@ -8,7 +8,7 @@
 
 ## Technical Notes
 
-Verified X sighting (2026-12-16, category: Benchmark Leaderboard). Reproducible on BeatAPI `muse-image-2` (16:9) at $0.008/image flat across all aspect ratios (20% off Meta official $0.01/image). Pass 1-10 reference URLs via `images` for multi-turn editing at $0 surcharge.
+Cross-model editorial adaptation: original X announcement (2026-12-16) covers Muse Video 2's DesignArena #1 multi-image-to-video leaderboard standing; adapted here as a Muse Image 2 (16:9) benchmark visual card reproducible on BeatAPI at $0.008/image flat (20% off Meta official $0.01/image, 1-10 `images` at $0 surcharge).
 
 ## Reproducible Prompt
 
@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Benchmark Leaderboard). Reproducible 
 High-precision 16:9 visual benchmark showcase inspired by 'DesignArena #1 Multi-Image-to-Video & Benchmark Report': photorealistic lighting, crisp text legibility, and accurate multi-object composition.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse Video 2 by @AIatMeta is the #1 video model in the world, making Meta the #1 video lab overall. It leads by the largest margin of all the models in the top 20, putting it far ahead of the field. At an average of 36s per generation, Muse Video 2 is faster than 90% of the entire video model field. Congrats to the @AIatMeta team on creating the best video model of the year!
+> Cross-model editorial adaptation of DesignArena's launch announcement reporting that Muse Video 2 ranked #1 overall with a 36s average generation speed; adapted here as a Muse Image 2 benchmark visual card.
 
-— [Intelligence (DesignArena) (@Intelligence_ai) on X](https://x.com/Intelligence_ai/status/2133322075997983214), 2026-12-16
+— [@Intelligence_ai on X](https://x.com/Intelligence_ai/status/2133322075997983214), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Image -> Video Workflow). Reproducibl
 High-resolution 16:9 visual inspired by 'Per-Second API Pricing Transparency & Workflow Cost Guide': crisp widescreen financial breakdown diagram illustrating per-second video and per-image API unit economics for developer workflows. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> AI 视频终于开始明码标价「按秒算账」了——Meta 刚发布了新一代视频模型 Muse Video 2 和图片模型 Muse Image 2，官方 API 定价直接摊在台面上：视频 0.08 美元/秒，图片 0.01 美元/张。 乍一看价格很香：纯生成一条 15 秒短视频只要约 1.2 美元，最长支持单段 30 秒且带同步原生音频（纯生成约 2.4 美元）。但翻完官方定价细则，里面藏着一个很容易算漏的账单陷阱： 一、改视频、续写视频，输入和输出要算双份钱 Muse Video 2 的 0.08 美元/秒，是按「输入视频 + 输出视频」合并计费的。 也就是说，如果你只是从零生成一条 15 秒短片，确实是 1.2 美元；但如果你拿一条 15 秒的现成素材让它用自然语言改画面、或者接着往后续写，输入的那 15 秒同样按每秒 0.08 美元收费，账单直接翻倍。做多轮精修返工时，这个成本滚起来会非常快。 二、普通人现在能怎么用？先看清这 3 个边界 1. 推送渠道与消费端门槛：目前已开始向 Meta Model API、Muse 应用以及 Meta 旗下应用（Instagram Restyle、Edits、WhatsApp 图像功能）推送。但消费端具体要不要付费、哪个订阅档包含、开放哪些地区，官方目前都没有公布，别轻信「免费无限用」的传言； 2. 别当成「无水印」商拍工具：官方明确生成...
+> Creator showcase (2026-12-17, Image -> Video Workflow) demonstrating Muse Image 2 (16:9) — Per-Second API Pricing Transparency & Workflow Cost Guide. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [无双｜AI 情报与实测 (@AI_Wushuang) on X](https://x.com/AI_Wushuang/status/2133570467529122075), 2026-12-17
+— [@AI_Wushuang on X](https://x.com/AI_Wushuang/status/2133570467529122075), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

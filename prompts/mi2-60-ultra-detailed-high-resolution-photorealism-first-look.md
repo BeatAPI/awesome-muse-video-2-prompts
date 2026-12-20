@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Photorealism). Reproducible on BeatAP
 High-resolution 16:9 visual inspired by 'Ultra-Detailed High-Resolution Photorealism First Look': widescreen ultra-detailed photorealistic scene showcasing fine material textures, dramatic natural daylight, and cinematic depth of field. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > This is insane. The level of detail in Muse Image 2 is out of this world.
 
-— [Ian Miles Cheong (@ianmiles) on X](https://x.com/ianmiles/status/2134085425291522211), 2026-12-19
+— [@ianmiles on X](https://x.com/ianmiles/status/2134085425291522211), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

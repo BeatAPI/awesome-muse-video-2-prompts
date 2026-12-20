@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Benchmark Leaderboard). Reproducible 
 High-resolution 4:3 visual inspired by 'Blind 3-Scene Studio Shoot Evaluation (Pilates, Magazine, Pool)': 4:3 editorial photography triptych showcasing candid studio mirror lighting, crimson silk magazine typography, and sunlit poolside 35mm film color. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 笑死，即梦刚悄悄上线的「图片模型 M-2.0」，我打开网页源码看了一眼配置，底层字段连名都没改，明文写着 muse_image2，真身就是 Meta 前几天刚发的 Meta Muse Image 2（源码实锤放图 4）。更离谱的是价格：它只要 3 积分/张，比即梦 5.5（6 积分/张）便宜一半（代价是出图慢一倍多，约 70 秒 vs 29 秒）。 顺手拿它和即梦 5.5 同题盲测了 3 组大片：普拉提对镜自拍原批 4 张不挑图（图 1）、红丝缎中文杂志封面（图 2）、阳光泳池胶片（图 3）。 前 3 张图全程隐藏模型名，统一标了 A 和 B，里面有一个镜面拍出平行宇宙分身，有一个中文排版居然零错字。你能一眼猜出哪个是 Meta，哪个是即梦 5.5 吗？答案直接放二楼了，猜完点开看。
+> Creator showcase (2026-12-20, Benchmark Leaderboard) demonstrating Muse Image 2 (4:3) — Blind 3-Scene Studio Shoot Evaluation (Pilates, Magazine, Pool). Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Clyde Zhu (@sands321_) on X](https://x.com/sands321_/status/2134466359295975501), 2026-12-20
+— [@sands321_ on X](https://x.com/sands321_/status/2134466359295975501), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

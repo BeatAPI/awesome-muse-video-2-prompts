@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Infographic & Text). Reproducible on 
 Editorial 16:9 high-resolution infographic and typography render inspired by 'Dawnbird Character Posters & Animated Worldbuilding': razor-sharp legible lettering, structured visual hierarchy, accurate data labels, balanced margins, and crisp studio finish.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meet Dawnbird — a new character from Rundudu. We brought her to life with Muse: her posters by Muse Image 2, her little state animations by Muse Video 2. Building Rundudu in public with @Muse. #PersonalAI #AIAgent #MuseImage2 #MuseVideo2 #BuildInPublic #Dawnbird
 
-— [Rundudu (@Rundudu) on X](https://x.com/Rundudu/status/2133446074903982566), 2026-12-17
+— [@Rundudu on X](https://x.com/Rundudu/status/2133446074903982566), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Anime & Stylized). Reproducible on Be
 Cinematic 30s 16:9 720p sequence inspired by 'Fluid High-Frame-Rate Sports Anime Match Sequence': 30-second kinetic sports anime soccer sequence with dynamic field tracking, crisp cel-shaded animation, dramatic stadium spotlights, and roaring crowd audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse video 2 《蓝色监狱》这下终于不用看 PPT 动漫了🤣
+> Creator showcase (2026-12-18, Anime & Stylized) demonstrating Muse Video 2 (16:9, 30s) — Fluid High-Frame-Rate Sports Anime Match Sequence. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Levi 卧云 (@Leviwoyun) on X](https://x.com/Leviwoyun/status/2133830005528608927), 2026-12-18
+— [@Leviwoyun on X](https://x.com/Leviwoyun/status/2133830005528608927), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

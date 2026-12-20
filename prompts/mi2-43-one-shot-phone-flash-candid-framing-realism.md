@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Infographic & Text). Reproducible on 
 High-resolution 9:16 visual inspired by 'One-Shot Phone Flash & Candid Framing Realism Study': unposed vertical candid nighttime smartphone snapshot with authentic direct phone flash falloff, natural skin pores, and slightly tilted real-world framing. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > muse image 2 is seriously insane at realism one shotted all of these with just a text prompt TLDR: > it nails real skin, phone flash, crooked framing > so obvious zuck trained this on huge fb/ insta data > prompts are king again, no reference needed prompts below 👇
 
-— [muku (@mukuarchives) on X](https://x.com/mukuarchives/status/2133779254353768881), 2026-12-18
+— [@mukuarchives on X](https://x.com/mukuarchives/status/2133779254353768881), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

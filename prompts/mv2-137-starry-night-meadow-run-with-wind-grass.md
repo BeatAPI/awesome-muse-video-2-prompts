@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'Starry Night Meadow Run With Wind & Grass Audio (30s)': 30-second widescreen poetic night scene of a character gazing at a starry sky, running freely across a breezy meadow, and turning back to smile with crisp wind and rustling grass audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 星空を見上げて、走り出して、最後ににこっと。 Muse Video 2で30秒の動画を作りました。 風の音や草原を走る音まで入っています。 #Muse #AI動画
+> Creator showcase (2026-12-19, Cinematic Audio) demonstrating Muse Video 2 (16:9, 30s) — Starry Night Meadow Run With Wind & Grass Audio (30s). Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [シノ｜Muse (@e382b7e3838e) on X](https://x.com/e382b7e3838e/status/2134302469383741628), 2026-12-19
+— [@e382b7e3838e on X](https://x.com/e382b7e3838e/status/2134302469383741628), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

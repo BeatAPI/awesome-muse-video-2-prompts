@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Anime & Stylized). Reproducible on Be
 Hand-drawn stylized anime 30s 9:16 720p action sequence inspired by 'Stylized Anime Motion Sequence Test': crisp cel shading, expressive linework, fluid one-take choreography, and synchronized kinetic sound effects.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Cost: $0. Tested Meta's new Muse Video 2 on Attack on Titan Ch.113 (Levi vs Beast Titan in the Giant Forest). 1 clean 2D keyframe + 1 long prompt → 30s one-shot anime with native audio, synced with original manga panels below. Free AI video is getting ridiculous. #MuseVideo2 #AIVideo #AttackOnTitan #AIAnime
 
-— [Qiushi (@JakerJoe1) on X](https://x.com/JakerJoe1/status/2133442402027205011), 2026-12-17
+— [@JakerJoe1 on X](https://x.com/JakerJoe1/status/2133442402027205011), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

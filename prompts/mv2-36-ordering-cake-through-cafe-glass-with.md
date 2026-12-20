@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 20s 9:16 720p sequence inspired by 'Ordering Cake Through Cafe Glass With Ambient Audio': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> #MuseVideo2 #Muse ガラス越しにケーキを注文するMuseさん
+> Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (9:16, 20s) — Ordering Cake Through Cafe Glass With Ambient Audio. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [如月 佐倉(きさらぎ さくら) (@kisaragi_sakura) on X](https://x.com/kisaragi_sakura/status/2133541435354022242), 2026-12-17
+— [@kisaragi_sakura on X](https://x.com/kisaragi_sakura/status/2133541435354022242), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Image -> Video Workflow). Reproducibl
 High-resolution 3:4 visual inspired by 'Continuous Shot Extension & 10-Reference Image Editing Overview': 3:4 visual workflow diagram showing multi-reference character sheets feeding into continuous scene extension with matched lighting. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Meta让AI视频接着拍 AI 视频拍到一半，最怕下一镜头出来，脸和声音全变了。🎬 Meta 一次放出 Muse Video 2 和 Muse Image 2，连续拍和改片也接上了。 Muse Video 2 单段 4～30 秒、720p，能跟着画面出对白和音效，也能用音频作参考。 把上一段交回去，它可以从最后一帧接着拍。 已有片段也能回头改动作、机位或声音。 故事长一点，Muse 可以分镜生成再拼起来，用参考图尽量稳住同一个人。 Muse Image 2 可以局部改图，最多用 10 张参考图。 两个模型都已接入 Meta Model API 和 Muse Code。 你想先试一条 30 秒短片，还是拿手里接不上的镜头救个场？ #Meta #MuseVideo2 #AI视频 #AI生图 #多模态 #视频续拍 #音画同步 #短片创作 #AI工具 #模型更新
+> Creator showcase (2026-12-17, Image -> Video Workflow) demonstrating Muse Image 2 (3:4) — Continuous Shot Extension & 10-Reference Image Editing Overview. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [狼贲 (@langbenai) on X](https://x.com/langbenai/status/2133595970030207226), 2026-12-17
+— [@langbenai on X](https://x.com/langbenai/status/2133595970030207226), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Benchmark Leaderboard). Reproducible 
 High-resolution 4:3 visual inspired by 'Japanese Leaderboard Summary: Dual #1 Quality & Cost-Efficiency': clean 4:3 editorial benchmark card summarizing top video and image generation standings with crisp icon hierarchy and legible typography. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 【AI生成ランキングに異変】 Metaが動画・画像生成の両方で1位に。 🎬 動画生成AI 🥇 Muse Video 2 🥈 Kling 4.5 Preview 🥉 Happy Wan 🎨 画像生成AI 🥇 Muse Image 2 🥈 Seedream 5.5 🥉 Nano Banana 3 しかもMetaは生成コストの低さでも圧倒的。 AI競争は性能だけでなく、コスパを競う時代へ。 Google、OpenAI、Meta。 最終的に覇権を握るのはどこだろうか。
+> Japanese benchmark roundup noting Meta's strong quality and cost-efficiency standing across both Muse Video 2 and Muse Image 2 versus other leading video and image generators.
 
-— [パーセル🍒 (@percell100) on X](https://x.com/percell100/status/2133870487214133329), 2026-12-18
+— [@percell100 on X](https://x.com/percell100/status/2133870487214133329), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 5s 16:9 720p sequence inspired by 'Conversational Prompt-to-Meme Fast Generation Demo': playful high-energy comedic short clip generated from a simple conversational idea with expressive facial reactions and punchy synced audio effects. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Soraが登場した頃の、あのミーム祭りを覚えてる？😂 今度はMetaのMuse Video 2がリングに参戦。🥊 複雑なプロンプトは不要。 思いついたネタをそのまま話すだけで、このクオリティ。 これ、世界最速のミーム製造機かもしれない。🔥
+> Japanese creator demo highlighting fast conversational prompt-to-meme video generation with Muse Video 2 requiring minimal prompt engineering.
 
-— [Marcio Lima 利真 マルシオ 💎 (@Preda2005) on X](https://x.com/Preda2005/status/2133498687414223197), 2026-12-17
+— [@Preda2005 on X](https://x.com/Preda2005/status/2133498687414223197), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

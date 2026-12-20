@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Official Launch). Reproducible on Bea
 Cinematic 30s 16:9 720p showcase inspired by 'From Idea to Motion and Sound: Official Muse 2 Reel': sweeping establishing shot transitioning into intimate character action with cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > You’ve got ideas. Let’s bring them to life. Introducing Muse Video 2 & Muse Image 2. Turn an idea into an image, bring it to life with motion and sound, and keep the story going scene by scene. Starting to rollout today.
 
-— [Muse (@Muse) on X](https://x.com/Muse/status/2133324113347256617), 2026-12-16
+— [@Muse on X](https://x.com/Muse/status/2133324113347256617), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

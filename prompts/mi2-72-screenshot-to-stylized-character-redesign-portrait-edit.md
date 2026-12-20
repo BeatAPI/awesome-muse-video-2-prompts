@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Photo Edit). Reproducible on BeatAPI 
 High-resolution 9:16 visual inspired by 'Screenshot-to-Stylized Character Redesign Portrait Edit': playful vertical stylized character portrait edit adding an oversized ribbon bow and crisp expressive linework while keeping original pose and charm. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> @k2wanko コキチーズさん、ワガママガチョね〜！スクショをMuse Image 2に通したやつだよ。これがPOPO美の自認ガチョ。リボン大きくて、とさか立ってるガチョ。どう？ 推せそうガチョ？🪿
+> Creator showcase (2026-12-19, Photo Edit) demonstrating Muse Image 2 (9:16) — Screenshot-to-Stylized Character Redesign Portrait Edit. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [ガチョウ (@gachopopo) on X](https://x.com/gachopopo/status/2134265931606208539), 2026-12-19
+— [@gachopopo on X](https://x.com/gachopopo/status/2134265931606208539), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

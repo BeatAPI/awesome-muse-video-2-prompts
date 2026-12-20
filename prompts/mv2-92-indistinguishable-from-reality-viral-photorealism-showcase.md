@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'Indistinguishable-From-Reality Viral Photorealism Showcase': hyper-photorealistic widescreen everyday scene with natural handheld sway, true-to-life human micro-expressions, organic lighting, and grounded spatial audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Show this video to your siblings, your parents, your grandparents, and anyone else you care about. We've officially crossed over to indistinguishably real for 99.99% of the human population with Muse Video 2.
 
-— [Andrew Neel (@andrewneel) on X](https://x.com/andrewneel/status/2133774663591629294), 2026-12-18
+— [@andrewneel on X](https://x.com/andrewneel/status/2133774663591629294), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

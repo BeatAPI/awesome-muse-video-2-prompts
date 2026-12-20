@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Anime & Stylized). Reproducible on Be
 Cinematic 29s 16:9 720p sequence inspired by 'The Fluffy Truth Podcast: Animated Tiny Host Comedy (29s)': 29-second widescreen 3D-stylized animated podcast featuring a tiny fluffy studio host delivering deadpan relationship advice into a condenser mic with expressive facial lip-sync. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Introducing The Fluffy Truth Podcast. Tiny host, big opinions, zero filter. Giving relationship advice while its own life is a mess. Muse Video 2 absolutely nailed the animation, expressions, and character personality. The future of AI video looks exciting!
 
-— [Mr Das (@MrDasCreates) on X](https://x.com/MrDasCreates/status/2134275246668849199), 2026-12-19
+— [@MrDasCreates on X](https://x.com/MrDasCreates/status/2134275246668849199), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

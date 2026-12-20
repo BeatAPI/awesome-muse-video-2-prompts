@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Character Consistency). Reproducible 
 Reference-guided 10s 9:16 720p character sequence inspired by 'Facial Identity Lock Across Dynamic Camera Motion': lock the subject's facial features, hair, and outfit from reference_images across dynamic camera tracking and natural movement with synchronized ambient audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 🔥 太爽了！Muse 锁不住脸的问题终于解决！！！ 方案：使用 Muse Video 2 即可，大道至简 折腾半天，直接被 muse video 2 解决了 官方下场，最为致命！ 提示词见评论区👇🏻
+> Creator showcase (2026-12-17, Character Consistency) demonstrating Muse Video 2 (9:16, 10s) — Facial Identity Lock Across Dynamic Camera Motion. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Lonely (@Lonely__MH) on X](https://x.com/Lonely__MH/status/2133468463574528289), 2026-12-17
+— [@Lonely__MH on X](https://x.com/Lonely__MH/status/2133468463574528289), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

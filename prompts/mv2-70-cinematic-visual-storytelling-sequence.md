@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Multi-Shot). Reproducible on BeatAPI 
 Multi-shot 30s 16:9 720p narrative sequence inspired by 'Cinematic Visual Storytelling Sequence': open with an establishing wide shot, cut cleanly to mid-action character motion, and close on an expressive detail shot while maintaining consistent wardrobe, lighting, and synced dialogue/SFX.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Made with Muse Video 2. 🎬 One prompt. Extended shot by shot. Same detective elf, same noir world, 45 seconds — no camera, no set, no crew. This is what Muse 2 does now. #MuseVideo2 #MadeWithMuse #AIVideo #Noir #ShortFilm
 
-— [Demetrio (@DemetrioView) on X](https://x.com/DemetrioView/status/2133529173696365006), 2026-12-17
+— [@DemetrioView on X](https://x.com/DemetrioView/status/2133529173696365006), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Multi-Shot). Reproducible on BeatAPI 
 Multi-shot 10s 16:9 720p narrative sequence inspired by 'CENSUS: Multi-Shot Sci-Fi Short Film Sequence': open with an establishing wide shot, cut cleanly to mid-action character motion, and close on an expressive detail shot while maintaining consistent wardrobe, lighting, and synced dialogue/SFX.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Presenting: CENSUS A Short Film in Two Acts, Created with Meta Muse Video 2 I was given early access to Meta's new video model and invited to make a short film with it. With CENSUS, I wanted to build the testing process into the structure of the film itself. Act I showcases the model's Text-to-Video capabilities, while Act II focuses on Image-to-Video and Reference-to-Video. I'll have more details on the channel later this week in my usual behind-the-scenes breakdown. But for now, I hope you enjoy this Census report...
 
-— [Theoretically Media (@TheoMediaAI) on X](https://x.com/TheoMediaAI/status/2133323165887566283), 2026-12-16
+— [@TheoMediaAI on X](https://x.com/TheoMediaAI/status/2133323165887566283), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

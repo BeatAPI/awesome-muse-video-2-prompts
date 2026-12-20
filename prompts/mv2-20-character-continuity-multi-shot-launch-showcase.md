@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Character Consistency). Reproducible 
 Reference-guided 10s 16:9 720p character sequence inspired by 'Character Continuity & Multi-Shot Launch Showcase': lock the subject's facial features, hair, and outfit from reference_images across dynamic camera tracking and natural movement with synchronized ambient audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Big news! Muse Video 2 and Muse Image 2 launch today. I was lucky enough to partner with Meta for early access to both models via the API. I started experimenting with text, detail and character consistency and ended up making a short British crime drama. Here's a taste of Before Nine. A little about how I made it below 🧵
 
-— [TomLikesRobots🤖 (@TomLikesRobots) on X](https://x.com/TomLikesRobots/status/2133327585085907445), 2026-12-16
+— [@TomLikesRobots on X](https://x.com/TomLikesRobots/status/2133327585085907445), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

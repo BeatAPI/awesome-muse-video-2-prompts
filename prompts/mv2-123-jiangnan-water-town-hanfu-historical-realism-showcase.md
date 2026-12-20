@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Historical Realism). Reproducible on 
 Cinematic 30s 16:9 720p sequence inspired by 'Jiangnan Water Town Hanfu Historical Realism Showcase (30s)': 30-second widescreen historical scene of a young woman in pale-blue silk Hanfu standing beside a wooden canal railing in a misty Jiangnan water town with stone bridges, wooden boats, and gentle water ambience. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 视频由Meta Superintelligence Labs的Muse Video模型生成。 视频呈现一位身穿浅蓝汉服、发饰精致的年轻女子，在江南水乡古镇河边木栏优雅摆姿，背景有船只、拱桥和山景，画面高度写实且动态流畅。反映Meta于2026年推出的Muse Video 2最新能力，可生成带音频的30秒视频剪辑，标志AI视频生成技术在视觉保真度和场景一致性上的快速进步。 #AI美女 #Beauty #meta #muse #AI #AIGC #shortvideo #AIVideo #AIGenerated
+> Creator showcase (2026-12-18, Historical Realism) demonstrating Muse Video 2 (16:9, 30s) — Jiangnan Water Town Hanfu Historical Realism Showcase (30s). Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Adi (@lxuao) on X](https://x.com/lxuao/status/2133764581973737483), 2026-12-18
+— [@lxuao on X](https://x.com/lxuao/status/2133764581973737483), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

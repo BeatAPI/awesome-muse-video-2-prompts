@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Product Ad). Reproducible on BeatAPI 
 Cinematic 10s 16:9 720p sequence inspired by 'Prompt Engineering Breakdown: Camera, Skin & Audio Cues for Drama': cinematic dramatic conversation scene contrasting raw glossy lighting against grounded filmic lens framing, realistic hair and skin micro-texture, and layered room audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse video 2 is great natively for AI UGC type content Easy to see why The entire dataset is Instagram But when you want to push drama content It will flop if prompting is not done correctly See the difference What was added to the prompt? - Camera style - Visual style - Lighting - Hair and skin - Audio cues Without them it comes out glossy, flat and plastic like Shows you the importance of prompting for specific outcomes
 
-— [Ori Silver (@OriSilver) on X](https://x.com/OriSilver/status/2133895068184371273), 2026-12-18
+— [@OriSilver on X](https://x.com/OriSilver/status/2133895068184371273), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

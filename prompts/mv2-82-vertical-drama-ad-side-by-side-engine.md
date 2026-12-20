@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 9:16 720p sequence inspired by 'Vertical Drama Ad Side-by-Side Engine Evaluation': high-tension vertical short-drama advertisement scene with expressive close-up acting, cinematic depth of field, and clear spoken dialogue. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Is Muse video 2 better than seedance 2.5 for drama ad? Same prompt, different engines Muse -> wan3.0 -> happywan -> seedance2.5
+> Side-by-side vertical drama advertisement benchmark comparing Muse Video 2 against multiple other AI video engines on the same prompt.
 
-— [Paul Han (@paulhan_23) on X](https://x.com/paulhan_23/status/2134048333522141333), 2026-12-18
+— [@paulhan_23 on X](https://x.com/paulhan_23/status/2134048333522141333), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

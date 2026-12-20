@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Historical Realism). Reproducible on 
 November 10, 1938, in Türkiye.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > I tested Muse Video 2 with just one simple prompt. No reference images, no lengthy prompts. Prompt: November 10, 1938, in Türkiye.
 
-— [Riccardo Wolf (@WolfRiccardo) on X](https://x.com/WolfRiccardo/status/2133346821015519391), 2026-12-16
+— [@WolfRiccardo on X](https://x.com/WolfRiccardo/status/2133346821015519391), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

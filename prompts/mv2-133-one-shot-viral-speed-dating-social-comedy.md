@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'One-Shot Viral Speed Dating Social Comedy Clip (30s)': 30-second widescreen comedic speed-dating conversation shot in a bustling cafe with natural two-person banter, expressive reactions, and ambient cafe chatter. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse Video 2 by @Meta is scary good at creating viral social videos. One shotted this Speed Dating video.
 
-— [studio tool (@Manto_ai) on X](https://x.com/Manto_ai/status/2134275755572084770), 2026-12-19
+— [@Manto_ai on X](https://x.com/Manto_ai/status/2134275755572084770), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

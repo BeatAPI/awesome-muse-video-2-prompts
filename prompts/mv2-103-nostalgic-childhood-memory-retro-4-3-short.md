@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 14s 4:3 720p sequence inspired by 'Nostalgic Childhood Memory Retro 4:3 Short Clip': warm nostalgic 4:3 home-video style clip capturing a relatable childhood memory with soft film grain, cozy household lighting, and authentic period room audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Şu anı yaşamayan var mı çocukluğunda? Muse Video 2 ile yaptım.
+> Turkish creator 4:3 nostalgic childhood vignette generated with Muse Video 2 capturing a relatable family memory.
 
-— [Ozan Sihay (@ozansihay) on X](https://x.com/ozansihay/status/2134292250146615458), 2026-12-19
+— [@ozansihay on X](https://x.com/ozansihay/status/2134292250146615458), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

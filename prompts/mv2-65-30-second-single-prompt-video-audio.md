@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Multi-Shot). Reproducible on BeatAPI 
 Multi-shot 30s 16:9 720p narrative sequence inspired by '30-Second Single-Prompt Video & Audio Overview': open with an establishing wide shot, cut cleanly to mid-action character motion, and close on an expressive detail shot while maintaining consistent wardrobe, lighting, and synced dialogue/SFX.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Introducing Muse Video 2: Meta's new AI makes 30-second clips from a prompt Made by Meta Superintelligence Labs, it keeps the same characters across scenes. The new models are rolling out in Muse, Instagram and WhatsApp. Would you try it? Video: @Meta #MuseVideo2
 
-— [Tarjan khatri (@Globitz9) on X](https://x.com/Globitz9/status/2133407177067106382), 2026-12-17
+— [@Globitz9 on X](https://x.com/Globitz9/status/2133407177067106382), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

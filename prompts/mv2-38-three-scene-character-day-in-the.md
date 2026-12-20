@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Multi-Shot). Reproducible on BeatAPI 
 Multi-shot 14s 16:9 720p narrative sequence inspired by 'Three-Scene Character Day-in-the-Life From One Image': open with an establishing wide shot, cut cleanly to mid-action character motion, and close on an expressive detail shot while maintaining consistent wardrobe, lighting, and synced dialogue/SFX.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 仲村さん @count3to1interr の動画が素敵過ぎて 私も早速試してみました🎬 「3つのシーンできなこの1日の動画を作って」 添付したのはきなこの画像1枚、修正を加えても所要時間は10分弱 これはすごいかも… 実際のきなことのやりとりは↓ #Muse #Musevideo2
+> Creator showcase (2026-12-17, Multi-Shot) demonstrating Muse Video 2 (16:9, 14s) — Three-Scene Character Day-in-the-Life From One Image. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [YU｜限界社畜はMuse沼 (@50yoyoyoyo) on X](https://x.com/50yoyoyoyo/status/2133401810748747945), 2026-12-17
+— [@50yoyoyoyo on X](https://x.com/50yoyoyoyo/status/2133401810748747945), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

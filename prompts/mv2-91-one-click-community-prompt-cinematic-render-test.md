@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 10s 16:9 720p sequence inspired by 'One-Click Community Prompt Cinematic Render Test': polished 10-second widescreen cinematic shot demonstrating smooth camera motion, cohesive shadows, and balanced synchronized environmental audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 大佬的提示词很好用 Muse Video 2一键直出
+> Creator showcase (2026-12-19, Cinematic Audio) demonstrating Muse Video 2 (16:9, 10s) — One-Click Community Prompt Cinematic Render Test. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [小璟 (@nznmeshuzhela1) on X](https://x.com/nznmeshuzhela1/status/2134273012543492276), 2026-12-19
+— [@nznmeshuzhela1 on X](https://x.com/nznmeshuzhela1/status/2134273012543492276), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

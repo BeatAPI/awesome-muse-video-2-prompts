@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Official Launch). Reproducible on Bea
 High-resolution 4:3 visual inspired by 'Official Character Sheet to Multi-Style Video Workflow': crisp multi-angle character design sheet on a clean studio backdrop showcasing consistent facial identity, legible callout labels, and balanced lighting for downstream animation. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > @henrydaubrez @voxelplot @Uncanny_Harry 5/ you can also combine both models, muse image 2 can make rich character sheets or reference frames, and muse video 2 can animate them in any style you want. we updated muse image 2 with better realism, legible texts, precise edits, and identity that holds across turns.
 
-— [Alexandr Wang (@alexandr_wang) on X](https://x.com/alexandr_wang/status/2133324285171421384), 2026-12-16
+— [@alexandr_wang on X](https://x.com/alexandr_wang/status/2133324285171421384), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

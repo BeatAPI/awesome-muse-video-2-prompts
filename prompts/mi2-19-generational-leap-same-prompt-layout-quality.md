@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Image -> Video Workflow). Reproducibl
 Production-ready 16:9 hero keyframe inspired by 'Generational Leap: Same-Prompt Layout & Quality Upgrade': crisp subject framing, clean depth separation, and consistent lighting designed to pass directly into Muse Video 2 via reference_images.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse Video 2 と Muse Image 2になったとのことなので前回の画像と比較してみました。同じプロンプトです。左が前回、右が今回。ちなみにレイアウトもMuseが行っています。
+> Creator showcase (2026-12-17, Image -> Video Workflow) demonstrating Muse Image 2 (16:9) — Generational Leap: Same-Prompt Layout & Quality Upgrade. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [なかじ│地域でつながる、地域とつながる (@eiji_who) on X](https://x.com/eiji_who/status/2133535242778780126), 2026-12-17
+— [@eiji_who on X](https://x.com/eiji_who/status/2133535242778780126), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

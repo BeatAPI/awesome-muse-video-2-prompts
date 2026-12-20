@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Image -> Video Workflow). Reproducibl
 High-resolution 4:3 visual inspired by 'Sub-Cent Image Trial Economics & 720p Delivery Assessment': 4:3 editorial review frame illustrating rapid low-cost visual iteration paired with downstream upscaling for final commercial delivery. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 0.08 美元一秒，带声音的那种。 Meta 这周推出 Muse Video 2 和 Muse Image 2，视频单段最长半分钟，对白和音效一起生成，还能拿尾帧接着往下续。 账不难算：视频每秒 0.08 美元，输入的视频也照这个价，改一遍等于再付一遍。图片一张一美分，这个价摆明了是想让人放开试错，不用每按一次都心疼，废片扔了也不肉疼，试错成本低到离谱。 我有点在意的是分辨率还停在高清档。便宜是真便宜，可要拿去正式投放，还得再放大一遍，画质这关躲不过去。 它还会进 Muse 应用和社交平台的视频特效里。先看铺开之后，普通人愿不愿意天天用吧。
+> Creator showcase (2026-12-18, Image -> Video Workflow) demonstrating Muse Image 2 (4:3) — Sub-Cent Image Trial Economics & 720p Delivery Assessment. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Chen (@chenYijl) on X](https://x.com/chenYijl/status/2133825229302735319), 2026-12-18
+— [@chenYijl on X](https://x.com/chenYijl/status/2133825229302735319), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

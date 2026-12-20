@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Historical Realism). Reproducible on 
 Cinematic 20s 9:16 720p sequence inspired by 'Zero-Reference Historical Footage Self-Insertion Showcase': archival film grain period footage placing a modern subject seamlessly into an authentic historical street scene with era-accurate wardrobe and ambient crowd audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > This is just bonkers! You can insert yourself with Muse Video 2 into any historical footage, with no reference Prompt below 👇
 
-— [Alex Patrascu (@maxescu) on X](https://x.com/maxescu/status/2133841979343802608), 2026-12-18
+— [@maxescu on X](https://x.com/maxescu/status/2133841979343802608), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Character Consistency). Reproducible 
 Multi-reference 16:9 character portrait inspired by 'Stylized Character Consistency Benchmark Pass': strictly preserve facial structure, hairstyle, and wardrobe from the input images while rendering expressive natural lighting and crisp detail.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > MUSE IMAGE 2 PASSED THE YELLOW RAV3N TEST. ᴡᴇ ᴍᴏᴠᴇᴅ ʜᴇʀ ᴀᴄʀᴏꜱꜱ ᴡᴏʀʟᴅꜱ ᴀɴᴅ ꜱʜᴇ ɴᴇᴠᴇʀ ꜱᴛᴏᴘᴘᴇᴅ ʙᴇɪɴɢ ʜᴇʀꜱᴇʟꜰ Tonight we stress-tested Muse Image 2 the only way that matters to us: we took Yellow Rav3n's character reference and built her stills in completely different environments. Rain. Snow. A dojo in daylight. New worlds, new light, new weather, same woman in every frame. The stills came out awesome. Here are some of them. Our verdict: Meta cooked with Muse Image 2 and Video 2 updates! Identity that holds is the whole game for character work, and tonight it held. The creative outlet this unl...
 
-— [~C4Chaos (@c4chaos) on X](https://x.com/c4chaos/status/2133459952626975141), 2026-12-17
+— [@c4chaos on X](https://x.com/c4chaos/status/2133459952626975141), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

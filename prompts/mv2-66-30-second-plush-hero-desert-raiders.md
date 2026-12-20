@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Multi-Shot). Reproducible on BeatAPI 
 Multi-shot 30s 9:16 720p narrative sequence inspired by '30-Second Plush Hero Desert Raiders Mini-Adventure': open with an establishing wide shot, cut cleanly to mid-action character motion, and close on an expressive detail shot while maintaining consistent wardrobe, lighting, and synced dialogue/SFX.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Same prompt, two AI video models 🎬 Left: Meta Muse Video 2 (one 30-second generation) Right: another video model (two 15-second clips) A tiny plush hero vs. desert raiders and a giant sand beetle. Which one wins? 👇 #AIvideo #MuseVideo2 # another video model
 
-— [quicknews.hu (@quicknews_hu) on X](https://x.com/quicknews_hu/status/2133519864589394109), 2026-12-17
+— [@quicknews_hu on X](https://x.com/quicknews_hu/status/2133519864589394109), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

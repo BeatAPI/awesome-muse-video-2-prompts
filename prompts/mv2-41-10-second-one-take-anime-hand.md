@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Anime & Stylized). Reproducible on Be
 A ten-second, 16:9 anime hand-to-hand fight between two women, in ONE CONTINUOUS SHOT with no cuts, drawn as a polished modern anime illustration, never live action and never 3D. @Image1 is the reference sheet of CHARACTER A and @Image2 is the reference sheet of CHARACTER B. Each sheet shows the same character from the front, the side and the back. Use the s
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse アップデートで随分変わったなー キャラシート2枚のみのI2V Video: Meta Muse Video 2 Character Design: anime character reference Prompt: A ten-second, 16:9 anime hand-to-hand fight between two women, in ONE CONTINUOUS SHOT with no cuts, drawn as a polished modern anime illustration, never live action and never 3D. @Image1 is the reference sheet of CHARACTER A and @Image2 is the reference sheet of CHARACTER B. Each sheet shows the same character from the front, the side and the back. Use the sheets only to copy each character's look exactly; never show the sheets, their layout, their poses or any text in the pictur...
+> Creator showcase (2026-12-17, Anime & Stylized) demonstrating Muse Video 2 (16:9, 10s) — 10-Second One-Take Anime Hand-to-Hand Fight Scene. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [viva (@viva_artificial) on X](https://x.com/viva_artificial/status/2133447238680776856), 2026-12-17
+— [@viva_artificial on X](https://x.com/viva_artificial/status/2133447238680776856), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

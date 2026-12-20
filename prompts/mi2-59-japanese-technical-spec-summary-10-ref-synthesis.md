@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Image -> Video Workflow). Reproducibl
 High-resolution 16:9 visual inspired by 'Japanese Technical Spec Summary: 10-Ref Synthesis & 4.6MP Output': structured widescreen technical overview card highlighting 10-image multi-reference compositing, localized natural-language editing, and sharp typography. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> ✨️ Muse Video 2、Muse Image 2 のアプデ概要 ✅️ Muse Video 2 ▶ 4〜30秒のクリップを生成できる（従来は約10秒） ▶ 720p / 24fpsで、音声も同時に生成される ▶ 参照に画像20枚・動画5本・音声5本まで使える ▶ 動画の延長・編集ができる ▶ 1本の中で複数ショットの切り替えができる ✅️ Muse Image 2 ▶ 最大10枚の参照画像を合成できる ▶ 指定した箇所だけを自然言語で編集できる ▶ 出力サイズをピクセル指定できる（最大約4.6MP） ▶ 写実性・文字の正確さ・キャラクターの一貫性が向上した 👇️の画像も Muse Image 2 で生成
+> Creator showcase (2026-12-17, Image -> Video Workflow) demonstrating Muse Image 2 (16:9) — Japanese Technical Spec Summary: 10-Ref Synthesis & 4.6MP Output. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Will Oldgram (@old_pgmrs_will) on X](https://x.com/old_pgmrs_will/status/2133354819482218509), 2026-12-17
+— [@old_pgmrs_will on X](https://x.com/old_pgmrs_will/status/2133354819482218509), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

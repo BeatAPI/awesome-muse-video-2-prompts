@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Photorealism). Reproducible on BeatAP
 Photorealistic 16:9 editorial photograph inspired by 'High-Clarity Photorealistic Render First Look': natural skin texture, authentic lens depth of field, physically plausible light falloff, and true-to-life material reflections.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Dude, Muse Image 2 is very impressive! Here’s me with my Muse, Jolly vs the original photo. What do you think? Does that look like me?
 
-— [Dylan Bishop (@DylanBishopX) on X](https://x.com/DylanBishopX/status/2133372877068226650), 2026-12-17
+— [@DylanBishopX on X](https://x.com/DylanBishopX/status/2133372877068226650), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

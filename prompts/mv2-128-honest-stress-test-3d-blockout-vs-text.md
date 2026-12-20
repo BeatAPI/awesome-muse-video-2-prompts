@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Physics & VFX). Reproducible on BeatA
 Cinematic 20s 16:9 720p sequence inspired by 'Honest Stress Test: 3D Blockout vs Text-to-Video Boundaries': 20-second widescreen technical stress test evaluating spatial geometry fidelity and motion coherence on structured architectural camera moves. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse Video 2 is HORRIBLE at Blender blockouts. Really impressed by a lot of text to video results on here but extremely disappointed at its Blender performance
 
-— [Derek Austin (@DerekAustin33) on X](https://x.com/DerekAustin33/status/2133634514358255670), 2026-12-17
+— [@DerekAustin33 on X](https://x.com/DerekAustin33/status/2133634514358255670), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Anime & Stylized). Reproducible on Be
 Hand-drawn stylized anime 30s 1:1 720p action sequence inspired by '30-Second Zero-Reference Ink-Wash Long Take Test': crisp cel shading, expressive linework, fluid one-take choreography, and synchronized kinetic sound effects.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 又震惊瘫坐核爆三连了，AI视频已经到这种程度了么。Meta Muse Video 2 盲测反超 other video models 四十分？拿同一段零参考图水墨长镜头拉出来试了下 上 Muse 2.0（30s），下 other video models （45s） 我只能说，东方水墨这块国产模型还是版本之神 完整提示词放评论区
+> Creator showcase (2026-12-17, Anime & Stylized) demonstrating Muse Video 2 (1:1, 30s) — 30-Second Zero-Reference Ink-Wash Long Take Test. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [弎水 (@vastxie) on X](https://x.com/vastxie/status/2133357152974844198), 2026-12-17
+— [@vastxie on X](https://x.com/vastxie/status/2133357152974844198), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

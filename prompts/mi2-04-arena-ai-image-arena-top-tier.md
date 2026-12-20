@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Benchmark Leaderboard). Reproducible 
 High-precision 16:9 visual benchmark showcase inspired by 'Arena.ai Image Arena Top-Tier Ranking & Cost Report': photorealistic lighting, crisp text legibility, and accurate multi-object composition.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse Image 2 by @AIatMeta has landed in the Arena. At a median cost per image of $0.01, it has reshaped the Pareto frontier across all three image arenas! In the Text-to-Image Arena, Muse Image 2 scored 1368 pts at a median cost per image of $0.01. This is: - 71% lower than MAI-Image-2.7, for just 10 pts difference - 58% lower than other image models -2.6 Flare (Medium), just 8 pts difference Muse Image 2 landed: - #4 in the Multi Image Edit Arena with 1480 pts - #7 in Single Image Edit with 1459 pts - #7 in Text-to-Image with 1368 pts Congrats to the team @AIatMeta on this release!
 
-— [Arena.ai (@arena) on X](https://x.com/arena/status/2133339114162512208), 2026-12-16
+— [@arena on X](https://x.com/arena/status/2133339114162512208), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Infographic & Text). Reproducible on 
 Editorial 16:9 high-resolution infographic and typography render inspired by 'Snowy Shopping Street Crimson Coat Dual-Reference Edit': razor-sharp legible lettering, structured visual hierarchy, accurate data labels, balanced margins, and crisp studio finish.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Video 2に続いて、画像生成もMuse Image 2になっています。 同じプロンプト、同じ参照画像2枚で、Muse・ other image models ・ChatGPTを比べました。 雪の商店街、深紅のロングコート、左3分の1に人物、という指定です。 プロンプトに「アート」という文字は入っていません。 3枚ともプロンプト通りです。 違いはモデルの癖だけです。 今回のMuseは、実写指定でもアート寄りになりました。 光が濃く、雪の粒が前景に浮いて、深紅のコートの色が画面を支配しています。 写真というより絵画に近い画です。 other image models 3は一番写真っぽいです。 ChatGPTは画の密度が一番濃いです。 前景の雪から奥の明かりまで、層が重なって画面が詰まっています。
+> Japanese dual-reference image comparison testing Muse Image 2 alongside other AI image models on a snowy shopping street prompt with a crimson long coat; notes Muse Image 2's rich lighting and painterly snow depth.
 
-— [たぁ (@taa0802) on X](https://x.com/taa0802/status/2133503721560748498), 2026-12-17
+— [@taa0802 on X](https://x.com/taa0802/status/2133503721560748498), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

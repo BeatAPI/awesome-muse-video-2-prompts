@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Stylized Art). Reproducible on BeatAP
 High-craft 16:9 stylized illustration inspired by 'Rapid Iteration Economics at Sub-Cent Image Pricing': cohesive palette, refined brushwork, clean silhouettes, and balanced atmospheric lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > At about a cent an image, spending ten minutes perfecting one prompt stops making much sense You can make a whole batch and keep the one that's closest Muse Image 2 lands within a few blind-vote points of models that cost more than twice as much The slow part becomes your own eye Choosing the right picture can take longer than making twenty of them
 
-— [Mhykhael (@mhykhael) on X](https://x.com/mhykhael/status/2133510015428473005), 2026-12-17
+— [@mhykhael on X](https://x.com/mhykhael/status/2133510015428473005), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

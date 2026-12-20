@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 10s 4:3 720p sequence inspired by 'CLI-Driven Muse Image 2 & Video 2 Pipeline Test': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> muse image 2 / video 2を試したかったので、muse CLI入れてクレカ登録して生成してみた。 参照映像も勝手に探してペケ子がどういうものなのかも認識した上で生成してくれる。 しかも最初、生成モジュールからガードで弾かれたらしくw再送して作り直すところまで自動 久しぶりにCLI使ったw #muse #pekeko #X68000
+> Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (4:3, 10s) — CLI-Driven Muse Image 2 & Video 2 Pipeline Test. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [あうぇっど (@Awed_Urshy) on X](https://x.com/Awed_Urshy/status/2133389387249627265), 2026-12-17
+— [@Awed_Urshy on X](https://x.com/Awed_Urshy/status/2133389387249627265), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

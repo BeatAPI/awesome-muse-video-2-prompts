@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Cinematic Audio). Reproducible on Bea
 Cinematic 10s 16:9 720p sequence inspired by 'Launch Day Viral Short Clip Quality Test (10s)': crisp 10-second widescreen lifestyle showcase with vibrant natural lighting, smooth camera tracking, and clean ambient sound. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse Video 2 just dropped. My most viral video on X so far was made with Muse 1. Can’t wait to see what this one does 🚀
 
-— [X Girls (@thesoragirls) on X](https://x.com/thesoragirls/status/2133323120572588151), 2026-12-16
+— [@thesoragirls on X](https://x.com/thesoragirls/status/2133323120572588151), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

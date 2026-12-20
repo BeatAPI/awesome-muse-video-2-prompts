@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Product Ad). Reproducible on BeatAPI 
 Cinematic 14s 9:16 720p sequence inspired by 'AI Gym Influencer Vertical Workout Ad Clip': vertical handheld gym showcase featuring a charismatic fitness instructor demonstrating a workout routine with crisp gym acoustics and motivating spoken delivery. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > i finally cracked AI gym influencers. made with muse video 2 at just $0.08/sec. you can use this to sell workout programs or supplements. save this prompt for later.
 
-— [Kevin (@heyitskevinai) on X](https://x.com/heyitskevinai/status/2134302088784212317), 2026-12-19
+— [@heyitskevinai on X](https://x.com/heyitskevinai/status/2134302088784212317), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

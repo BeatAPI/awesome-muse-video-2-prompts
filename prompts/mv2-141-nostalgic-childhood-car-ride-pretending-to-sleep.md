@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 16s 4:3 720p sequence inspired by 'Nostalgic Childhood Car-Ride Pretending-to-Sleep Short (4:3)': 16-second warm 4:3 nostalgic night scene of a child pretending to be asleep in a parent's arms after a family visit, with soft streetlight glow and quiet evening ambience. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> @ozansihay Ozan hocam, seninkini izleyince aklıma misafirlik dönüşleri geldi. Babamız bizi kucağında taşısın diye uyur numarası yapardık ya 😊 Ben de Muse Video 2’yle bunu denedim.
+> Turkish creator 4:3 nostalgic evening vignette generated with Muse Video 2 showing a child pretending to sleep after a family visit so a parent carries them home.
 
-— [Hasan Arslan (@harslan_ai) on X](https://x.com/harslan_ai/status/2134365861750157461), 2026-12-19
+— [@harslan_ai on X](https://x.com/harslan_ai/status/2134365861750157461), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

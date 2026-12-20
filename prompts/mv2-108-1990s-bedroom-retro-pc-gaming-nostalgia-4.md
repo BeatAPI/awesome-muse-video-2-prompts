@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Historical Realism). Reproducible on 
 Cinematic 30s 4:3 720p sequence inspired by '1990s Bedroom Retro PC Gaming Nostalgia (4:3)': authentic 1990s 4:3 bedroom scene of a young football fan playing a classic CRT computer management game with warm desk-lamp glow and retro keyboard clatter. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Alıntıdaki videodan ilhamla Muse video 2 90larda odasında CM oynayan çocuk.
+> Turkish creator 4:3 nostalgic 1990s bedroom clip generated with Muse Video 2 depicting a kid playing classic football management software on a retro PC.
 
-— [Levent Yaşar (@Ieventyasar) on X](https://x.com/Ieventyasar/status/2134303029658784056), 2026-12-19
+— [@Ieventyasar on X](https://x.com/Ieventyasar/status/2134303029658784056), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

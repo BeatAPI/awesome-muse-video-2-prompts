@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Infographic & Text). Reproducible on 
 Editorial 16:9 high-resolution infographic and typography render inspired by 'Arabic Infographic Layout Generated Inside Chat': razor-sharp legible lettering, structured visual hierarchy, accurate data labels, balanced margins, and crisp studio finish.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> تصدقون أن هالتصميم سويته من داخل محادثة واتساب؟ 🔥 جربت نموذج Muse Image 2 الجديد من ميتا، وطلبت منه تصميم إنفوجرافيك يشرح ميزة توليد الصور داخل واتساب نفسه، وهذه كانت النتيجة! بدون ما أطلع من المحادثة أو أستخدم أي برنامج تصميم. كيف تشوفون جودة التصميم والكتابة باللغة العربية مبدئياً؟ وكم تعطونه من 10؟ 👀 #WhatsApp #Muse #Meta #الذكاء_الاصطناعي #تقنية
+> Creator showcase (2026-12-17, Infographic & Text) demonstrating Muse Image 2 (16:9) — Arabic Infographic Layout Generated Inside Chat. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [هشام السعدي 🇴🇲 (@Als3ditec) on X](https://x.com/Als3ditec/status/2133458422544691363), 2026-12-17
+— [@Als3ditec on X](https://x.com/Als3ditec/status/2133458422544691363), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

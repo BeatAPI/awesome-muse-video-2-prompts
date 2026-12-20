@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Multi-Shot). Reproducible on BeatAPI 
 Cinematic 30s 9:16 720p sequence inspired by 'Vertical 30-Second Multi-Scene Cinematic Adventure': 30-second vertical cinematic adventure blending multiple camera angles and cohesive scene transitions with immersive synchronized sound effects. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Just a random idea turned into a little cinematic adventure 30 seconds at 720p costs just $1.20 ($0.04/sec). Muse Video 2 makes it interesting to experiment with different scenes, camera angles, and storytelling while bringing everything together during generation. Made with
 
-— [K (@ChillaiKalan__) on X](https://x.com/ChillaiKalan__/status/2133890964045623685), 2026-12-18
+— [@ChillaiKalan__ on X](https://x.com/ChillaiKalan__/status/2133890964045623685), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

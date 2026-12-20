@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 4:3 720p sequence inspired by 'Low-Cost High-Quality 720p Cinematic Showcase': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meta really cooked with Muse Video 2 and it’s sooo cheap 🤯🤯🤯
 
-— [VraserX e/acc (@VraserX) on X](https://x.com/VraserX/status/2133449968270630930), 2026-12-17
+— [@VraserX on X](https://x.com/VraserX/status/2133449968270630930), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

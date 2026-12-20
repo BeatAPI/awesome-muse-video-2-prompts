@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Benchmark Leaderboard). Reproducible 
 High-resolution 9:16 visual inspired by 'Five-Character Coordinated Armor Lineup Single-Frame Test': vertical wide-angle fantasy ensemble shot featuring five distinct female warriors standing in a cohesive lineup, each displaying unique detailed armor design and sharp lighting. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > How did this do using Muse Image 2? Five-women lineup — the author's "armor-breaking prompt #15" run as written. All five designs landed in one frame.
 
-— [SSG REAPER (@SSGREAPER_) on X](https://x.com/SSGREAPER_/status/2134521955705667924), 2026-12-20
+— [@SSGREAPER_ on X](https://x.com/SSGREAPER_/status/2134521955705667924), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

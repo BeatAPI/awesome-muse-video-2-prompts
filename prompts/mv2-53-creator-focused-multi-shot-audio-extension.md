@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Multi-Shot). Reproducible on BeatAPI 
 Multi-shot 10s 16:9 720p narrative sequence inspired by 'Creator-Focused Multi-Shot & Audio Extension Demo': open with an establishing wide shot, cut cleanly to mid-action character motion, and close on an expressive detail shot while maintaining consistent wardrobe, lighting, and synced dialogue/SFX.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > While everyone else is hyping complex task models, Meta dropped Muse Video 2 for real video work. > Multi-shot generation > Native audio + video extension > Natural language editing with strong character consistency Finally feels like something built for creators, not just demos.
 
-— [Crypto savvy (@Paul_eth01) on X](https://x.com/Paul_eth01/status/2133411872435003903), 2026-12-17
+— [@Paul_eth01 on X](https://x.com/Paul_eth01/status/2133411872435003903), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

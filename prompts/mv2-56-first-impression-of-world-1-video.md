@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 5s 16:9 720p sequence inspired by 'First Impression of World-#1 Video Model Output': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > first impression model Muse Video 2, model video nomor satu dunia sekarang menurut @Intelligence_ai Menurut guaa clean banget sih jujur. baru pertama liat Muse bisa bikin video kayak gini modal prompt tanpa harus pake skill yang selama ini kita pasang lewat repo Hasil video dan fotonya gua taro di bawah Muse video 2 dan Muse image 2 rilis tanggal 16/12/26 Gud Tek @Muse
 
-— [SZA (@Szaonly666) on X](https://x.com/Szaonly666/status/2133354396323029212), 2026-12-17
+— [@Szaonly666 on X](https://x.com/Szaonly666/status/2133354396323029212), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

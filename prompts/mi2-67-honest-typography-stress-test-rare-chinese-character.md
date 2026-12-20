@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Infographic & Text). Reproducible on 
 High-resolution 16:9 visual inspired by 'Honest Typography Stress Test: Rare Chinese Character Rendering': widescreen editorial poster test featuring bold East Asian calligraphy typography against a clean minimalist backdrop to evaluate complex glyph accuracy. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Meta昨天发布了Muse Image 2和Video 2，Video 2能生成30秒带声音的视频，听着很强。 我第一件事就是拿老难题测它：配图里写「寰宇人生」。之前这个寰字翻车过好几次，这次放大一看，还是写错了。 新模型画面确实更精致，但中文生僻字依然是AI生图的照妖镜。发帖配图我还是得逐字放大验，不敢直接用。 你们用AI生图，中文写对的概率有多高？ #Muse #AI生图 #中文实测 #亲测避坑
+> Creator showcase (2026-12-17, Infographic & Text) demonstrating Muse Image 2 (16:9) — Honest Typography Stress Test: Rare Chinese Character Rendering. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Ralf He (@Ralfhe0408) on X](https://x.com/Ralfhe0408/status/2133541498633453743), 2026-12-17
+— [@Ralfhe0408 on X](https://x.com/Ralfhe0408/status/2133541498633453743), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

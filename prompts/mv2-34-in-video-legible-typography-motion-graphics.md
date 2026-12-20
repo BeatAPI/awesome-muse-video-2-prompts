@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Physics & VFX). Reproducible on BeatA
 High-coherence 15s 16:9 720p motion study inspired by 'In-Video Legible Typography & Motion Graphics Test': realistic material weight, fluid/fur dynamics, grounded contact physics, and crisp camera tracking with matched directional foley audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > A quick demo showing how well Muse video 2 handles text within video and how it can add an extra level of realism. I was surprised this worked so well and the model was able to handle anything I threw at it. I'll be posting some evaluations (along with Muse image 2) over the next day or two. (I was invited to partner with Meta for early access to both models via the API.)
 
-— [TomLikesRobots🤖 (@TomLikesRobots) on X](https://x.com/TomLikesRobots/status/2133331937053835608), 2026-12-16
+— [@TomLikesRobots on X](https://x.com/TomLikesRobots/status/2133331937053835608), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

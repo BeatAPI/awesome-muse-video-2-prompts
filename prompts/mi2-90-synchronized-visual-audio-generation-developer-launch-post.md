@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Image -> Video Workflow). Reproducibl
 High-resolution 16:9 visual inspired by 'Synchronized Visual & Audio Generation Developer Launch Post': widescreen modern developer showcase frame highlighting unified image and synced-audio video API pipelines. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > What if AI could create videos with sound, not just visuals? @Meta introduced ** @Muse Image 2 and @Muse Video 2**. Both generate images and videos with synchronized sound. Developers can build with them via the Meta Model API. AI creation is evolving fast. #MetaMuse #AI
 
-— [Payal Kumari (@PayalKumar89652) on X](https://x.com/PayalKumar89652/status/2133814834781356156), 2026-12-18
+— [@PayalKumar89652 on X](https://x.com/PayalKumar89652/status/2133814834781356156), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

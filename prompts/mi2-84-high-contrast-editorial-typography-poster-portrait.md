@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Photo Edit). Reproducible on BeatAPI 
 High-resolution 9:16 visual inspired by 'High-Contrast Editorial Typography Poster Portrait': vertical high-contrast monochrome-and-accent editorial portrait combining dramatic rim lighting with bold clean magazine poster typography. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > How did this do using Muse Image 2? Editorial portrait of me — YOUR SILENCE IS KILLING YOU. We Have Your SIX.
 
-— [SSG REAPER (@SSGREAPER_) on X](https://x.com/SSGREAPER_/status/2134522403627970562), 2026-12-20
+— [@SSGREAPER_ on X](https://x.com/SSGREAPER_/status/2134522403627970562), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

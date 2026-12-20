@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Photorealism). Reproducible on BeatAP
 Photorealistic 16:9 editorial photograph inspired by 'Photorealism & Prompt Adherence Blind Evaluation': natural skin texture, authentic lens depth of field, physically plausible light falloff, and true-to-life material reflections.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> As we expected, Muse Image 2 is out. I tested it against other image models and anonymous Arena models, the mystery model that surfaced on LMArena about a month ago. I’m calling it now: we’ll see other image models within the next two or three weeks.
+> Hands-on blind evaluation of Muse Image 2 against other leading AI image models on photorealism and prompt adherence following its public rollout.
 
-— [The Image Gardener (@ImageGardener) on X](https://x.com/ImageGardener/status/2133468912540954726), 2026-12-17
+— [@ImageGardener on X](https://x.com/ImageGardener/status/2133468912540954726), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

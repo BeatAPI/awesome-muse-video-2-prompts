@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Multi-Shot). Reproducible on BeatAPI 
 Cinematic 30s 16:9 720p sequence inspired by 'Runway: Paris Fashion Week Backstage Crisis Short Film': 30-second cinematic narrative short inside a frantic Paris fashion show backstage right before lights cut out, featuring handheld urgency, dramatic lighting, and realistic crowd chatter. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > “Runway” - AI Short (Muse Video 2) I challenged myself to make a short film about a fashion designer’s runway debut in Paris... but nothing goes according to plan: the opening model is stuck in traffic, and the lights go out just minutes before showtime. One of the coolest shots I pulled off was a continuous 60-second take, with people moving in and out of frame as the camera follows the designer through the backstage chaos. Muse Video 2’s video extensions worked really well, and I was surprised by how smoothly the audio carried over from one generation to the next. I made Runway while part...
 
-— [Everett World (@WorldEverett) on X](https://x.com/WorldEverett/status/2134287944647139789), 2026-12-19
+— [@WorldEverett on X](https://x.com/WorldEverett/status/2134287944647139789), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

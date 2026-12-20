@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 20s 16:9 720p sequence inspired by 'Chill Atmospheric Slow-Motion Mood Sequence (20s)': calm 20-second widescreen atmospheric mood piece with soft golden lighting, gentle camera drift, and soothing ambient soundscape. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > ~ Chill ~ Muse Video 2 Test -
 
-— [T 1 to 9 (@NguynTu135869) on X](https://x.com/NguynTu135869/status/2134345361238237487), 2026-12-19
+— [@NguynTu135869 on X](https://x.com/NguynTu135869/status/2134345361238237487), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

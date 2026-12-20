@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Photo Edit). Reproducible on BeatAPI 
 Precision 16:9 photo edit inspired by 'Solving Multi-Shot Character Consistency for YouTube': apply the requested targeted visual change while strictly preserving the subject's identity, lighting continuity, background geometry, and fine textures from the input images.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > META JUST SOLVED ONE OF THE BIGGEST PROBLEMS WITH AI VIDEO FOR YOUTUBE. Clips that die after a few seconds, and a character who looks like a different person in every shot. Muse Video 2 dropped yesterday and it goes straight at both. What it actually does: > up to 30 seconds from one prompt, with native synced audio > extends any clip from its last frame with no visible cut > takes reference images and voice clips right in the prompt as @Image and @Audio, so your narrator and characters stay the same > edits a video from plain words. Change the look, the camera, the motion or the sound > ro...
 
-— [Mohsin Muntazir (@Braintivity_X) on X](https://x.com/Braintivity_X/status/2133549166672458051), 2026-12-17
+— [@Braintivity_X on X](https://x.com/Braintivity_X/status/2133549166672458051), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

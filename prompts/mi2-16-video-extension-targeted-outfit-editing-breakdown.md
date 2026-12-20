@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Infographic & Text). Reproducible on 
 Editorial 16:9 high-resolution infographic and typography render inspired by 'Video Extension & Targeted Outfit Editing Breakdown': razor-sharp legible lettering, structured visual hierarchy, accurate data labels, balanced margins, and crisp studio finish.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 📰 Meta 发布 Muse Video 2 和 Muse Image 2。视频这次能生成、接着拍，也能改已有的片段。按 API 文档，单次能出 4 到 30 秒带声音的片段。 1. **续写。**以前接戏得截上一段的尾帧，再描述一遍人物、场景和动作。现在可以直接用上一段视频当输入，告诉它后面发生什么。比如人刚推门出去，就从那里接下去，看衣服和机位会不会突然变。 2. **编辑。**已经有一段能用的片子，只想换外套，可以交进去用文字指定改哪里，并要求保留原来的走位和镜头。至少不用每次都从最初的提示词重来；改完还是要回看有没有动到不该动的地方。 3. **声音跟画面一起出。**台词、环境音和动作声可以跟着画面一起生成。做初剪时，可以先听门响和脚步有没有对上，不用每一版样片都自己补一份声音。Muse Image 2 则能生成和编辑静帧，先做张人物参考图，再交给视频模型。 两款模型开始在 Muse 里陆续上线，也给 Instagram、Edits 和 WhatsApp 的新功能供能。榜单上，带音频的文生视频领先第二名 51 Elo。我觉得这个分数可以拿来挑测试题，真正剪片时，接戏之后人还像不像同一个、门到底响在什么时候，比单看榜首更有用。 你愿意用同一个提示词，拿 Muse Video 2 和自己常用的模型各跑一遍，发两段成片对比吗？
+> Creator showcase (2026-12-17, Infographic & Text) demonstrating Muse Image 2 (16:9) — Video Extension & Targeted Outfit Editing Breakdown. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [沙龙 Cris (@CrisSL0617) on X](https://x.com/CrisSL0617/status/2133554484886265994), 2026-12-17
+— [@CrisSL0617 on X](https://x.com/CrisSL0617/status/2133554484886265994), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

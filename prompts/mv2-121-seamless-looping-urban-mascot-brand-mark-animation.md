@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 10s 9:16 720p sequence inspired by 'Seamless Looping Urban Mascot Brand Mark Animation (10s)': 10-second vertical seamless-loop motion study transforming a fixed-expression character emblem across urban materials, scales, and rhythmic street beats. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> ばつべーの画像と指示文を4つのAIに渡して動画を作ってもらった 条件は「ばつべーのデザインは変えるな、あとは何をやっても自由。見た人がもう一度見たくなること」 1人目はMuse。aiによる紹介コメントも読んでね 残りはリプライにぶら下げます。 「街のマーク」Muse版 作り方は、Muse Video 2で生成 思いは、表情が一切変わらないマークでも、素材とスケールと拍が変われば、街を侵食する存在になれるということ。見た人に「なにこれ、もう1回見たい」と思ってほしくて、最後は最初に戻るループにした。気づいたら、街じゅうにいた。 素材もスケールも拍ごとに変わるのに、×の目と舌だけは、ずっと同じ。
+> Creator showcase (2026-12-19, Cinematic Audio) demonstrating Muse Video 2 (9:16, 10s) — Seamless Looping Urban Mascot Brand Mark Animation (10s). Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [ちびボード (@tibiboard) on X](https://x.com/tibiboard/status/2134285978642919443), 2026-12-19
+— [@tibiboard on X](https://x.com/tibiboard/status/2134285978642919443), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

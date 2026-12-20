@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Cinematic Audio). Reproducible on Bea
 Cinematic 10s 4:3 720p sequence inspired by 'Hands-On Evaluation of Muse Video 2 & Image 2': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Both Muse Image 2 and Muse video 2 are very very good models and users can already access them via their Muse apps. A “cyberpunk hacker robot” test 👀
 
-— [🚨 AI News | TestingCatalog (@testingcatalog) on X](https://x.com/testingcatalog/status/2133339218529472766), 2026-12-16
+— [@testingcatalog on X](https://x.com/testingcatalog/status/2133339218529472766), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

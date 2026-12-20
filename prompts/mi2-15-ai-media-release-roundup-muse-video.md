@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Image -> Video Workflow). Reproducibl
 Production-ready 16:9 hero keyframe inspired by 'AI Media Release Roundup: Muse Video 2 & Image 2': crisp subject framing, clean depth separation, and consistent lighting designed to pass directly into Muse Video 2 via reference_images.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 一天没刷 X，AI 圈怎么又变天了？ 🔥 Meta 强势杀回视频模型榜首，Muse Video 2 登顶 Arena，Muse Image 2 同步发布。 🔥 other labs other frontier models 在多项网络安全基准测试中击败 another model （到底是6.2还是6.3呢 👀）。
+> Creator showcase (2026-12-17, Image -> Video Workflow) demonstrating Muse Image 2 (16:9) — AI Media Release Roundup: Muse Video 2 & Image 2. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [mengtao wang (@aiZttt__) on X](https://x.com/aiZttt__/status/2133399154122764384), 2026-12-17
+— [@aiZttt__ on X](https://x.com/aiZttt__/status/2133399154122764384), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

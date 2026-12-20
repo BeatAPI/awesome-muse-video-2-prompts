@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Official Launch). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'Meta Leadership Launch Overview: Memes to Long-Form Video': official widescreen showcase transitioning smoothly from playful character moments to coherent multi-scene narrative footage with synchronized audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Today we’re introducing Muse Image 2 and Muse Video 2 powering media creation in @muse. These models are our most capable media generation models to date, and give Muse the skills to take on complex image and video generation, from memes to longer-form video, while bringing characters, dialogue and synchronized sound together along the way. Excited to see what you all create!
 
-— [Vishal Shah (@vishalshahis) on X](https://x.com/vishalshahis/status/2133328923102773656), 2026-12-16
+— [@vishalshahis on X](https://x.com/vishalshahis/status/2133328923102773656), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

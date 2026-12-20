@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 12s 9:16 720p sequence inspired by 'Vertical Side-by-Side Cost & Realism Evaluation (12s)': 12-second vertical live-action clip demonstrating sharp texture fidelity, stable lighting, and synchronized ambient sound at $0.01/sec on BeatAPI. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> muse video 2 vs seedance 2.6. left: muse $0 right: seedance $1.56 seedance costs $0.13/sec via API while muse is $0 on the app. which one is better?
+> 12-second vertical side-by-side realism and unit-cost evaluation comparing Muse Video 2 against another AI video model.
 
-— [Simone Canc (@simonecanciello) on X](https://x.com/simonecanciello/status/2134343104379629788), 2026-12-19
+— [@simonecanciello on X](https://x.com/simonecanciello/status/2134343104379629788), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

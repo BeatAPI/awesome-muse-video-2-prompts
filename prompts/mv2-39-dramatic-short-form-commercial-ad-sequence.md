@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Product Ad). Reproducible on BeatAPI 
 Commercial 30s 9:16 720p product showcase inspired by 'Dramatic Short-Form Commercial Ad Sequence': crisp studio and lifestyle lighting preserving packaging details and talent continuity across smooth camera sweeps, paired with punchy synchronized SFX and voice ambience.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse video 2 is stupid good at drama ads this is a 30 second smooche drama ad from 1 prompt
 
-— [Ron (@RonRauwerda) on X](https://x.com/RonRauwerda/status/2133502541497520191), 2026-12-17
+— [@RonRauwerda on X](https://x.com/RonRauwerda/status/2133502541497520191), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

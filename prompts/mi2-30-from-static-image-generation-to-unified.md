@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Character Consistency). Reproducible 
 Multi-reference 16:9 character portrait inspired by 'From Static Image Generation to Unified Video Stories': strictly preserve facial structure, hairstyle, and wardrobe from the input images while rendering expressive natural lighting and crisp detail.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > AI could make pictures.Then learned to make videos. Now it can keep the same character, add sound, and build scenes around your idea. 🎬 Meta's new Muse Image 2 & Video 2 are pushing AI creation further. the hardest part might soon be coming up with a good idea. 😂 #MetaAI #AI
 
-— [Godly AI-Zabracloud (@zabracloud) on X](https://x.com/zabracloud/status/2133472737696026747), 2026-12-17
+— [@zabracloud on X](https://x.com/zabracloud/status/2133472737696026747), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

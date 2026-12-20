@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Photorealism). Reproducible on BeatAP
 Photorealistic 16:9 editorial photograph inspired by 'Warm Photorealistic Character Portrait Generation': natural skin texture, authentic lens depth of field, physically plausible light falloff, and true-to-life material reflections.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> うちのMuseもMuse Image 2に喜んでる
+> Creator showcase (2026-12-17, Photorealism) demonstrating Muse Image 2 (16:9) — Warm Photorealistic Character Portrait Generation. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [べいぷ (@hinakelos) on X](https://x.com/hinakelos/status/2133543703654625528), 2026-12-17
+— [@hinakelos on X](https://x.com/hinakelos/status/2133543703654625528), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

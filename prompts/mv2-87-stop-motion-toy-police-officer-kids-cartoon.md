@@ -27,11 +27,11 @@ Officer: "And always wear your helmet. See you next time, friends!"
 Soft warm lighting, smooth toy-like movements, bright happy colors, gentle background music, child-friendly. Precise lip-sync. No text, no logos, no brand names.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > turned my son's toy into a cartoon with Muse Video 2 🏍️ one photo of his toy police officer + one prompt. didn't expect it to be this good. Prompt: A cheerful stop-motion style kids' cartoon, 16:9, 20 seconds. The main character is the toy police officer on a blue motorcycle from the attached reference photo. Keep his exact look: white helmet, light blue uniform, big friendly eyes, blue toy motorcycle with a star badge. He comes to life on a wooden table that looks like a tiny city street made of toy blocks. 0–5s: The officer starts the motorcycle with a cute "vroom vroom" sound, smiles at...
 
-— [Wiktor (@heywiktor) on X](https://x.com/heywiktor/status/2134309052721123512), 2026-12-19
+— [@heywiktor on X](https://x.com/heywiktor/status/2134309052721123512), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

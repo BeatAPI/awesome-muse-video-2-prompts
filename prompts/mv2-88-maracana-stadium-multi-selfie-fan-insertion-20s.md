@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Character Consistency). Reproducible 
 Cinematic 20s 9:16 720p sequence inspired by 'Maracana Stadium Multi-Selfie Fan Insertion (20s With Crowd Audio)': 20-second vertical stadium clip combining three personal selfies and two venue photos into a lively football match moment with roaring crowd ambience and excited commentary. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Me coloquei no Maracanã com o Muse Video 2 da Meta, a partir de três selfies e duas fotos reais do estádio. O lance inteiro saiu de uma geração de 20 segundos, já com narração e som da torcida. O prompt tá rolando no próprio vídeo.
+> Portuguese creator showcase inserting the author into Maracana Stadium using three personal selfies and two stadium photos for a 20-second Muse Video 2 clip with narration and crowd audio.
 
-— [Cristian (@Histriaenegcio1) on X](https://x.com/Histriaenegcio1/status/2134368166620868818), 2026-12-19
+— [@Histriaenegcio1 on X](https://x.com/Histriaenegcio1/status/2134368166620868818), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

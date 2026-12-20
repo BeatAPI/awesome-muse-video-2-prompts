@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Photo Edit). Reproducible on BeatAPI 
 High-resolution 3:4 visual inspired by 'Half-Human Half-Origami Paper Sculpture Portrait Replication': 3:4 surreal studio art portrait seamlessly blending photorealistic human features on one half with intricate hand-folded white origami paper sculpture on the other. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > How did this do using Muse Image 2? Paper-portrait replication - half human, half hand-folded paper sculpture
 
-— [SSG REAPER (@SSGREAPER_) on X](https://x.com/SSGREAPER_/status/2134532026246328417), 2026-12-20
+— [@SSGREAPER_ on X](https://x.com/SSGREAPER_/status/2134532026246328417), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

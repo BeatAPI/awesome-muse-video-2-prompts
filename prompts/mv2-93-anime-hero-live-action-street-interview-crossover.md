@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Anime & Stylized). Reproducible on Be
 Cinematic 30s 16:9 720p sequence inspired by 'Anime Hero Live-Action Street Interview Crossover (30s)': 30-second comedic live-action street interview blending a deadpan caped anime hero into an authentic city sidewalk broadcast with crisp microphone dialogue and traffic sound. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meta Muse Video 2: One Punch Man in a real life interview😭
 
-— [DStudioproject (@D_studioproject) on X](https://x.com/D_studioproject/status/2133640083890970953), 2026-12-17
+— [@D_studioproject on X](https://x.com/D_studioproject/status/2133640083890970953), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

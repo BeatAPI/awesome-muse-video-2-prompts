@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Image -> Video Workflow). Reproducibl
 High-resolution 9:16 visual inspired by 'Autumn Extreme Close-Up Keyframe for Video Animation': vertical extreme close-up autumn portrait with warm golden foliage bokeh, crisp eyelash detail, and cinematic soft rim light designed as a video reference keyframe. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > How did this do using Muse Image 2? Autumn extreme close-up — reference still for a Muse Video 2 build (video step runs after the quota reset).
 
-— [SSG REAPER (@SSGREAPER_) on X](https://x.com/SSGREAPER_/status/2134523745125695518), 2026-12-20
+— [@SSGREAPER_ on X](https://x.com/SSGREAPER_/status/2134523745125695518), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

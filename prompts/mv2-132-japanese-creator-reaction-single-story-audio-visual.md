@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'Japanese Creator Reaction: Single-Story Audio-Visual Continuity': 30-second widescreen narrative clip connecting continuous character action with seamless sound design and cohesive lighting. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> すごーーい！！Muse Video 2 & Image 2！！単発クリップじゃなくて「1本の物語」を音ごと繋げる時代、日本いつだろ？楽しみだぁぁ！！
+> Creator showcase (2026-12-16, Cinematic Audio) demonstrating Muse Video 2 (16:9, 30s) — Japanese Creator Reaction: Single-Story Audio-Visual Continuity. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [にらまよ (@niramayo2096) on X](https://x.com/niramayo2096/status/2133344678405947459), 2026-12-16
+— [@niramayo2096 on X](https://x.com/niramayo2096/status/2133344678405947459), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

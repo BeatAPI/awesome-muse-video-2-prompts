@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Infographic & Text). Reproducible on 
 Same short-haired woman in a beige trench coat outside a convenience store on a rainy night, saying calmly, 'The door is still open, come in out of the rain.' Slow push-in, rain and warm store light unchanged.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Generating 30 seconds of video with dialogue in one shot doesn't mean you can finish a short film. What actually matters with Muse Video 2 is whether the same person, with the same voice, survives the cut into clip two. If that join breaks, no leaderboard saves you. Viewers check out in seconds. Meta shipped Muse Video 2 and Muse Image 2 on December 16. The video model makes 4 to 30 seconds at 720p, dialogue and sound effects included. It took all three Arena video boards and five of six on Artificial Analysis, while other leading video models tops out at 15 seconds a request. Single clips...
 
-— [Viho Huang (@Viho_Huangg) on X](https://x.com/Viho_Huangg/status/2133496957859725430), 2026-12-17
+— [@Viho_Huangg on X](https://x.com/Viho_Huangg/status/2133496957859725430), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

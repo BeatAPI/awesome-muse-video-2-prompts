@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by '90-Second Illustrated Visual Essay on Building Muse': 30-second widescreen narrative visual essay combining evocative conceptual scenes, smooth transitions, and narrated storytelling ambience. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > my first attempt at using muse video 2, @alexandr_wang’s post on why we are building muse, illustrated in 1.5 minutes… awesome work @_tim_brooks and team
 
-— [Elahe Dabir (@ElaheDabir) on X](https://x.com/ElaheDabir/status/2134323691123249317), 2026-12-19
+— [@ElaheDabir on X](https://x.com/ElaheDabir/status/2134323691123249317), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

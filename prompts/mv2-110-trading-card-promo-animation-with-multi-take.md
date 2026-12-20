@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'Trading Card Promo Animation With Multi-Take Editing': stylized 30-second collectible card showcase animation featuring metallic foil reflections, sweeping macro camera orbits, and dramatic swoosh sound effects. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 才剛玩完 Kling 4.5，今天 Muse video 2 就出來了 簡單測試了一下，感覺穩定性沒有 Kling 4.5 強，需要多抽幾次卡，後來我把每一次抽的影片再丟給 GPT-6.3 Astra 做剪輯，結果反而得到了更好的結果... 幫自己最愛的三張收藏卡做了一個宣傳動畫，做完我自己都覺得太帥了吧...
+> Creator workflow test using Muse Video 2 to produce a promotional animation for three favorite trading cards, combining multiple generated takes into a polished edit.
 
-— [0xFunky (@0x0funky) on X](https://x.com/0x0funky/status/2133605371780735324), 2026-12-17
+— [@0x0funky on X](https://x.com/0x0funky/status/2133605371780735324), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

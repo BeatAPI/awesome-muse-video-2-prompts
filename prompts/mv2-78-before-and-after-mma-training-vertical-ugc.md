@@ -76,11 +76,11 @@ Natural irregular blinking, subtle eye movements, realistic facial muscle transi
 Every step, body rotation and gesture must include believable weight transfer, natural joint movement, realistic balance and physi
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > seriously it, i'll never gatekeep my AI UGC prompts. Muse Image 2 + Muse Video 2. everything you see is 100% AI and costs me $0. here's the exact video prompt: === VIDEO & REFERENCE CONSISTENCY === Vertical 9:16 ultra-realistic iPhone video, 11.9 seconds, 30 FPS. Authentic TikTok-style before-and-after MMA training video, consisting of two consecutive shots separated by a single hard cut. Use the attached image as the exact visual reference and starting frame. Preserve the woman's facial identity, facial proportions, skin tone, athletic body shape, hairstyle, clothing and physical character...
 
-— [chris (@chrisonss) on X](https://x.com/chrisonss/status/2134352487024849005), 2026-12-19
+— [@chrisonss on X](https://x.com/chrisonss/status/2134352487024849005), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Image -> Video Workflow). Reproducibl
 High-resolution 1:1 visual inspired by 'Rainy-Night Cat Detective Storyboard Keyframe Prompt Workflow': atmospheric square noir keyframe of a trench-coated cat detective standing under a glowing rain-slicked streetlamp with crisp neon signage in the misty background. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 1 句指令喂给 Agent，按每秒 $0.08 生成 30 秒带音画的视频。 Meta 12 月 16 日发布 Muse Video 2 和 Muse Image 2，API 标价视频每秒 $0.08、图片每张 $0.01，单段最长 30 秒，支持图、视频、音频作参考，还能逐镜延长。 更实用的是官方直接给了 Agent 专用的视频提示词 Skill，把题材换成你的项目就能直接发给 Agent： 「先读完这份 Meta 官方视频提示词指南，再按它的规则帮我做一条 45 秒的短片，主题是雨夜猫侦探，分镜逐段延长，画面文字按引号内容原样渲染。」 文档里 3 条写法很实用：用 @Image1/@Audio1 指明参考素材用途；只写画面里要出现的内容，少用否定句；不想出人声要明确写 no speech。 官方说法，我们未实测。建议先收藏。
+> Creator showcase (2026-12-18, Image -> Video Workflow) demonstrating Muse Image 2 (1:1) — Rainy-Night Cat Detective Storyboard Keyframe Prompt Workflow. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [P QING (@QingZai46511) on X](https://x.com/QingZai46511/status/2133962446293340430), 2026-12-18
+— [@QingZai46511 on X](https://x.com/QingZai46511/status/2133962446293340430), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

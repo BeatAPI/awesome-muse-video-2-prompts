@@ -40,11 +40,11 @@ Broadcast at normal speed, real skin, stable faces and hands. No date stamp, no 
 Make yours! 🏀
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > This Dance Cam prompt is so much fun lmao 🤣🤣 made with Muse Video 2 + a selfie: LOOK: real live TV broadcast of an NBA game, modern HD sports television, arena lights, real crowd, ordinary faces, real skin. REFERENCE: [Image1] is a man's face. Take only his face, bald head and dark beard; he is the man in the purple and gold Lakers jersey. Ignore the photo's background, clothes, light and framing. SCENE: a packed NBA arena during a timeout; the home team plays in purple and gold. The players stand in their huddles at the benches, out of focus. High above center court hangs the big video scr...
 
-— [TechHalla (@techhalla) on X](https://x.com/techhalla/status/2134273684814569653), 2026-12-19
+— [@techhalla on X](https://x.com/techhalla/status/2134273684814569653), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

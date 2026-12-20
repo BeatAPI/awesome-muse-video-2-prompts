@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Photorealism). Reproducible on BeatAP
 Photorealistic 16:9 editorial photograph inspired by 'Photorealistic Portrait Lighting & Texture Showcase': natural skin texture, authentic lens depth of field, physically plausible light falloff, and true-to-life material reflections.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse image 2 banger @alexandr_wang
 
-— [NXR | 天枢 (@nxrskyz) on X](https://x.com/nxrskyz/status/2133409275326410867), 2026-12-17
+— [@nxrskyz on X](https://x.com/nxrskyz/status/2133409275326410867), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

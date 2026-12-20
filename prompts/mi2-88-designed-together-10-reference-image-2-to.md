@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Image -> Video Workflow). Reproducibl
 High-resolution 1:1 visual inspired by 'Designed Together: 10-Reference Image 2 to Synced Video 2': square showcase visual demonstrating seamless visual continuity from multi-reference still synthesis to animated motion. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > meta dropped Muse Image 2 and Muse Video 2 and interesting part is that they're designed to work together Muse Image 2 can combine up to 10 reference images, while Muse Video 2 can turn those ideas into videos with synchronized audio, continue existing clips, and even edit specific scenes developers can already access both through Meta Model API and Muse Code they're also rolling out across Instagram, WhatsApp and Edits
 
-— [Jaysen♨️ (@_jayyy18_13k) on X](https://x.com/_jayyy18_13k/status/2133345781310767560), 2026-12-16
+— [@_jayyy18_13k on X](https://x.com/_jayyy18_13k/status/2133345781310767560), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

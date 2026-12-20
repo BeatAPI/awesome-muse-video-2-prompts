@@ -107,11 +107,11 @@ Verified X sighting (2026-12-19, category: Benchmark Leaderboard). Reproducible 
  "visibility": "on
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse Image 2 is seriously insane JSON prompt here: { "image_type": "ultra-photorealistic candid smartphone lifestyle photograph", "aspect_ratio": "9:16", "orientation": "vertical", "reference_image_required": false, "subject": { "gender": "female", "age": "24-year-old adult woman", "overall_appearance": "naturally beautiful young adult woman with harmonious facial proportions, long dark hair, warm olive-beige skin and a sophisticated yet effortless summer appearance", "complexion": { "base_color": "light-medium warm olive beige", "undertone": "subtle golden and peach undertones", "skin_text...
 
-— [chris (@chrisonss) on X](https://x.com/chrisonss/status/2134261702250156428), 2026-12-19
+— [@chrisonss on X](https://x.com/chrisonss/status/2134261702250156428), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

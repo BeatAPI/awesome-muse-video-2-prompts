@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Character Consistency). Reproducible 
 Reference-guided 28s 9:16 720p character sequence inspired by 'Character Sheet to Full Animated Agent Showcase': lock the subject's facial features, hair, and outfit from reference_images across dynamic camera tracking and natural movement with synchronized ambient audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meet buddy, my @Muse agent. I gave him a character sheet and one detailed prompt, and Muse Video 2 made him quietly ice-rescue a whole European town. 🧊 AI-generated video. #Muse #Meta #AIVideo #India
 
-— [Mohammed Bilal | AI Content Creator (@bilalpn) on X](https://x.com/bilalpn/status/2133393235821425073), 2026-12-17
+— [@bilalpn on X](https://x.com/bilalpn/status/2133393235821425073), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

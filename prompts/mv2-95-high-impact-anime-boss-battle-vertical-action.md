@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Anime & Stylized). Reproducible on Be
 Cinematic 28s 9:16 720p sequence inspired by 'High-Impact Anime Boss Battle Vertical Action Sequence': high-octane 28-second vertical anime battle scene with explosive energy auras, rapid camera whip-pans, impact debris, and thunderous synced sound design. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > amazed by muse video 2 Goku vs Brolly
 
-— [Hiren (@hirenthakore) on X](https://x.com/hirenthakore/status/2134346482333405616), 2026-12-19
+— [@hirenthakore on X](https://x.com/hirenthakore/status/2134346482333405616), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

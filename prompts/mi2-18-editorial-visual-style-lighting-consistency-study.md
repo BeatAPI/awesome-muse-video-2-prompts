@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Photo Edit). Reproducible on BeatAPI 
 Precision 16:9 photo edit inspired by 'Editorial Visual Style & Lighting Consistency Study': apply the requested targeted visual change while strictly preserving the subject's identity, lighting continuity, background geometry, and fine textures from the input images.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > style generation study Muse Image 2 release day edition
 
-— [Jaid (@Jaidcel) on X](https://x.com/Jaidcel/status/2133441843685917022), 2026-12-17
+— [@Jaidcel on X](https://x.com/Jaidcel/status/2133441843685917022), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

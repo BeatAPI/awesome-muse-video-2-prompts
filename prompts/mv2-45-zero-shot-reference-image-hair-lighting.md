@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Character Consistency). Reproducible 
 Reference-guided 10s 16:9 720p character sequence inspired by 'Zero-Shot Reference-Image Hair & Lighting Lock': lock the subject's facial features, hair, and outfit from reference_images across dynamic camera tracking and natural movement with synchronized ambient audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse video 2 is debuted and served! 🎬 Zero-shot Muse Video 2 with just a reference image - it keeps the reference locked in, while the light and hair look real. Reference Image: Muse Image 2 Video: Muse Video 2
 
-— [Claire Chen (@clairecc24) on X](https://x.com/clairecc24/status/2133483227117752810), 2026-12-17
+— [@clairecc24 on X](https://x.com/clairecc24/status/2133483227117752810), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 4:3 720p sequence inspired by 'Persian Tech Media Feature: 30s Text-to-Video & Edit Demo': 4:3 editorial demo highlighting prompt-driven video creation, smooth subject transitions, and synchronized audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> ♨️ هوش مصنوعی Muse متا به قابلیت تولید و ویرایش ویدیو و تصویر مجهز شد متا دو مدل جدید Muse Video 2 و Muse Image 2 را به اپلیکیشن Muse اضافه کرد تا کاربران بتوانند مستقیماً از طریق نوشتن پرامپت تصویر و ویدیوهای تا سقف ۳۰ ثانیه بسازند. علاوه‌بر تولید محتوا، کاربران امکان ویرایش پرامپت‌محور ویدیوهای ساخته‌شده را هم دارند؛ به‌طوری که می‌توانند عناصری مانند اشیا یا پس‌زمینه را در صحنه تغییر دهند و آن‌ها را به‌سرعت در پلتفرم‌ها و پیام‌رسان‌های متا به اشتراک بگذارند.
+> Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (4:3, 30s) — Persian Tech Media Feature: 30s Text-to-Video & Edit Demo. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Digiato | دیجیاتو (@Digiato) on X](https://x.com/Digiato/status/2133450054631367159), 2026-12-17
+— [@Digiato on X](https://x.com/Digiato/status/2133450054631367159), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

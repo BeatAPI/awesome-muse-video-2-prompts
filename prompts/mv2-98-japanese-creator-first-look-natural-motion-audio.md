@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 16s 16:9 720p sequence inspired by 'Japanese Creator First Look: Natural Motion & Audio Quality': clean 16-second widescreen live-action clip showcasing lifelike fabric movement, stable facial proportions, and natural environmental audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse Video 2 凄いかもしれない これが無料枠内というのはなかなか
+> Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (16:9, 16s) — Japanese Creator First Look: Natural Motion & Audio Quality. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [nasuuu (@nasuvit_z) on X](https://x.com/nasuvit_z/status/2133400159258308933), 2026-12-17
+— [@nasuvit_z on X](https://x.com/nasuvit_z/status/2133400159258308933), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

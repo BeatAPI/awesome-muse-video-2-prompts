@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Benchmark Leaderboard). Reproducible 
 High-resolution 3:4 visual inspired by 'December 2026 Text-to-Image Capability Matrix Overview': structured editorial capability comparison poster with clean typographic grid, legible labels, and balanced neutral studio styling. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Text-to-image in December 2026: 7 current AI image models from 7 labs, compared by what each one is best at. #AIArt #TextToImage #AIComparison Unlike my earlier same-prompt portrait tests, this one is a capability chart built from official release notes and the LMArena Text-to-Image board (published Dec 16, 2026). GPT Image 2.6 (OpenAI, Nov 4) Flare for speed, Sunburst for detail and precise edits. Adds GIFs and SVG export. On LMArena, GPT-Image-2.5 Sunburst is still #1 (1428); 2.6 Sunburst (Medium) is #2 (1415). MAI Image 2.7 (Microsoft, Nov 17) #5 on LMArena (1378). Fine control over an o...
+> December 2026 text-to-image capability overview comparing 7 current AI image models from major labs using official release notes and independent blind leaderboard standings.
 
-— [Kanami Linda (@kanamilinda) on X](https://x.com/kanamilinda/status/2134499447019282900), 2026-12-20
+— [@kanamilinda on X](https://x.com/kanamilinda/status/2134499447019282900), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

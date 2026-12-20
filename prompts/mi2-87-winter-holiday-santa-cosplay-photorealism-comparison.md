@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Photorealism). Reproducible on BeatAP
 High-resolution 9:16 visual inspired by 'Winter Holiday Santa Cosplay Photorealism Comparison': vertical festive winter portrait in a red velvet holiday outfit with white fur trim, soft falling snow, warm bokeh street lights, and natural skin texture. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> もうすぐクリスマスなので、サンタコスプレを10個のAIで比べてみました。 Midjourney V7美女に着てもらってます。 1枚目：Midjourney V7 2枚目：Muse Image 2 3枚目：Nano Banana 3 4枚目：GPT Image 2.6 Sunburst 5枚目：Seedream 5.5 6枚目：Kling Image 4.0 7枚目：MiniMax H3 Image 8枚目：Luma Uni-1 9枚目：Flux 3 Image 10枚目：Qwen-Image 3.0 Pro 個人的にはMidjourney V7が好みです🎅 一番コスプレ感ないですがw 何枚目が好きですか？
+> Japanese 10-model holiday portrait comparison evaluating Muse Image 2 alongside other AI image models on a festive winter Santa cosplay photorealism prompt.
 
-— [ミサキ (@misakin883) on X](https://x.com/misakin883/status/2134472358421483655), 2026-12-20
+— [@misakin883 on X](https://x.com/misakin883/status/2134472358421483655), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

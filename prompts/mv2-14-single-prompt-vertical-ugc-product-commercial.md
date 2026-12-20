@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Product Ad). Reproducible on BeatAPI 
 Commercial 15s 9:16 720p product showcase inspired by 'Single-Prompt Vertical UGC Product Commercial': crisp studio and lifestyle lighting preserving packaging details and talent continuity across smooth camera sweeps, paired with punchy synchronized SFX and voice ambience.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > muse video 2 is f*cking insane at UGC it made this full facelove ad in ONE single prompt and the quality is crazy
 
-— [Ron (@RonRauwerda) on X](https://x.com/RonRauwerda/status/2133352019281035309), 2026-12-17
+— [@RonRauwerda on X](https://x.com/RonRauwerda/status/2133352019281035309), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

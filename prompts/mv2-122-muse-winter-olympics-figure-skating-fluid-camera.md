@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'Muse Winter Olympics Figure Skating Fluid Camera Test (30s)': 30-second widescreen ice-skating arena broadcast with graceful spins, crisp blade-on-ice scraping audio, arena spotlights, and smooth tracking camera work. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Testing Muse Video 2 again with the ： 『Muse Winter Olympics』— both the motion and camera work are super smooth and natural, something Video 1 just couldn’t pull off.💪 Next up on the ice: representing China, it’s Muse! 👏 Wishing it a great run out there. ⛸️🏅 #MuseVideo2
 
-— [Joe (@HeGuMeng) on X](https://x.com/HeGuMeng/status/2133811550024581254), 2026-12-18
+— [@HeGuMeng on X](https://x.com/HeGuMeng/status/2133811550024581254), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

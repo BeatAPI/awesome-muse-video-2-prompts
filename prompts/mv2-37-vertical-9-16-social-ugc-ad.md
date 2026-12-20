@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Product Ad). Reproducible on BeatAPI 
 Commercial 30s 9:16 720p product showcase inspired by 'Vertical 9:16 Social UGC Ad Realism Test': crisp studio and lifestyle lighting preserving packaging details and talent continuity across smooth camera sweeps, paired with punchy synchronized SFX and voice ambience.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Okay Instagram UGC creators might actually be cooked - no joke 💀 I made this ad in 5 minutes using Muse Video 2
 
-— [Rishwajeet (@rjrazzle) on X](https://x.com/rjrazzle/status/2133490892975788260), 2026-12-17
+— [@rjrazzle on X](https://x.com/rjrazzle/status/2133490892975788260), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

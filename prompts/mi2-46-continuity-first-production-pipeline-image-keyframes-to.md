@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Image -> Video Workflow). Reproducibl
 High-resolution 16:9 visual inspired by 'Continuity-First Production Pipeline: Image Keyframes to 30s Video': clean widescreen storyboard frame establishing a consistent protagonist, lighting setup, and wardrobe ready for downstream 30-second video animation. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > The real bottleneck in AI video was never generating a pretty 5-second clip. It was keeping the same character, lighting, and sound alive past cut #2. On Dec 16, Meta rolled out Muse Video 2 and Muse Image 2 across Muse, Meta AI, Instagram, Edits, WhatsApp, Messenger, Ads Creative Studio, and the Meta Model API / Muse Code. Looking strictly at what Meta actually announced, four native capabilities stand out: - Individual clips up to 30 seconds long with synchronized audio (dialogue, motion, and sound effects) - Clip extension that carries forward motion, lighting, and audio from existing fo...
 
-— [MaNia (@vipxpf) on X](https://x.com/vipxpf/status/2134250409451815149), 2026-12-19
+— [@vipxpf on X](https://x.com/vipxpf/status/2134250409451815149), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

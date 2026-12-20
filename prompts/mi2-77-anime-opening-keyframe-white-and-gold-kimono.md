@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Benchmark Leaderboard). Reproducible 
 High-resolution 3:4 visual inspired by 'Anime Opening Keyframe: White-and-Gold Kimono With Bamboo Flute': 3:4 theatrical anime opening still of a platinum-haired character in an ornate white-and-gold kimono holding a bamboo flute amid drifting golden petals. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > How did this do using Muse Image 2? Anime-opening character still — platinum updo, white-and-gold kimono, bamboo flute (style filed as #144; video build after the quota reset).
 
-— [SSG REAPER (@SSGREAPER_) on X](https://x.com/SSGREAPER_/status/2134524655465808214), 2026-12-20
+— [@SSGREAPER_ on X](https://x.com/SSGREAPER_/status/2134524655465808214), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 10s 16:9 720p sequence inspired by 'Car Interior Realism & Comedic Motion Test': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> いやいやいやいや 色々おかしすぎておもろいわ 車の内装はバッチリだけど #musevideo2
+> Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (16:9, 10s) — Car Interior Realism & Comedic Motion Test. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [りんちゃん大阪 (@aikokuyamatomin) on X](https://x.com/aikokuyamatomin/status/2133481307997118944), 2026-12-17
+— [@aikokuyamatomin on X](https://x.com/aikokuyamatomin/status/2133481307997118944), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

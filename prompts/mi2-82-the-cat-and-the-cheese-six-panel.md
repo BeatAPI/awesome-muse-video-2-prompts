@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Image -> Video Workflow). Reproducibl
 High-resolution 3:4 visual inspired by 'The Cat and the Cheese: Six-Panel Claymation Storyboard Sheet': 3:4 six-panel tactile claymation storyboard grid showing a mischievous sculpted cat sneaking toward a wedge of Swiss cheese with handcrafted miniature set lighting. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > How did this do using Muse Image 2? THE CAT & THE CHEESE — six-panel storyboard sheet for a claymation build (film step runs after the quota reset).
 
-— [SSG REAPER (@SSGREAPER_) on X](https://x.com/SSGREAPER_/status/2134524201738686900), 2026-12-20
+— [@SSGREAPER_ on X](https://x.com/SSGREAPER_/status/2134524201738686900), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

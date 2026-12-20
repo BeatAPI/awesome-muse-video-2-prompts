@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 10s 3:4 720p sequence inspired by 'Leaderboard #1 AI Video Model Community Reaction': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 我们恭迎世界第一AI视频生成模型 Mate Muse Video 2!!! other video models 5终于被赶下来了，终于不是一家独大了!
+> Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (3:4, 10s) — Leaderboard #1 AI Video Model Community Reaction. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [bobolv (@bobolv235824) on X](https://x.com/bobolv235824/status/2133364050167763329), 2026-12-17
+— [@bobolv235824 on X](https://x.com/bobolv235824/status/2133364050167763329), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

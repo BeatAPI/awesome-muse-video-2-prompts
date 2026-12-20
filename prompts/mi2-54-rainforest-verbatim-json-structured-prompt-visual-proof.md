@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Infographic & Text). Reproducible on 
 High-resolution 3:4 visual inspired by 'Rainforest Verbatim-JSON Structured Prompt Visual Proof': lush 3:4 tropical rainforest scene rendered from a verbatim JSON specification with volumetric sunbeams, misty canopy layers, and rich botanical detail. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > How did this do using Muse Image 2? Rainforest verbatim-JSON proof — full prompt in the replies. [KJ-2133909434849980476]
 
-— [SSG REAPER (@SSGREAPER_) on X](https://x.com/SSGREAPER_/status/2134535703241638097), 2026-12-20
+— [@SSGREAPER_ on X](https://x.com/SSGREAPER_/status/2134535703241638097), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

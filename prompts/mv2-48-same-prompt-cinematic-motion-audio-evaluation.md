@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 8s 9:16 720p sequence inspired by 'Same-Prompt Cinematic Motion & Audio Evaluation': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > other leading video models vs Muse Video 2 (same prompt) WHAT THE FUCK DID ZUCK PUT IN THIS MODEL
 
-— [Parth Arora (@howparth_) on X](https://x.com/howparth_/status/2133542891146670102), 2026-12-17
+— [@howparth_ on X](https://x.com/howparth_/status/2133542891146670102), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 20s 16:9 720p sequence inspired by 'Household Olympics: 10 Wild 100% AI Video Examples': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meta just dropped Muse Video 2. This is 100% AI. 10 wild examples: 1. Household Olympics
 
-— [Min Choi (@minchoi) on X](https://x.com/minchoi/status/2133419915021340846), 2026-12-17
+— [@minchoi on X](https://x.com/minchoi/status/2133419915021340846), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

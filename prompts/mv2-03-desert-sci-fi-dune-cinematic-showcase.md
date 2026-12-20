@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Official Launch). Reproducible on Bea
 Cinematic 20s 16:9 720p showcase inspired by 'Desert Sci-Fi Dune Cinematic Showcase': sweeping establishing shot transitioning into intimate character action with cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > he who controls the spice controls the timeline (muse video 2 is the spice)
 
-— [Alexandr Wang (@alexandr_wang) on X](https://x.com/alexandr_wang/status/2133401467201687582), 2026-12-17
+— [@alexandr_wang on X](https://x.com/alexandr_wang/status/2133401467201687582), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

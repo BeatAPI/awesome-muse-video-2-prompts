@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Stylized Art). Reproducible on BeatAP
 High-craft 16:9 stylized illustration inspired by 'Stylized Illustration Polish & Color Harmony Test': cohesive palette, refined brushwork, clean silhouettes, and balanced atmospheric lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 今日作ったやつすごく良い感じだと思ったら、Muse Image 2にアップデートされてたのかな？ #AIart #AIイラスト
+> Creator showcase (2026-12-17, Stylized Art) demonstrating Muse Image 2 (16:9) — Stylized Illustration Polish & Color Harmony Test. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [アカリのAIアトリエ 🌸 (@AI_Akari_AI) on X](https://x.com/AI_Akari_AI/status/2133488127935426813), 2026-12-17
+— [@AI_Akari_AI on X](https://x.com/AI_Akari_AI/status/2133488127935426813), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

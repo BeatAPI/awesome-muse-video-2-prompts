@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Photo Edit). Reproducible on BeatAPI 
 Precision 16:9 photo edit inspired by 'Cross-Platform Image & Video Creation Rollout': apply the requested targeted visual change while strictly preserving the subject's identity, lighting continuity, background geometry, and fine textures from the input images.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > @Meta launched Muse Video 2 and Muse Image 2 today, rolling out in the Muse app and on @instagram. Video 2 makes clips up to 30 seconds with sound built in, and it edits a single frame at a timestamp you pick. API pricing: $0.08 a second for video, a penny per image. I shoot and edit my own videos. That keyframe edit is the first thing I'm testing.
 
-— [Andru Edwards (@AndruEdwards) on X](https://x.com/AndruEdwards/status/2133384302071103743), 2026-12-17
+— [@AndruEdwards on X](https://x.com/AndruEdwards/status/2133384302071103743), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

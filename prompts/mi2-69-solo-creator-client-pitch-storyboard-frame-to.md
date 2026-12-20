@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Image -> Video Workflow). Reproducibl
 High-resolution 3:4 visual inspired by 'Solo Creator Client Pitch: Storyboard Frame to Synced Video': polished 3:4 commercial hero storyboard keyframe with clean studio product lighting ready to animate across multiple matching scenes. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > The message every solo creator dreams of sending a client: Client: Can you storyboard the concept, shoot the hero scene, add sound design, and cut a matching Scene 2 by tomorrow? You: Already done. Generated the frame in Muse Image 2, brought it to life with motion and audio in Muse Video 2, and extended the sequence scene by scene.
 
-— [NUS (@nusagain) on X](https://x.com/nusagain/status/2134109210409402432), 2026-12-19
+— [@nusagain on X](https://x.com/nusagain/status/2134109210409402432), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

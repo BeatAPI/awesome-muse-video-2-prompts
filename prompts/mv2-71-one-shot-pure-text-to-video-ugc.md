@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Product Ad). Reproducible on BeatAPI 
 Cinematic 29s 9:16 720p sequence inspired by 'One-Shot Pure Text-to-Video UGC Realism Showcase': single-take vertical handheld smartphone UGC creator talking naturally to camera with authentic skin texture, casual indoor lighting, and natural synced voice. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meta really cooked with Muse Video 2. The realism for this kind of UGC is unlike anything I've seen - I suspect the majority of people would have no idea it's AI-generated. This was a one-shot generation, pure text-to-video from a single prompt 🤯
 
-— [Justine Moore (@venturetwins) on X](https://x.com/venturetwins/status/2133637348395266115), 2026-12-17
+— [@venturetwins on X](https://x.com/venturetwins/status/2133637348395266115), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

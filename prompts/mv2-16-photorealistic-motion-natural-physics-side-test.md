@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Cinematic Audio). Reproducible on Bea
 Cinematic 15s 9:16 720p sequence inspired by 'Photorealistic Motion & Natural Physics Side-Test': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse video 2. other video models Which looks more realistic?
 
-— [SAMMY (@sammyXXIV) on X](https://x.com/sammyXXIV/status/2133345767989334227), 2026-12-16
+— [@sammyXXIV on X](https://x.com/sammyXXIV/status/2133345767989334227), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

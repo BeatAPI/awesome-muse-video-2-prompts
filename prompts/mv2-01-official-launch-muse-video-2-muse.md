@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Official Launch). Reproducible on Bea
 Cinematic 30s 4:3 720p showcase inspired by 'Official Launch: Muse Video 2 & Muse Image 2 Rollout': sweeping establishing shot transitioning into intimate character action with cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Introducing Muse Video 2 and Muse Image 2. Major advances in longer and multi-turn generation and editing. Starting to roll out in Muse and the Meta API today.
 
-— [Mark Zuckerberg (@finkd) on X](https://x.com/finkd/status/2133321305361613137), 2026-12-16
+— [@finkd on X](https://x.com/finkd/status/2133321305361613137), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

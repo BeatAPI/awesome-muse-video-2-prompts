@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Physics & VFX). Reproducible on BeatA
 High-coherence 15s 9:16 720p motion study inspired by 'Stress Test: Close-Up Finger Counting & Hand Physics': realistic material weight, fluid/fur dynamics, grounded contact physics, and crisp camera tracking with matched directional foley audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse Video 2 fails the finger counting test.
 
-— [omid (@omidaziz) on X](https://x.com/omidaziz/status/2133355297343504835), 2026-12-17
+— [@omidaziz on X](https://x.com/omidaziz/status/2133355297343504835), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

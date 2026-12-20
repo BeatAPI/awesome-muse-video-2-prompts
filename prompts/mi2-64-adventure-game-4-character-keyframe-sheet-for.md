@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Image -> Video Workflow). Reproducibl
 High-resolution 9:16 visual inspired by 'Adventure Game 4-Character Keyframe Sheet for 10s Animation': vertical stylized anime ensemble illustration depicting four distinct fantasy adventurers in vibrant cel-shaded outfits ready for downstream image-to-video animation. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > I used muse image 2 to create my characters for my 10s animation. I used characters from an adventure game “Genshin impact”: Lumine, Paimon, Venti and Amber. muse 2 recreated these characters so well
 
-— [emmyboy (@emmyb0y) on X](https://x.com/emmyb0y/status/2134078567789347102), 2026-12-19
+— [@emmyb0y on X](https://x.com/emmyb0y/status/2134078567789347102), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

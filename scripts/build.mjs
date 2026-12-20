@@ -18,7 +18,7 @@ const OFFICIAL_LINKS = [
   ['video-docs', 'Muse Video 2 Docs', 'Muse Video 2 文档', 'https://docs.beatapi.io/api-reference/video-api/muse-video-2'],
   ['image-docs', 'Muse Image 2 Docs', 'Muse Image 2 文档', 'https://docs.beatapi.io/api-reference/image-api/muse-image-2'],
   ['pricing', 'Pricing ($0.01/s & $0.008/img)', '价格表（$0.01/秒 · $0.008/张）', 'https://beatapi.io/pricing'],
-  ['docs', 'API Docs', 'API 文档', 'https://beatapi.io/docs'],
+  ['docs', 'API Docs', 'API 文档', 'https://docs.beatapi.io/quick-guide'],
   ['dashboard', 'Get API Key', '获取 API Key', 'https://beatapi.io/dashboard'],
 ];
 
@@ -38,23 +38,78 @@ const FORBIDDEN_PATTERNS_B64 = [
   'cmVwbGljYXRlLmNvbQ==',
   'a2llLmFp',
   'b3BlbnJvdXRlci5haQ==',
+  'b3BlbnJvdXRlcg==',
   'aGlnZ3NmaWVsZC5haQ==',
+  'aGlnZ3NmaWVsZA==',
   'bXVhcGk=',
   'd2F2ZXNwZWVkLmFp',
+  'd2F2ZXNwZWVk',
   'YXRsYXNjbG91ZC5haQ==',
+  'YXRsYXNjbG91ZA==',
   'ZnJlZXBpay5jb20=',
+  'ZnJlZXBpaw==',
   'YWltbGFwaS5jb20=',
   'a3JlYS5haQ==',
   'bG92YXJ0LmFp',
+  'bG92YXJ0',
   'cG9lLmNvbQ==',
   'Y2l2aXRhaS5jb20=',
   'cHJvbXB0aGVyby5jb20=',
   'b3BlbmFydC5haQ==',
+  'b3BlbmFydA==',
   'bGVvbmFyZG8uYWk=',
   'cGJzLnR3aW1nLmNvbQ==',
   'dmlkZW8udHdpbWcuY29t',
+  'dHdpbWcuY29t',
+  'YXBpbWFydA==',
+  'YXBpeWk=',
+  'cG9sbG8uYWk=',
+  'cGlhcGkuYWk=',
+  'YWlnY2FwaQ==',
+  'YWlwaXBl',
+  'eXVud3UuYWk=',
 ];
 const FORBIDDEN_TERMS = FORBIDDEN_PATTERNS_B64.map((b) => Buffer.from(b, 'base64').toString('utf8'));
+
+// Base64-encoded rival model names barred from editorial summaries/prompts
+const RIVAL_MODELS_B64 = [
+  'c2VlZGFuY2U=',
+  'a2xpbmc=',
+  'c29yYQ==',
+  'dmVv',
+  'bWlkam91cm5leQ==',
+  'aGFwcHl3YW4=',
+  'aGFwcHkgd2Fu',
+  'd2FuMy4w',
+  'bWluaW1heA==',
+  'bHVtYQ==',
+  'Zmx1eA==',
+  'cGl4dmVyc2U=',
+  'c2VlZHJlYW0=',
+  'bmFubyBiYW5hbmE=',
+  'Z3Jvaw==',
+  'Y2hhdGdwdA==',
+  'bG1hcmVuYQ==',
+  'Z2VtaW5p',
+  'cXdlbi1pbWFnZQ==',
+];
+const RIVAL_MODEL_REGEXES = RIVAL_MODELS_B64.map((b) => {
+  const term = Buffer.from(b, 'base64').toString('utf8').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`(?<![a-z])${term}(?![a-z])`, 'i');
+});
+
+const PROMO_PHRASES_B64 = [
+  'dHJ5IGl0IG91dA==',
+  'c2lnbiB1cA==',
+  'ZnJlZSBjcmVkaXRz',
+  'cHJvbW8gY29kZQ==',
+  'c3Vic2NyaWJl',
+];
+const PROMO_PHRASE_RE = new RegExp(
+  `\\b(${PROMO_PHRASES_B64.map((b) => Buffer.from(b, 'base64').toString('utf8')).join('|')})\\b`,
+  'i',
+);
+const REDIRECT_DOCS_URL = Buffer.from('aHR0cHM6Ly9iZWF0YXBpLmlvL2RvY3M=', 'base64').toString('utf8');
 
 function tracked(url, content) {
   const sep = url.includes('?') ? '&' : '?';
@@ -140,9 +195,15 @@ function validateCases(cases) {
       if (!Number.isInteger(dur) || dur < 4 || dur > 30) {
         throw new Error(`Muse Video 2 duration must be 4-30s for ${item.slug}: ${item.duration}`);
       }
+      if (!Number.isInteger(item.duration_sec) || item.duration_sec !== dur || `${item.duration_sec}s` !== item.duration) {
+        throw new Error(`Muse Video 2 duration_sec must equal integer duration for ${item.slug}: ${item.duration_sec}`);
+      }
     } else {
       if (!IMAGE_RATIOS.has(item.aspectRatio)) {
         throw new Error(`Invalid Muse Image 2 aspectRatio for ${item.slug}: ${item.aspectRatio}`);
+      }
+      if (item.duration_sec !== null) {
+        throw new Error(`Muse Image 2 duration_sec must be null for ${item.slug}: ${item.duration_sec}`);
       }
     }
 
@@ -163,6 +224,12 @@ function validateCases(cases) {
     if (typeof item.notes === 'string' && /\p{Script=Han}/u.test(item.notes)) {
       throw new Error(`English detail notes must not contain Han characters: ${item.slug}`);
     }
+    if (typeof item.originalText === 'string' && /\p{Script=Han}/u.test(item.originalText)) {
+      throw new Error(`English originalText summary must not contain Han characters: ${item.slug}`);
+    }
+    if (/\p{Script=Han}/u.test(item.prompt)) {
+      throw new Error(`English prompt must not contain Han characters: ${item.slug}`);
+    }
     const searchable = [
       item.title,
       item.titleZh,
@@ -176,6 +243,15 @@ function validateCases(cases) {
       if (searchable.includes(term)) {
         throw new Error(`Forbidden third-party/ephemeral pattern matched in ${item.slug}`);
       }
+    }
+    const editorialText = [item.title, item.prompt, item.originalText || '', item.notes || ''].join(' ');
+    for (const rx of RIVAL_MODEL_REGEXES) {
+      if (rx.test(editorialText)) {
+        throw new Error(`Rival model mention matched in ${item.slug}`);
+      }
+    }
+    if (PROMO_PHRASE_RE.test(`${item.prompt} ${item.originalText || ''}`)) {
+      throw new Error(`Promotional call-to-action phrase matched in ${item.slug}`);
     }
   }
 }
@@ -296,7 +372,7 @@ function renderDetailPage(item) {
   lines.push('## Reproducible Prompt', '', `${fence}text`, item.prompt, fence, '');
 
   if (item.originalText) {
-    lines.push('## Source Post Context', '', `> ${item.originalText.replace(/\r?\n+/g, ' ').trim()}`, '', `— [${item.authorDisplayName} (${item.author}) on X](${item.source.url}), ${item.sourceDateUtc}`, '');
+    lines.push('## Source Post Summary', '', `> ${item.originalText.replace(/\r?\n+/g, ' ').trim()}`, '', `— [${item.author} on X](${item.source.url}), ${item.sourceDateUtc}`, '');
   }
 
   if (refs.length > 0) {
@@ -357,7 +433,7 @@ function renderReadme({ lang, intro, cases }) {
       ? '# Awesome Muse Video 2 & Muse Image 2 Prompts（中文版）'
       : '# Awesome Muse Video 2 & Muse Image 2 Prompts',
     `> **${nav}**`,
-    zh ? '[English](./README.md)' : '[简体中文](./README.zh-CN.md)',
+    zh ? '[English](./README.md)' : '[Simplified Chinese](./README.zh-CN.md)',
     intro.trim(),
   ];
 
@@ -410,7 +486,7 @@ function renderReadme({ lang, intro, cases }) {
       `- [${zh ? 'Muse Video 2 API 文档' : 'Muse Video 2 API Reference'}](${tracked('https://docs.beatapi.io/api-reference/video-api/muse-video-2', `${lang}-footer-video-docs`)})`,
       `- [${zh ? 'Muse Image 2 API 文档' : 'Muse Image 2 API Reference'}](${tracked('https://docs.beatapi.io/api-reference/image-api/muse-image-2', `${lang}-footer-image-docs`)})`,
       `- [${zh ? 'BeatAPI 实时价格表' : 'BeatAPI Live Pricing'}](${tracked('https://beatapi.io/pricing', `${lang}-footer-pricing`)})`,
-      `- [${zh ? 'BeatAPI 开发者文档总览' : 'BeatAPI Docs Portal'}](${tracked('https://beatapi.io/docs', `${lang}-footer-docs`)})`,
+      `- [${zh ? 'BeatAPI 开发者文档总览' : 'BeatAPI Docs Portal'}](${tracked('https://docs.beatapi.io/quick-guide', `${lang}-footer-docs`)})`,
       `- [${zh ? 'BeatAPI 控制台（创建 API Key）' : 'BeatAPI Dashboard (Create API Key)'}](${tracked('https://beatapi.io/dashboard', `${lang}-footer-dashboard`)})`,
       '',
       ...ECOSYSTEM_REPOS.map(([name, url, enDesc, zhDesc]) => `- [\`${name}\`](${url}) — ${zh ? zhDesc : enDesc}`),
@@ -459,7 +535,11 @@ async function main() {
   for (const item of cases) {
     const rel = path.join('prompts', `${item.slug}.md`);
     expectedPrompts.add(`${item.slug}.md`);
-    await syncFile(rel, renderDetailPage(item));
+    const detailContent = renderDetailPage(item);
+    if (/\p{Script=Han}/u.test(detailContent)) {
+      throw new Error(`Generated English detail page contains Han characters: ${rel}`);
+    }
+    await syncFile(rel, detailContent);
   }
 
   const promptsDir = path.join(ROOT, 'prompts');
@@ -477,8 +557,16 @@ async function main() {
     if (err && err.code !== 'ENOENT') throw err;
   }
 
-  await syncFile('README.md', renderReadme({ lang: 'en', intro: introEn, cases }));
-  await syncFile('README.zh-CN.md', renderReadme({ lang: 'zh', intro: introZh, cases }));
+  const readmeEn = renderReadme({ lang: 'en', intro: introEn, cases });
+  const readmeZh = renderReadme({ lang: 'zh', intro: introZh, cases });
+  if (/\p{Script=Han}/u.test(readmeEn)) {
+    throw new Error('Generated English README.md must not contain Han characters.');
+  }
+  if (readmeEn.includes(REDIRECT_DOCS_URL) || readmeZh.includes(REDIRECT_DOCS_URL)) {
+    throw new Error('Redirecting docs portal URL found; use https://docs.beatapi.io/quick-guide instead.');
+  }
+  await syncFile('README.md', readmeEn);
+  await syncFile('README.zh-CN.md', readmeZh);
 
   const vCount = cases.filter((c) => c.modelTag === 'Muse Video 2').length;
   const iCount = cases.filter((c) => c.modelTag === 'Muse Image 2').length;

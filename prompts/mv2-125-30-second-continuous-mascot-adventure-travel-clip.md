@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 9:16 720p sequence inspired by '30-Second Continuous Mascot Adventure Travel Clip': 30-second vertical travel vignette following an adorable mascot character exploring scenic stops with buoyant camera movement and cheerful ambient audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> muse,where to next? 来自muse video 2 一口气生成30秒完整视频 Jolly太可爱了😻
+> Creator showcase (2026-12-19, Cinematic Audio) demonstrating Muse Video 2 (9:16, 30s) — 30-Second Continuous Mascot Adventure Travel Clip. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Nait (@Naittt) on X](https://x.com/Naittt/status/2134337993175666767), 2026-12-19
+— [@Naittt on X](https://x.com/Naittt/status/2134337993175666767), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

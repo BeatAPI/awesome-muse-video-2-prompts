@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Official Launch). Reproducible on Bea
 Hero 16:9 visual showcase inspired by 'Official Launch Showcase: Muse Image 2 & Video 2': photorealistic commercial lighting, crisp detail fidelity, and clean composition ready for multi-turn editing or video animation.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Its finally out -- Meet Muse Image 2 and Muse Video 2. Try them on Muse or Muse API right now. We had a lot of fun building it, hoping you find the same joy! Here are some of my favorites
 
-— [hjshah (@hjshah9) on X](https://x.com/hjshah9/status/2133344301606441077), 2026-12-16
+— [@hjshah9 on X](https://x.com/hjshah9/status/2133344301606441077), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

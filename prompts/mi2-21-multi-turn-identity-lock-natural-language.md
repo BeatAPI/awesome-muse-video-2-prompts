@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Image -> Video Workflow). Reproducibl
 Production-ready 16:9 hero keyframe inspired by 'Multi-Turn Identity Lock & Natural-Language Edit Overview': crisp subject framing, clean depth separation, and consistent lighting designed to pass directly into Muse Video 2 via reference_images.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Meta가 Muse Video 2와 Muse Image 2를 공개함 1. Muse Video 2 여러 장면을 한 번에 만들고, 끝난 영상을 자연스럽게 연장함 “밤으로 바꿔줘”처럼 말로 영상을 고치는 기능도 들어감 화면과 맞는 소리까지 같이 생성함 2. Muse Image 2 글에서 이미지를 만들 때 실사감을 높였음 한 장에서 원하는 부분만 정밀하게 고칠 수 있음 여러 번 고쳐도 같은 인물처럼 유지하는 쪽을 강화했음 3. Muse와 붙는 지점 Muse에 아이디어를 던지고, Image 2로 장면을 잡고, Video 2로 움직이는 흐름이 가능해짐 지금은 Meta Model API, Muse, Meta 앱에 순차 배포 중임 다만 가격과 사용량 제한은 아직 안 나왔음 한국 계정에서 바로 열리는지도 확인이 필요함 저는 직접 써본 뒤 제작 시간과 실패 횟수를 재볼 생각임 모델 성능보다 작업 흐름이 얼마나 짧아지는지가 더 궁금함
+> Creator showcase (2026-12-17, Image -> Video Workflow) demonstrating Muse Image 2 (16:9) — Multi-Turn Identity Lock & Natural-Language Edit Overview. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [노드팍 (@Node_Park) on X](https://x.com/Node_Park/status/2133356770060034391), 2026-12-17
+— [@Node_Park on X](https://x.com/Node_Park/status/2133356770060034391), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

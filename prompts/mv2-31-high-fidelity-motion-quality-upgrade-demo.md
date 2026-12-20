@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'High-Fidelity Motion Quality Upgrade Demo': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse Video 2 ほんとに動画生成クオリティ上がっててすごい
+> Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (16:9, 30s) — High-Fidelity Motion Quality Upgrade Demo. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [すきえんてぃあ@書け (@cicada3301_kig) on X](https://x.com/cicada3301_kig/status/2133464667628712186), 2026-12-17
+— [@cicada3301_kig on X](https://x.com/cicada3301_kig/status/2133464667628712186), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

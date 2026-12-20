@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Official Launch). Reproducible on Bea
 Cinematic 30s 16:9 720p showcase inspired by 'Antarctica Trip Photos Animated Into 720p Footage': sweeping establishing shot transitioning into intimate character action with cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > It's been a crazy couple of months building Muse Video 2 with @_tim_brooks @agrimgupta92 @NathanielRoth3 @lijie_fan et al. I'm really glad how it turned out! I fed the photos from my Antarctica trip last year into Muse Image 2 and Muse Video 2, and the result is amazing!
 
-— [Charles He (@QiuruiH) on X](https://x.com/QiuruiH/status/2133342655325298893), 2026-12-16
+— [@QiuruiH on X](https://x.com/QiuruiH/status/2133342655325298893), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

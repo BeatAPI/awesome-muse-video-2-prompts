@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Official Launch). Reproducible on Bea
 Cinematic 30s 9:16 720p showcase inspired by 'Cross-App Creative Launch Demo Reel': sweeping establishing shot transitioning into intimate character action with cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 🚨 MUSE LAUNCH ALERT 🚨 muse video 2 and muse image 2 starting to roll out today in muse! also powering new features across ig, edits, and whatsapp muse is now the ultimate creative partner (and the secret weapon behind my meme game). try it out now:
+> Official launch announcement for Muse Video 2 and Muse Image 2 rolling out across Meta creative surfaces, highlighting multi-scene generation and expressive video storytelling.
 
-— [Alexandr Wang (@alexandr_wang) on X](https://x.com/alexandr_wang/status/2133325072886898842), 2026-12-16
+— [@alexandr_wang on X](https://x.com/alexandr_wang/status/2133325072886898842), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

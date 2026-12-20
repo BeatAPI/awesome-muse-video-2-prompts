@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Multi-Shot). Reproducible on BeatAPI 
 Cinematic 30s 16:9 720p sequence inspired by 'Run Father: Single-Reference Mini War Film Experiment': dramatic 30-second widescreen mini-film sequence expanded from a single keyframe reference with sweeping battlefield atmosphere, emotional pacing, and cinematic orchestral foley. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse Video 2 ile bir mini film denemesi. "Koş Baba" Midjourney ile ürettiğim tek bir referans savaş karesi verdim, gerisini astra 6.3, mcp bağlantı üzerinden yaptı. Yeni sahneler üretti, kurguladı ve finalize etti.
+> Turkish mini-film experiment titled 'Run Father' ('Kos Baba') built with Muse Video 2 from a single reference battle keyframe, extended and edited into a cohesive short narrative.
 
-— [Ozan Sihay (@ozansihay) on X](https://x.com/ozansihay/status/2133482022085812714), 2026-12-17
+— [@ozansihay on X](https://x.com/ozansihay/status/2133482022085812714), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

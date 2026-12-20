@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'Hyper-Real Handheld Street Clip With Native Audio': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meta Muse Video 2 is a bit scary because it is too real!
 
-— [gokaygokay (@gokayfem) on X](https://x.com/gokayfem/status/2133376479631143158), 2026-12-17
+— [@gokayfem on X](https://x.com/gokayfem/status/2133376479631143158), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

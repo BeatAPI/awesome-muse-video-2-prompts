@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 9:16 720p sequence inspired by 'Hyper-Realistic AI Studio Podcast Conversation Clip (30s)': 30-second vertical studio podcast clip with two hosts wearing broadcast microphones, natural conversational gestures, authentic lip-sync, and warm studio acoustics. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Everyone is cooked This podcast isn’t real No matter which gen you are You can no longer know what’s real Muse video 2 bends reality
 
-— [Stav Zilbershtein (@mightyking) on X](https://x.com/mightyking/status/2134014593743646893), 2026-12-18
+— [@mightyking on X](https://x.com/mightyking/status/2134014593743646893), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

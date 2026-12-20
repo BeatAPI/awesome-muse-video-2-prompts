@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Image -> Video Workflow). Reproducibl
 High-resolution 1:1 visual inspired by 'Same-Prompt Latency & Cost Study: Desk Robot Watering Plant': charming square macro photograph of a small brushed-metal desk robot gently watering a potted succulent on a sunlit wooden windowsill in crisp morning light. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Same prompt. Image: 15 seconds. Video: 2 minutes. I tested Muse Image 2 and Muse Video 2 with one prompt on December 18, 2026, Singapore time. Meta introduced both models on December 16, 2026. My prompt asked for a small desk robot watering a potted plant on a sunny windowsill in morning light. Image result: about 15 seconds, 1792 by 1344, usable on the first try Video result: about 1 minute 55 seconds of waiting, a 5.0 second clip Video export: 1280 by 720, 24 frames per second, audio track included, 4.87 MB Wait ratio: video took about 8 times as long as the image API price: $0.01 per ima...
 
-— [DFEY｜海外银行·VPS·AI 实测 (@SAMHE2) on X](https://x.com/SAMHE2/status/2133828094318567769), 2026-12-18
+— [@SAMHE2 on X](https://x.com/SAMHE2/status/2133828094318567769), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

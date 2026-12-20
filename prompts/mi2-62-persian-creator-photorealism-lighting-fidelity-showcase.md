@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Photorealism). Reproducible on BeatAP
 High-resolution 1:1 visual inspired by 'Persian Creator Photorealism & Lighting Fidelity Showcase': square photorealistic editorial portrait with rich directional lighting, refined skin texture, and natural color depth. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> این عکس‌ها با مدل جدید Muse Image 2 متا ساخته شدن. به نظرم نانو بنانا یه رقیب جدی پیدا کرده.
+> Creator showcase (2026-12-18, Photorealism) demonstrating Muse Image 2 (1:1) — Persian Creator Photorealism & Lighting Fidelity Showcase. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Ava Nikravesh (@itsavanik) on X](https://x.com/itsavanik/status/2133834677639057615), 2026-12-18
+— [@itsavanik on X](https://x.com/itsavanik/status/2133834677639057615), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

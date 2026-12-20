@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Multi-Shot). Reproducible on BeatAPI 
 Multi-shot 30s 16:9 720p narrative sequence inspired by 'Multi-Shot Continuity & Scene Transitions Showcase': open with an establishing wide shot, cut cleanly to mid-action character motion, and close on an expressive detail shot while maintaining consistent wardrobe, lighting, and synced dialogue/SFX.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meta just released Muse Video 2 and Muse Image 2. Video 2: multi-shot generation, video extension and plain-language video editing with synced native audio. Up to 30s from one prompt. Image 2 keeps identities consistent across edits. $0.08 per video second, $0.01 per image.
 
-— [Ozan (@OzanTRAI) on X](https://x.com/OzanTRAI/status/2133464920259727371), 2026-12-17
+— [@OzanTRAI on X](https://x.com/OzanTRAI/status/2133464920259727371), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

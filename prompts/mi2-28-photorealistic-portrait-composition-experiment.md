@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Photorealism). Reproducible on BeatAP
 Photorealistic 16:9 editorial photograph inspired by 'Photorealistic Portrait Composition Experiment': natural skin texture, authentic lens depth of field, physically plausible light falloff, and true-to-life material reflections.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > i used zuck’s own image model to give him another co-founder to screw over some of my Muse Image 2 experiments 🎬
 
-— [Burak Builds (@burakbuilds) on X](https://x.com/burakbuilds/status/2133392150469689717), 2026-12-17
+— [@burakbuilds on X](https://x.com/burakbuilds/status/2133392150469689717), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

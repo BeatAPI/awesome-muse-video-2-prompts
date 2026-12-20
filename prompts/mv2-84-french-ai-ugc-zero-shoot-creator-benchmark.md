@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Product Ad). Reproducible on BeatAPI 
 Cinematic 30s 9:16 720p sequence inspired by 'French AI UGC Zero-Shoot Creator Benchmark (74-Clip Test)': vertical European lifestyle UGC clip filmed like a casual smartphone story with synchronized spoken voice, natural gestures, and clean indoor daylight. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Bordel, l’AI UGC vient de passer un cap J’ai généré 74 vidéos avec Muse Video 2 pour tester ses limites. Zéro acteur. Zéro tournage. Même les voix sont générées. J’en ai fait une bibliothèque gratuite de 64 prompts pour que tu puisse faire pareil 👇 (À SAUVEGARDER)
+> French creator benchmark summarizing 74 Muse Video 2 UGC tests filmed with zero actors, zero physical shoots, and native synchronized speech.
 
-— [Mattioo (@Mattioo81) on X](https://x.com/Mattioo81/status/2134345126852059329), 2026-12-19
+— [@Mattioo81 on X](https://x.com/Mattioo81/status/2134345126852059329), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

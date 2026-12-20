@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Photorealism). Reproducible on BeatAP
 Photorealistic 16:9 editorial photograph inspired by 'Chinese Poster, Hand Realism, Counting & Infographic Test': natural skin texture, authentic lens depth of field, physically plausible light falloff, and true-to-life material reflections.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 今天 Muse 和 同期发布的新图片模型 都发布了新的图片模型 我刚试了一下，Muse 真的太强了 同一条提示词，两家各生成一张、不挑图不修图 结果有点意外：准确性两边全过，差距在质感 Meta 发了 Muse Image 2 其他厂商 发布了 同期图片模型 我出了 4 组提示词同题实测： 中文海报排版 写实人像手部 复杂指令计数 信息图数字 先说共同点，这代生图模型是真进化了： 海报四行中文，两边都一字不差 桌面恰好 7 件物品、位置全对，两边都做到了 咖啡因信息图 63/95/47/34mg，两边数字和条长都准确 差距在质感和设计完成度： 同期模型 海报大面积留红、标题小小一行，信息图就四根素条 Muse 标题书法大字、细节塞满，信息图自己补了份量说明和坐标轴 写实人像这组最接近， 同期模型 更像图库照片，Muse 环境叙事更强 最后那张咖啡的，muse 更是把细节把控极致，衍生出更多细节，包括饮品的图片
+> Creator showcase (2026-12-17, Photorealism) demonstrating Muse Image 2 (16:9) — Chinese Poster, Hand Realism, Counting & Infographic Test. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [白日梦想家(｡･･｡)💤 (@timliu92) on X](https://x.com/timliu92/status/2133424287424164341), 2026-12-17
+— [@timliu92 on X](https://x.com/timliu92/status/2133424287424164341), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

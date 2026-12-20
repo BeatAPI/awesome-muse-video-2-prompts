@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 10s 16:9 720p sequence inspired by 'Crypto & NFT Nostalgia Comedic Reaction Clip (10s)': punchy 10-second widescreen comedy skit with expressive character acting, natural indoor lighting, and sharp comedic audio timing. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Me buying NFTs in 2021 be like.... Haha. Btw Muse Video 2 is insane!
 
-— [Grateful Ape🍌 (@Gratefulape) on X](https://x.com/Gratefulape/status/2134399330215690473), 2026-12-19
+— [@Gratefulape on X](https://x.com/Gratefulape/status/2134399330215690473), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

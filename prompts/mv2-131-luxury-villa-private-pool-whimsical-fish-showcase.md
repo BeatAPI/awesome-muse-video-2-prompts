@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 22s 16:9 720p sequence inspired by 'Luxury Villa & Private Pool Whimsical Fish Showcase (22s)': 22-second widescreen whimsical photorealistic scene of a plump fish gliding happily through a sunlit luxury resort pool beside a marble villa with realistic water caustics and splash audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 给大肥鱼安排了顶级豪华别墅、私人泳池和奢华庭院。 别人养鱼是鱼缸，我直接让它住上了豪宅，鱼生巅峰！😂 🎬 本次生成参数 模型：Muse Video 2 分辨率：720P（1280×720） 视频时长：22秒 这次主要测试新模型的场景构建、画面细节和动态表现。 AI 视频又进步了，连鱼都开始住豪宅了！🤣
+> Creator showcase (2026-12-19, Cinematic Audio) demonstrating Muse Video 2 (16:9, 22s) — Luxury Villa & Private Pool Whimsical Fish Showcase (22s). Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [谢麦麦 (@Xiemaimai610) on X](https://x.com/Xiemaimai610/status/2134292732034388184), 2026-12-19
+— [@Xiemaimai610 on X](https://x.com/Xiemaimai610/status/2134292732034388184), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

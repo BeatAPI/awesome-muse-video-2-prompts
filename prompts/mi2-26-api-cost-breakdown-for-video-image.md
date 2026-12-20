@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Photo Edit). Reproducible on BeatAPI 
 Precision 16:9 photo edit inspired by 'API Cost Breakdown for Video & Image Production': apply the requested targeted visual change while strictly preserving the subject's identity, lighting continuity, background geometry, and fine textures from the input images.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > 🚨 Meta's Muse Video 2 costs 8 cents a second. Editing doubles the bill 😱 Muse Video 2 and Muse Image 2 landed Dec 16. Video runs 4 to 30 seconds at 720p with native audio. Image 2 is $0.01 an image 👀 I ran the bill from Meta's own API price list: 💸 Generate a 10s clip: $0.80 💸 Generate a 30s clip: $2.40 💸 Edit a 30s clip: $4.80, because input video is billed at $0.08/s too 💸 100 images: $1.00 The honest boundary: these are API prices. Meta has not announced consumer plan gating, so what it costs inside the app is still unknown 😤 Generate cheap, edit expensive. Would you still cut with it? 🤔...
 
-— [lei'zi (@lis1091fu) on X](https://x.com/lis1091fu/status/2133527376583709067), 2026-12-17
+— [@lis1091fu on X](https://x.com/lis1091fu/status/2133527376583709067), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

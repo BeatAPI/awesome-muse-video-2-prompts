@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Physics & VFX). Reproducible on BeatA
 High-coherence 30s 4:3 720p motion study inspired by 'Physics Coherence & Native SFX Launch Showcase': realistic material weight, fluid/fur dynamics, grounded contact physics, and crisp camera tracking with matched directional foley audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meta just launched Muse Video 2 (+ Muse Image 2). From single clips to whole stories: - Up to 30s per clip from one prompt, with synced sound - Extend any clip from its last frame, no visible cut - Edit look, camera, motion or sound - API: $0.08/sec video, $0.01/image
 
-— [alena (@ilexax) on X](https://x.com/ilexax/status/2133537176004796548), 2026-12-17
+— [@ilexax on X](https://x.com/ilexax/status/2133537176004796548), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

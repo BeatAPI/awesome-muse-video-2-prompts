@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Character Consistency). Reproducible 
 Reference-guided 17s 21:9 720p character sequence inspired by 'Widescreen 21:9 Character Continuity Film Clip': lock the subject's facial features, hair, and outfit from reference_images across dynamic camera tracking and natural movement with synchronized ambient audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse Video 2 is live!!! Supports generating from text and references (image, audio, video, or a combination), multi-turn, editing, extension. I'm thrilled and proud to be part of the team that brought this to life. Try it out on Muse. 🧵
+> Engineering team launch thread introducing Muse Video 2 with text and multi-reference conditioning (image, audio, video), multi-turn editing, and clip extension.
 
-— [Filip Radenovic (@filipradenovic) on X](https://x.com/filipradenovic/status/2133323759943856522), 2026-12-16
+— [@filipradenovic on X](https://x.com/filipradenovic/status/2133323759943856522), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

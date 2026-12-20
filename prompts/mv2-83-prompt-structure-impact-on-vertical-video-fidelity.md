@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 9:16 720p sequence inspired by 'Prompt Structure Impact on Vertical Video Fidelity': vertical narrative shot showcasing sharp lens direction, grounded fabric movement, realistic lighting falloff, and synchronized environmental foley. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > When using Muse video 2 The prompt makes all the difference between slop or top
 
-— [Ori Silver (@OriSilver) on X](https://x.com/OriSilver/status/2134336371326119961), 2026-12-19
+— [@OriSilver on X](https://x.com/OriSilver/status/2134336371326119961), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

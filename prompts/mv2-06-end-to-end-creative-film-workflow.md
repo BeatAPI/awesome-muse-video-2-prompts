@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Official Launch). Reproducible on Bea
 Cinematic 30s 16:9 720p showcase inspired by 'End-to-End Creative Film Workflow Showcase': sweeping establishing shot transitioning into intimate character action with cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Introducing Muse Video 2 and Muse Image 2, our most capable media models yet, built to take creation from initial ideas to complete films. Designed to work together across the full creative workflow: 🎬 Muse Video 2 brings multi-shot generation, seamless video extension, and natural-language video-to-video editing with synchronized native audio. 🖼️ Muse Image 2 advances text-to-image realism, precise single-image editing, and multi-turn identity preservation. We’re starting to roll out Muse Video 2 and Muse Image 2 in Meta Model API, @Muse, and across our apps. Learn more about these models...
 
-— [AI at Meta (@AIatMeta) on X](https://x.com/AIatMeta/status/2133323393197887676), 2026-12-16
+— [@AIatMeta on X](https://x.com/AIatMeta/status/2133323393197887676), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

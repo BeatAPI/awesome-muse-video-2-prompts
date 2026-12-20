@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Photorealism). Reproducible on BeatAP
 High-resolution 3:4 visual inspired by 'Coherent Tribal Tattoo Gamer Portrait (Best of 6 Rolls)': 3:4 photorealistic editorial portrait of a focused gamer under moody dual-tone desk lighting with crisp anatomical detail and coherent geometric tattoo art. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > How did this do using Muse Image 2? Tribal-tattoo gamer portrait — winner of six rolls, one coherent tribal design flowing neck to abdomen.
 
-— [SSG REAPER (@SSGREAPER_) on X](https://x.com/SSGREAPER_/status/2134520526865670344), 2026-12-20
+— [@SSGREAPER_ on X](https://x.com/SSGREAPER_/status/2134520526865670344), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

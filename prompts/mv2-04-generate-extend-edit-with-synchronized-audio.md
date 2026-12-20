@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Official Launch). Reproducible on Bea
 Cinematic 30s 16:9 720p showcase inspired by 'Generate, Extend & Edit With Synchronized Audio': sweeping establishing shot transitioning into intimate character action with cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > 🚨 MODEL LAUNCH 🚨 1/ muse video 2 & muse image 2 are here! the model now generates, extends & edits, with audio made alongside the picture. taking video generation from single clips to whole stories. check out this video that @henrydaubrez made:
 
-— [Alexandr Wang (@alexandr_wang) on X](https://x.com/alexandr_wang/status/2133321672648524212), 2026-12-16
+— [@alexandr_wang on X](https://x.com/alexandr_wang/status/2133321672648524212), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'Agent-Orchestrated Virtual Pop Star Music Video Showcase': 30-second widescreen music-video sequence featuring a hyper-realistic virtual pop star performing under concert stage lighting with crisp synchronized vocals and beat. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> DELIA by @delia_popstar For this video I coordinated swarms of agents to run over days to figure out how to make this as realistic as possible. The swarms used Grok @imagine, @Muse video 2 and Seedance
+> Multi-agent creative pipeline showcase for virtual pop artist @delia_popstar combining Muse Video 2 alongside other AI generation tools for hyper-realistic music-video visuals.
 
-— [Alesia (@sappyalien) on X](https://x.com/sappyalien/status/2134331750922981432), 2026-12-19
+— [@sappyalien on X](https://x.com/sappyalien/status/2134331750922981432), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

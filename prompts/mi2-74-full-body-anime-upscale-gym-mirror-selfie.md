@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Character Consistency). Reproducible 
 High-resolution 9:16 visual inspired by 'Full-Body Anime Upscale Gym Mirror Selfie Character Study': vertical full-body anime character illustration of an athletic original adult character taking a mirror selfie inside a sleek sunlit modern gym. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > How did this do using Muse Image 2? Anime gym mirror selfie — original adult character, full body head-to-toe, upscale gym.
 
-— [SSG REAPER (@SSGREAPER_) on X](https://x.com/SSGREAPER_/status/2134521499835129878), 2026-12-20
+— [@SSGREAPER_ on X](https://x.com/SSGREAPER_/status/2134521499835129878), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

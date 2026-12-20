@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Photorealism). Reproducible on BeatAP
 High-resolution 9:16 visual inspired by 'Low-Resolution Candid Nighttime Selfie Texture Study': low-resolution candid smartphone selfie of a calm young woman with dark hair and bangs looking directly at the lens under warm dim ambient interior lighting, subtle motion softness and authentic sensor grain. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > MUSE IMAGE 2 candid low-resolution nighttime selfie realism study with natural bangs, calm direct gaze, and warm ambient lighting.
 
-— [crate (@CratePW) on X](https://x.com/CratePW/status/2134421501801558022), 2026-12-19
+— [@CratePW on X](https://x.com/CratePW/status/2134421501801558022), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 8s 9:16 720p sequence inspired by 'Vertical Glass Elevator Descent to the Deep Sea': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 今夜は透明エレベーターに乗って、海底まで……夜を走るで初めて画面サイズ変えてみました。縦長。 今回Muse Video 2に作ってもらいましたが、夜を走る画風は元々作り込んであったので、前バージョンとの違いはそんなにありませんでしたね…。 夜を走る動画のコンセプトは近未来レトロ！夢の中のようなイメージです。 それじゃおやとぅみ。GN！
+> Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (9:16, 8s) — Vertical Glass Elevator Descent to the Deep Sea. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [みおこんぼ (@miokonboDaysAI) on X](https://x.com/miokonboDaysAI/status/2133566497641611720), 2026-12-17
+— [@miokonboDaysAI on X](https://x.com/miokonboDaysAI/status/2133566497641611720), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

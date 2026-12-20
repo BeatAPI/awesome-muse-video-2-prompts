@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Image -> Video Workflow). Reproducibl
 High-resolution 16:9 visual inspired by 'Production Workflow Guide: Separating AI Visuals From Post Titles': widescreen production pipeline visual showing clean text-free AI video keyframes paired with dedicated post-production graphic overlays. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 过去做 AI 短视频，最折磨人的从来不是“生成不了画面”，而是每 5 秒就换一张脸、换一套光、换个剪辑师。 12 月 16 日，Meta 正式发布 Muse Video 2 和 Muse Image 2，把单段视频生成上限拉到 30 秒，并且直接带上同步音画。 看完 Meta 官方公告，比起盯着宣传片惊叹，真正做内容和投放的人更应该先分清两件事：哪些是模型原生给出的硬能力，哪些仍然得靠自己的工作流兜底。 先把官方明确写进公告的 4 项原生能力摊开： 单段最长 30 秒、音画同步生成。对白、动作音效和画面节奏一起出，并且支持用一条需求拆成多场景自动拼合。 能“接着拍”。Muse Video 2 支持从已有片段续写，把原有动作、光影和声音顺下来；开新场景时，可以喂入参考图或参考视频来锁住人物和风格。 支持按关键帧时间戳定向微调。公告里举了一个很具体的用法：选中视频里的某个关键帧，直接告诉它“这里把光线调暖，然后切房间广角”，不用整段推倒重抽。 落地通道铺得很宽。除了 Muse 和 Meta AI，它同步接入了 Instagram、Edits、WhatsApp、Messenger，商用侧进入 Meta Advantage+ creative 和 Ads Creative Studio，开发者也能通过 Meta Model API 和 Muse Code 调用。同时，所有通过 Mus...
+> Creator showcase (2026-12-18, Image -> Video Workflow) demonstrating Muse Image 2 (16:9) — Production Workflow Guide: Separating AI Visuals From Post Titles. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [MaNia (@vipxpf) on X](https://x.com/vipxpf/status/2133949425785688095), 2026-12-18
+— [@vipxpf on X](https://x.com/vipxpf/status/2133949425785688095), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

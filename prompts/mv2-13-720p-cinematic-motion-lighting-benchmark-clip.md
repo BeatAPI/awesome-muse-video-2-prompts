@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 1:1 720p sequence inspired by '720p Cinematic Motion & Lighting Benchmark Clip': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse video 2 vs other video models 难怪前两天服务器崩那么惨，Muse Video 2 刚发直接屠榜，$0.08/秒这质量
+> Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (1:1, 30s) — 720p Cinematic Motion & Lighting Benchmark Clip. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Levi 卧云 (@Leviwoyun) on X](https://x.com/Leviwoyun/status/2133403684302405986), 2026-12-17
+— [@Leviwoyun on X](https://x.com/Leviwoyun/status/2133403684302405986), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

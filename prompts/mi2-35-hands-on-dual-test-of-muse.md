@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Photo Edit). Reproducible on BeatAPI 
 Precision 16:9 photo edit inspired by 'Hands-On Dual Test of Muse Image 2 & Video 2': apply the requested targeted visual change while strictly preserving the subject's identity, lighting continuity, background geometry, and fine textures from the input images.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > @muse Just tested Muse Image 2 & Video 2. Only gave her one qipao portrait as reference and didn't ask for an outfit change—she proactively switched into a maid outfit to bring me breakfast with synced voice & rock-solid character consistency. Literally only missing a @UnitreeRobotics body now.
 
-— [Buadinen (@dalao10944075) on X](https://x.com/dalao10944075/status/2133372298120114402), 2026-12-17
+— [@dalao10944075 on X](https://x.com/dalao10944075/status/2133372298120114402), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

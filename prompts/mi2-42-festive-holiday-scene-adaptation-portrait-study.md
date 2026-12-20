@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Photorealism). Reproducible on BeatAP
 High-resolution 9:16 visual inspired by 'Festive Holiday Scene Adaptation Portrait Study': cozy vertical winter holiday portrait bathed in warm fairy-light bokeh, soft knit textures, and delicate cinematic color grading. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 金曜終了〜おやすみなさい🌙 Muse Image 2お試し中🤔 Keiさんのプロンプトをお借りして、 Museでクリスマスシーンに変更してみました🎄 別モデル用のプロンプトですが、Muse Image 2 でも素敵なイメージになります✨ 公開してくれてありがとうございます🥰
+> Creator showcase (2026-12-18, Photorealism) demonstrating Muse Image 2 (9:16) — Festive Holiday Scene Adaptation Portrait Study. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [ヒロNe｜AIイラスト (@glum_ai) on X](https://x.com/glum_ai/status/2133917521170629022), 2026-12-18
+— [@glum_ai on X](https://x.com/glum_ai/status/2133917521170629022), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

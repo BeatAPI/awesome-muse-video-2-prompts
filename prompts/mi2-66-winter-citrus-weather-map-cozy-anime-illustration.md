@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Stylized Art). Reproducible on BeatAP
 High-resolution 4:3 visual inspired by 'Winter Citrus Weather-Map Cozy Anime Illustration': charming 4:3 cozy anime illustration of a cheerful streamer arranging bright tangerines into swirling weather-map spirals and star patterns on a warm winter desk. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> みかんのお天気大予想！ #空瑠璃羽奏 #MuseImage2 #aiart 冬の夜配信でみかんを天気図に並べたら渦になり、最後は星形に並んで食べる話 （都合により、Muse Image 2 に変更しています）
+> Creator showcase (2026-12-19, Stylized Art) demonstrating Muse Image 2 (4:3) — Winter Citrus Weather-Map Cozy Anime Illustration. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [まゆひらa (@riddi0908) on X](https://x.com/riddi0908/status/2134235250352111617), 2026-12-19
+— [@riddi0908 on X](https://x.com/riddi0908/status/2134235250352111617), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Image -> Video Workflow). Reproducibl
 High-resolution 16:9 visual inspired by 'Meta December 2026 Multimodal Release Timeline Summary': clean widescreen timeline infographic mapping December 2026 text, image, video, and realtime voice model launches. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 不是， Muse 又在冲 KPI 了？？ 12/08｜Muse Ember 1.1（低成本推理） 12/16｜Muse Image 2（图像生成） 12/16｜Muse Video 2（视频生成） 12/17｜Muse Realtime Voice 1.0（实时语音） 10 天连发 4 款模型，文本、图像、视频、语音全部覆盖了… 小扎这是打算在年底把欠了一整年的作业全补上啊？？Σ(ﾟдﾟlll)
+> Creator showcase (2026-12-18, Image -> Video Workflow) demonstrating Muse Image 2 (16:9) — Meta December 2026 Multimodal Release Timeline Summary. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Patrick 老派 (@laopai1990) on X](https://x.com/laopai1990/status/2133747975948321086), 2026-12-18
+— [@laopai1990 on X](https://x.com/laopai1990/status/2133747975948321086), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Character Consistency). Reproducible 
 Cinematic 16s 16:9 720p sequence inspired by '720p Synced-Audio Character Identity Lock Showcase (16s)': 16-second widescreen sequence locking a single protagonist's facial features and wardrobe across multiple camera movements with synchronized audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 神了，🔥🔥Muse 更新视频模型啦！ 人物一致性拉满不崩！！！ App里能直接用！！ 新视频模型名字叫 Muse Video 2 一次能生成 4-30s视频 带同步声音，720p
+> Creator showcase (2026-12-17, Character Consistency) demonstrating Muse Video 2 (16:9, 16s) — 720p Synced-Audio Character Identity Lock Showcase (16s). Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [HoneyBiu (@HoneyBiu) on X](https://x.com/HoneyBiu/status/2133385971836105157), 2026-12-17
+— [@HoneyBiu on X](https://x.com/HoneyBiu/status/2133385971836105157), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

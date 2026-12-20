@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Physics & VFX). Reproducible on BeatA
 High-coherence 10s 1:1 720p motion study inspired by 'Realistic Fur Physics & Grounded Motion Study': realistic material weight, fluid/fur dynamics, grounded contact physics, and crisp camera tracking with matched directional foley audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Same prompt. Muse Video 2 vs another video model 🎬 🔝 Top: Muse Video 2 ⬇️ Bottom: another video model 🧸 Muse goes for real fur, real weight and a natural step forward ✨ Astra keeps it cute 3D animated 🔋 Making the Muse clip didn't even use 1% of my usage My take: Muse Video 2 is a massive step up. A clip this real for under 1% is wild 🔥
 
-— [Magnus (@mKLAPPEREN_) on X](https://x.com/mKLAPPEREN_/status/2133483783529615777), 2026-12-17
+— [@mKLAPPEREN_ on X](https://x.com/mKLAPPEREN_/status/2133483783529615777), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

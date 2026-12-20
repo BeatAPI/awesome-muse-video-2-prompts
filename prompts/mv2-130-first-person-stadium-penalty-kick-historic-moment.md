@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 19s 4:3 720p sequence inspired by 'First-Person Stadium Penalty Kick Historic Moment (4:3)': 19-second 4:3 first-person football penalty kick sequence under floodlights with dramatic crowd roar, referee whistle, and crisp ball strike audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> O "an" Popescu'nun gözünden son penaltı. Meta Muse Video 2 ile ürettim. İlk 12 saniye fena değil.
+> Turkish creator 4:3 first-person football penalty kick recreation generated with Muse Video 2 highlighting the opening 12 seconds of stadium motion and audio.
 
-— [sistem analisti (@gefeye) on X](https://x.com/gefeye/status/2134272633063797149), 2026-12-19
+— [@gefeye on X](https://x.com/gefeye/status/2134272633063797149), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

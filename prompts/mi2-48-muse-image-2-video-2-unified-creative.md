@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Image -> Video Workflow). Reproducibl
 High-resolution 4:3 visual inspired by 'Muse Image 2 & Video 2 Unified Creative Agent Launch Brief': clean editorial launch visual illustrating text-to-image concept art feeding directly into multi-scene animated video stories. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse Video 2 and Muse Image 2 Launch Meta announced image and video generation for its Muse agent. CEO Mark Zuckerberg revealed the update in a social media post on Wednesday. Two new models power the features: Muse Video 2 and Muse Image 2. Both models were developed by Meta Superintelligence Labs. Users can create and edit videos and images from prompts inside the Muse app. The video model generates clips up to 30 seconds long. Meta says Muse can string micro-videos into a longer narrative and keep characters consistent across scenes. Generated media can be shared across Meta platforms an...
 
-— [Apollo (@ApollonVisual) on X](https://x.com/ApollonVisual/status/2133523044417110475), 2026-12-17
+— [@ApollonVisual on X](https://x.com/ApollonVisual/status/2133523044417110475), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

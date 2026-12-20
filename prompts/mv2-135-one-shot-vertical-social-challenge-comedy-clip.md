@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 15s 9:16 720p sequence inspired by 'One-Shot Vertical Social Challenge Comedy Clip (15s)': 15-second vertical handheld comedy challenge clip with authentic crowd reactions, lively pacing, and punchy synchronized audio. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Here is another example. One shotted this viral slap challenge video with Meta Muse Video 2.
 
-— [studio tool (@Manto_ai) on X](https://x.com/Manto_ai/status/2134276278115262501), 2026-12-19
+— [@Manto_ai on X](https://x.com/Manto_ai/status/2134276278115262501), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Image -> Video Workflow). Reproducibl
 High-resolution 16:9 visual inspired by 'Cross-Surface Distribution & 30s Synced Media Release Summary': crisp widescreen editorial showcase frame highlighting character reference consistency and natural cinematic lighting for multi-scene video extensions. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meta's new video model makes clips up to 30 seconds long, with audio synced to what's happening on screen. Muse Video 2 and Muse Image 2 launched Wednesday, per Meta and The Verge. One prompt can become a multi-scene video, clips can be extended while keeping motion, lighting and audio, and reference images help hold characters steady. The bigger story is distribution: Instagram and Edits get effects built on it, the image model lands in WhatsApp, and developers get both through Meta's API. In AI video, does clip length or distribution win?
 
-— [Marco Cerux (@MarcoCerux) on X](https://x.com/MarcoCerux/status/2133688699460211017), 2026-12-17
+— [@MarcoCerux on X](https://x.com/MarcoCerux/status/2133688699460211017), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

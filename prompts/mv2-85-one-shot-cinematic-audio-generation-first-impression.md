@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'One-Shot Cinematic Audio Generation First Impression': widescreen 30-second atmospheric narrative scene rendered in a single pass with fluid camera glide, cohesive lighting, and rich synchronized ambient sound. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse好啊，Muse 得用 刚刚无聊试了一下 Muse Video 2 一次直接出，感觉还不错 提示词我放评论区，需要自取
+> Creator showcase (2026-12-19, Cinematic Audio) demonstrating Muse Video 2 (16:9, 30s) — One-Shot Cinematic Audio Generation First Impression. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [okz okz (@okz_mo) on X](https://x.com/okz_mo/status/2134364477521121485), 2026-12-19
+— [@okz_mo on X](https://x.com/okz_mo/status/2134364477521121485), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

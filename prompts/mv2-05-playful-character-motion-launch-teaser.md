@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Official Launch). Reproducible on Bea
 Cinematic 30s 16:9 720p showcase inspired by 'Playful Character Motion Launch Teaser': sweeping establishing shot transitioning into intimate character action with cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > muse video 2 and muse image 2 out now enjoy this cuteness overload:)
 
-— [Alexandr Wang (@alexandr_wang) on X](https://x.com/alexandr_wang/status/2133327148090085773), 2026-12-16
+— [@alexandr_wang on X](https://x.com/alexandr_wang/status/2133327148090085773), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

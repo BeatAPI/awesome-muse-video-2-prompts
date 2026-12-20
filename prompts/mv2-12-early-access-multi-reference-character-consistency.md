@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Character Consistency). Reproducible 
 Reference-guided 30s 16:9 720p character sequence inspired by 'Early-Access Multi-Reference Character Consistency Test': lock the subject's facial features, hair, and outfit from reference_images across dynamic camera tracking and natural movement with synchronized ambient audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meta just dropped Muse Video 2 and I've spent the last few days testing it in early access.. and now I can tell you the AI video race just got a lot more interesting! What makes it different + my full workflow for creating music videos like this one 👇 What stood out to me: • This model is genuinely smart. It can actually solve problems on its own (I'll show you some examples soon) • Spatial understanding unlike anything I've seen in other video models • Incredible understanding of culture and time periods. Everything feels authentic and in the right place. No weird artifacts • Huge potentia...
 
-— [TechHalla (@techhalla) on X](https://x.com/techhalla/status/2133323010308477261), 2026-12-16
+— [@techhalla on X](https://x.com/techhalla/status/2133323010308477261), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

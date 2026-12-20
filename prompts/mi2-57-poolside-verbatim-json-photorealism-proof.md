@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Infographic & Text). Reproducible on 
 High-resolution 9:16 visual inspired by 'Poolside Verbatim-JSON Photorealism Proof': sun-drenched vertical poolside lifestyle photograph generated from a structured JSON prompt featuring shimmering turquoise water reflections and natural summer sunlight. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > How did this do using Muse Image 2? Poolside verbatim-JSON proof — full prompt in the replies. [PJ-2134261702250156428]
 
-— [SSG REAPER (@SSGREAPER_) on X](https://x.com/SSGREAPER_/status/2134532919591137493), 2026-12-20
+— [@SSGREAPER_ on X](https://x.com/SSGREAPER_/status/2134532919591137493), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

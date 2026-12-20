@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Cinematic Audio). Reproducible on Bea
 Cinematic 10s 16:9 720p sequence inspired by 'Atmospheric Cinema Clip With Synced Ambient Sound': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > muse video 2 and muse image 2 today.
 
-— [Michelle Ko (@michelleekokoko) on X](https://x.com/michelleekokoko/status/2133325720600629273), 2026-12-16
+— [@michelleekokoko on X](https://x.com/michelleekokoko/status/2133325720600629273), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

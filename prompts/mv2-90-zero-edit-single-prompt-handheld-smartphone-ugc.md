@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Product Ad). Reproducible on BeatAPI 
 Cinematic 29s 9:16 720p sequence inspired by 'Zero-Edit Single-Prompt Handheld Smartphone UGC Clip': raw unedited 9:16 handheld phone video of a creator speaking candidly in natural daylight with realistic eye contact and ambient room tone. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meta's Muse Video 2 did this from one prompt. One shot. Text straight to video. No edit pass. UGC this clean is getting hard to separate from a real phone clip.
 
-— [JustFresh AI (@JustFreshAI) on X](https://x.com/JustFreshAI/status/2134323658445181277), 2026-12-19
+— [@JustFreshAI on X](https://x.com/JustFreshAI/status/2134323658445181277), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

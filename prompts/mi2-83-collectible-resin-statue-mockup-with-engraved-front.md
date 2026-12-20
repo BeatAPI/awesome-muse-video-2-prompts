@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Stylized Art). Reproducible on BeatAP
 High-resolution 3:4 visual inspired by 'Collectible Resin Statue Mockup With Engraved Front Plaque': 3:4 studio macro photograph of a detailed painted resin collectible figurine standing on a dark stone plinth with a crisp metallic front nameplate under museum spotlighting. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > How did this do using Muse Image 2? SSG REAPER collectible statue — front plaque reads * SSG REAPER *.
 
-— [SSG REAPER (@SSGREAPER_) on X](https://x.com/SSGREAPER_/status/2134523299044749400), 2026-12-20
+— [@SSGREAPER_ on X](https://x.com/SSGREAPER_/status/2134523299044749400), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

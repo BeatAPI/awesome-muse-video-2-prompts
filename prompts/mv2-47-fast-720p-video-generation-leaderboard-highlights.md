@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Cinematic Audio). Reproducible on Bea
 Cinematic 29s 16:9 720p sequence inspired by 'Fast 720p Video Generation & Leaderboard Highlights': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meta dropped Muse Video 2 and Muse Image 2 🔥 - Faster and better than 46 other video models - Beats other video models, other video models and other leading video models - Cost $0.01/image, ~5x cheaper than other image models
 
-— [Vishal Singh (@vishalsingh2972) on X](https://x.com/vishalsingh2972/status/2133336126509453456), 2026-12-16
+— [@vishalsingh2972 on X](https://x.com/vishalsingh2972/status/2133336126509453456), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

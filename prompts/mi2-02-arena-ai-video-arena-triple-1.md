@@ -16,11 +16,11 @@ Verified X sighting (2026-12-16, category: Benchmark Leaderboard). Reproducible 
 High-precision 16:9 visual benchmark showcase inspired by 'Arena.ai Video Arena Triple #1 Announcement': photorealistic lighting, crisp text legibility, and accurate multi-object composition.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Big news: There is a new #1 in the Video Arena, Muse Video 2 by @AIatMeta! - #1 in Text-to-Video with 1595 pts: +56 ahead of other leading video models at #2 - #1 in Image-to-Video with 1580 pts: +72 ahead of other leading video models at #2 - #1 in Video Edit with 1451 pts: +27 ahead of other video models at #2 Stay tuned for Muse Video 2’s median cost per task, and scores for Muse Image 2 coming soon! Congrats to the team @AIatMeta on this release!
 
-— [Arena.ai (@arena) on X](https://x.com/arena/status/2133330905263702017), 2026-12-16
+— [@arena on X](https://x.com/arena/status/2133330905263702017), 2026-12-16
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Stylized Art). Reproducible on BeatAP
 High-resolution 9:16 visual inspired by 'Levitating Sorceress Over Cloud Sea With Circling Cranes': ethereal vertical fantasy illustration of a sorceress levitating calmly above a sunlit sea of clouds with white cranes circling in graceful formations and flowing embroidered robes. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > How did this do using Muse Image 2? Two takes on one verbatim prompt — a sorceress levitating over a sea of clouds, cranes circling.
 
-— [SSG REAPER (@SSGREAPER_) on X](https://x.com/SSGREAPER_/status/2134521053510807824), 2026-12-20
+— [@SSGREAPER_ on X](https://x.com/SSGREAPER_/status/2134521053510807824), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

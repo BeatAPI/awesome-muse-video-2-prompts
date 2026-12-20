@@ -16,11 +16,11 @@ Verified X sighting (2026-12-20, category: Stylized Art). Reproducible on BeatAP
 High-resolution 3:4 visual inspired by 'Cozy Oversized Knit Sweater Anime Still With Three Kittens': 3:4 cozy anime illustration of a smiling young woman in a chunky cream oversized knit sweater surrounded by three playful kittens in warm afternoon sunlight. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > How did this do using Muse Image 2? Kitten sweater — cozy anime still, one adult woman, three kittens, oversized knit.
 
-— [SSG REAPER (@SSGREAPER_) on X](https://x.com/SSGREAPER_/status/2134522849176224209), 2026-12-20
+— [@SSGREAPER_ on X](https://x.com/SSGREAPER_/status/2134522849176224209), 2026-12-20
 
 ## Reproduce via BeatAPI (cURL)
 

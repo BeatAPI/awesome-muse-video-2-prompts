@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 4s 9:16 720p sequence inspired by 'First Look at Muse Video 2 Motion Pipeline': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse Image 2 きたかな？
+> Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (9:16, 4s) — First Look at Muse Video 2 Motion Pipeline. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [蕾(ライ)@AI創作 (@rai_kotonoha) on X](https://x.com/rai_kotonoha/status/2133478437453226180), 2026-12-17
+— [@rai_kotonoha on X](https://x.com/rai_kotonoha/status/2133478437453226180), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

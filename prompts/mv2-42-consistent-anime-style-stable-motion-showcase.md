@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Character Consistency). Reproducible 
 Reference-guided 30s 16:9 720p character sequence inspired by 'Consistent Anime Style & Stable Motion Showcase': lock the subject's facial features, hair, and outfit from reference_images across dynamic camera tracking and natural movement with synchronized ambient audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse video 2 在画风一致性、稳定性上非常出色，能做出原动漫的感觉 风格化达不到 other video models 的水平，但提示词 prompt 写好了也够用，$0.08/秒性价比挺高了，也难怪能霸榜呢 强烈建议使用 an image model 出首帧图定风格
+> Creator showcase (2026-12-17, Character Consistency) demonstrating Muse Video 2 (16:9, 30s) — Consistent Anime Style & Stable Motion Showcase. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Levi 卧云 (@Leviwoyun) on X](https://x.com/Leviwoyun/status/2133490634736513199), 2026-12-17
+— [@Leviwoyun on X](https://x.com/Leviwoyun/status/2133490634736513199), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

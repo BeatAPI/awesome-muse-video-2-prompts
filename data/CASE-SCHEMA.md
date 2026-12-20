@@ -16,7 +16,8 @@ Every showcase entry in `data/cases.json` follows this schema so `node scripts/b
 | `authorDisplayName` | `string` | Yes | Original creator display name. |
 | `source` | `object` | Yes | `{ "kind": "x", "name": "X (@handle)", "url": "https://x.com/<handle>/status/<id>" }` — original `x.com` post URL only. |
 | `sourceDateUtc` | `string` | Yes | UTC post date (`YYYY-MM-DD`). |
-| `duration` | `string` | Yes | `"4s"`–`"30s"` for `Muse Video 2`; `""` for `Muse Image 2`. |
+| `duration` | `string` | Yes | Display duration: `"4s"`–`"30s"` for `Muse Video 2`; `""` for `Muse Image 2`. |
+| `duration_sec` | `integer \| null` | Yes | Machine-readable duration: integer `4`–`30` for `Muse Video 2`; `null` for `Muse Image 2` (aligned 1:1 with `sightings.jsonl`). |
 | `aspectRatio` | `string` | Yes | Video 2: `21:9\|16:9\|4:3\|1:1\|3:4\|9:16`. Image 2: `auto\|1:1\|16:9\|9:16\|4:3\|3:4`. |
 | `mediaUrl` | `string` | Yes | Permanent R2 WebP thumbnail URL (`https://cdn.beatapi.io/...`), required for all 234 entries. |
 | `prompt` | `string` | Yes | Reproducible prompt text (1–5000 chars) compatible with BeatAPI live endpoints. |

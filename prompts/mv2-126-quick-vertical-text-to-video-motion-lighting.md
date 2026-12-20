@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 10s 9:16 720p sequence inspired by 'Quick Vertical Text-to-Video Motion & Lighting Test (10s)': 10-second vertical pure text-to-video scene featuring fluid motion, warm cinematic color grading, and matched environmental sound. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > quick tests w/meta muse video 2 T2V 🔥
 
-— [Salma (@Salmaaboukarr) on X](https://x.com/Salmaaboukarr/status/2133661659725959263), 2026-12-17
+— [@Salmaaboukarr on X](https://x.com/Salmaaboukarr/status/2133661659725959263), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

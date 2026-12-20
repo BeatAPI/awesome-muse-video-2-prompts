@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Infographic & Text). Reproducible on 
 Editorial 16:9 high-resolution infographic and typography render inspired by 'Text-to-Image Typography & Detail Fidelity Test': razor-sharp legible lettering, structured visual hierarchy, accurate data labels, balanced margins, and crisp studio finish.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > New @Muse Image 2: text to image tested. @Meta #MuseImage2 #MuseAI #TextToImage Prompt below 👇
 
-— [Jino Sabu (@JinoSabu1999) on X](https://x.com/JinoSabu1999/status/2133384197771571521), 2026-12-17
+— [@JinoSabu1999 on X](https://x.com/JinoSabu1999/status/2133384197771571521), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'Complex Human Emotion & Micro-Expression Close-Up Study': intimate 30-second widescreen character close-up study capturing subtle emotional shifts, authentic eye movement, soft cinema lighting, and quiet breathing acoustics. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > This is beyond realism I've been testing Muse Video 2 with complex human emotions, and the level of emotional depth is genuinely impressive
 
-— [Amira Zairi (@azed_ai) on X](https://x.com/azed_ai/status/2134288677107019797), 2026-12-19
+— [@azed_ai on X](https://x.com/azed_ai/status/2134288677107019797), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

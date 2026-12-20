@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Anime & Stylized). Reproducible on Be
 Cinematic 6s 3:4 720p sequence inspired by 'Anime Character Recovery Behind Cargo Container (6s)': 6-second 3:4 dramatic anime shot of an illustrated heroine catching her breath behind an industrial shipping container before standing back up with crisp wind and footstep sound. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> あのときの回復シーン、 Muse Video 2で動画にできるようになったみたい🎬 コンテナの陰で息を整えて、 また立ち上がるところまで。 #AIイラスト
+> Creator showcase (2026-12-19, Anime & Stylized) demonstrating Muse Video 2 (3:4, 6s) — Anime Character Recovery Behind Cargo Container (6s). Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [あおいろ (@aoiro5079) on X](https://x.com/aoiro5079/status/2134324502570172681), 2026-12-19
+— [@aoiro5079 on X](https://x.com/aoiro5079/status/2134324502570172681), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

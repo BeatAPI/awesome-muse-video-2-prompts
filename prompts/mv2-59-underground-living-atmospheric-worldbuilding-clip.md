@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 9:16 720p sequence inspired by 'Underground Living: Atmospheric Worldbuilding Clip': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Underground Living - Muse Video 2
 
-— [𝕁𝕦𝕝𝕚𝕒𝕟 ℂ (@Julianc_AI) on X](https://x.com/Julianc_AI/status/2133561176223326623), 2026-12-17
+— [@Julianc_AI on X](https://x.com/Julianc_AI/status/2133561176223326623), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

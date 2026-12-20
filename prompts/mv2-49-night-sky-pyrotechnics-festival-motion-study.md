@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 10s 16:9 720p sequence inspired by 'Night Sky Pyrotechnics Festival Motion Study': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse image 2 / video2なかなかいいのでは。 しかし、なぜか夕日がガードされてしまうので、花火大会にしてもらうと通った。ルールが全くわからん
+> Creator showcase (2026-12-17, Cinematic Audio) demonstrating Muse Video 2 (16:9, 10s) — Night Sky Pyrotechnics Festival Motion Study. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [あうぇっど (@Awed_Urshy) on X](https://x.com/Awed_Urshy/status/2133392682051674478), 2026-12-17
+— [@Awed_Urshy on X](https://x.com/Awed_Urshy/status/2133392682051674478), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Photorealism). Reproducible on BeatAP
 High-resolution 16:9 visual inspired by 'Clean Widescreen Photorealism & Lighting Coherence Sample': widescreen cinematic photorealistic frame with crisp architectural lighting, natural human proportions, and realistic atmospheric depth. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > @SophieNavarrett Muse Image 2
 
-— [Yash (@yash__patidar_) on X](https://x.com/yash__patidar_/status/2133863791465304084), 2026-12-18
+— [@yash__patidar_ on X](https://x.com/yash__patidar_/status/2133863791465304084), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

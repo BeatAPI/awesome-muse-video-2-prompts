@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Infographic & Text). Reproducible on 
 Editorial 16:9 high-resolution infographic and typography render inspired by 'Release Summary: Specs, Benchmarks & API Pricing': razor-sharp legible lettering, structured visual hierarchy, accurate data labels, balanced margins, and crisp studio finish.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Meta released Muse Video 2 and Muse Image 2 on Dec 16, and the early leaderboard results are strong for video. What Meta says is new: - Muse Video 2 makes clips up to 30 seconds with audio synced to the action. It can build a multi-scene video from one request, extend a clip while carrying on the motion, lighting, and audio, and edit video from plain-language instructions. - Muse Image 2 improves realism and editing, and Meta says it keeps a person's identity across multiple edit turns. The outside checks: - Arena: Muse Video 2 is #1 in Text-to-Video (1,595, 56 points ahead of other leading...
 
-— [Meng AI (@qinmeng827) on X](https://x.com/qinmeng827/status/2133416906832891904), 2026-12-17
+— [@qinmeng827 on X](https://x.com/qinmeng827/status/2133416906832891904), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

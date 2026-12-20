@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Product Ad). Reproducible on BeatAPI 
 Commercial 10s 16:9 720p product showcase inspired by 'AI Music Video Multi-Shot Choreography Potential': crisp studio and lifestyle lighting preserving packaging details and talent continuity across smooth camera sweeps, paired with punchy synchronized SFX and voice ambience.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > A lot of great AI music videos are coming! I'm sure of it now! Tested Meta's Muse Video 2. Took a song from my stash and shot just the chorus. I threw shots of different difficulty at it on purpose: a basement band, a night street, an underpass, a rooftop. Different light, different conditions, a lot of movement. The model holds all of it really well. The motion is VERY good. And it all looks great, as long as you follow the guide. The trick: every musician gets his own audio track. Drums → the drummer. Guitar → the guitarist. Vocal → the singer. How it went: — Lip sync: VERY good. — Drums:...
 
-— [Alex | TCTR (@Alex_TCTR) on X](https://x.com/Alex_TCTR/status/2133359897743954140), 2026-12-17
+— [@Alex_TCTR on X](https://x.com/Alex_TCTR/status/2133359897743954140), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

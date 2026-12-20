@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Cinematic Audio). Reproducible on Bea
 Cinematic 28s 16:9 720p sequence inspired by 'Teddy's Home Tour: Playful Character Walkthrough (28s)': 28-second widescreen comedic home-tour video hosted by an animated teddy bear walking viewers through a cozy living room with playful synced commentary. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Teddy wants to show you his crib! *made with Muse Video 2
 
-— [Rich Silver (@RichSilver) on X](https://x.com/RichSilver/status/2134328714905219306), 2026-12-19
+— [@RichSilver on X](https://x.com/RichSilver/status/2134328714905219306), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

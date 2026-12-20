@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'High-Energy Action & Cinematic Lighting Showcase': dynamic 30-second widescreen cinematic action sequence with sweeping tracking shots, crisp contrast, and impactful spatial sound effects. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > BREAKING: Muse Video 2 is cooking all the opps. Meta is so seriously back
 
-— [Ranju (@whatRanjuSaid) on X](https://x.com/whatRanjuSaid/status/2133405339748126733), 2026-12-17
+— [@whatRanjuSaid on X](https://x.com/whatRanjuSaid/status/2133405339748126733), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

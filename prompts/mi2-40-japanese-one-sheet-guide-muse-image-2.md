@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Image -> Video Workflow). Reproducibl
 High-resolution 16:9 visual inspired by 'Japanese One-Sheet Guide: Muse Image 2 & Video 2 Capabilities': clean high-contrast Japanese editorial infographic layout summarizing multi-reference image synthesis, natural-language editing, and storyboard workflows. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 【速報】Metaの「Muse Code」で音声付きの動画まで作れるようになった！！ 動画生成はガチでえぐいぞ！！ しかも画像生成は1枚約1.5円。 動画生成は10秒約120円。 これ、個人開発してる人はかなり嬉しいアップデートでは、、、笑 今回Metaから発表されたのは、 ・Muse Image 2（画像生成AI） ・Muse Video 2（動画生成AI） この2つがMeta Model APIとMuse Codeから使えるようになりました！ 名前が似ててややこしいので、何ができるのか、料金、活用方法、実際に使えるプロンプトまで1枚の図にまとめました👇 ━━━━━━━━━━━━━━ ① Muse Image 2 ━━━━━━━━━━━━━━ Metaの最新画像生成AI。 ・最大10枚の参照画像を組み合わせる ・同じキャラクターで表情や衣装を変更 ・人物や商品を維持して背景を変更 ・自然言語による部分修正 ・図解やインフォグラフィックの作成 ・サムネイルや広告画像の制作 ・動画用の絵コンテ作成 ・一度に最大10枚の画像生成 しかもAPI料金は、 1枚 → 約1.5円 100枚 → 約150円 1,000枚 → 約1,500円 この金額なら、画像を大量に生成してAIに評価させ、良いものだけ採用する仕組みも作れそう。 ━━━━━━━━━━━━━━ ② Muse Video 2 ━...
+> Creator showcase (2026-12-17, Image -> Video Workflow) demonstrating Muse Image 2 (16:9) — Japanese One-Sheet Guide: Muse Image 2 & Video 2 Capabilities. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [ジョイ｜AI最新情報を発信 (@_made_by_joy) on X](https://x.com/_made_by_joy/status/2133370137608847865), 2026-12-17
+— [@_made_by_joy on X](https://x.com/_made_by_joy/status/2133370137608847865), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

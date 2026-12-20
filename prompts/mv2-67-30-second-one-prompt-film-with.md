@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Physics & VFX). Reproducible on BeatA
 High-coherence 30s 9:16 720p motion study inspired by '30-Second One-Prompt Film With Synchronized Sound': realistic material weight, fluid/fur dynamics, grounded contact physics, and crisp camera tracking with matched directional foley audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse Video 2 is HERE! 🤯 30 sec video + sound from 1 prompt. No editing. No camera. Just type and Meta makes a film. #musevideo2 #meta #ai #animation #tech Muse Video 2, Meta Muse Video 2, What is Muse Video 2, Muse AI, Meta AI Video, Text to Video AI
 
-— [Laxmipathy (@luck_pathY5) on X](https://x.com/luck_pathY5/status/2133445053871796596), 2026-12-17
+— [@luck_pathY5 on X](https://x.com/luck_pathY5/status/2133445053871796596), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

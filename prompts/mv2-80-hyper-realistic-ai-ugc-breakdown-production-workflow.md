@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Product Ad). Reproducible on BeatAPI 
 Cinematic 30s 1:1 720p sequence inspired by 'Hyper-Realistic AI UGC Breakdown & Production Workflow': square-frame creator review clip shot in natural daylight with realistic handheld micro-shake, authentic speech cadence, and subtle room acoustics. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> Muse video 2 is insane learn how to mark Hyper realistic AI UGC with it It is a sora 2 moment only better Read the full breakdown and prompts below 👇
+> Creator breakdown demonstrating how to prompt hyper-realistic AI UGC commercials with Muse Video 2, noting a step-change jump in realism over prior video models.
 
-— [Ori Silver (@OriSilver) on X](https://x.com/OriSilver/status/2133746525041758393), 2026-12-18
+— [@OriSilver on X](https://x.com/OriSilver/status/2133746525041758393), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

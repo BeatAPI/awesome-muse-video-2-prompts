@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 30s 16:9 720p sequence inspired by 'Chill Visual Mood Piece (Image 2 -> Video 2)': natural handheld camera movement, lifelike lighting and texture, paired with rich synchronized spatial sound effects and ambient atmosphere.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > too much excitement and fun, here's something chill visual: muse video 2 and muse image 2 music: custom soundtrack
 
-— [Haotian Liu (@imhaotian) on X](https://x.com/imhaotian/status/2133435065686483406), 2026-12-17
+— [@imhaotian on X](https://x.com/imhaotian/status/2133435065686483406), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

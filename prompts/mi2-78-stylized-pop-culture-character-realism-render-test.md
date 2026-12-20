@@ -16,11 +16,11 @@ Verified X sighting (2026-12-19, category: Photorealism). Reproducible on BeatAP
 High-resolution 3:4 visual inspired by 'Stylized Pop-Culture Character Realism Render Test': 3:4 highly detailed cinematic character portrait combining realistic skin lighting, rich costume material textures, and dramatic studio backlighting. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse Image 2 stylized character photorealism render test.
 
-— [Robert James Cross (@r0b3r7jcr055) on X](https://x.com/r0b3r7jcr055/status/2134404990139847036), 2026-12-19
+— [@r0b3r7jcr055 on X](https://x.com/r0b3r7jcr055/status/2134404990139847036), 2026-12-19
 
 ## Reproduce via BeatAPI (cURL)
 

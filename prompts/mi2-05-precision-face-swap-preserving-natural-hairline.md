@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Photo Edit). Reproducible on BeatAPI 
 Replace ONLY the face, head, hair, and likeness of the man, preserving his facial structure, brow, nose bridge, and short brown hair with natural receding hairline.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > Muse image 2 Faceswap test. How does it compare to other leading models? other image models, other video models and other image models. Check out the results and let me know what you think. Which model produces the best results? Maybe now that we can use images on polls I should do a blind test to see which people prefer? Prompt: "Replace ONLY the face, head, hair, and likeness of the man, preserving his facial structure, brow, nose bridge, and short brown hair with natural receding hairline" In this first one. another image model captures the worried expression well but I think Muse has be...
 
-— [TomLikesRobots🤖 (@TomLikesRobots) on X](https://x.com/TomLikesRobots/status/2133516805977055387), 2026-12-17
+— [@TomLikesRobots on X](https://x.com/TomLikesRobots/status/2133516805977055387), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Image -> Video Workflow). Reproducibl
 High-resolution 16:9 visual inspired by 'Arabic Creator Overview: Conversational Image & Video Studio': widescreen conceptual studio visual illustrating interactive prompt-to-image and multi-turn video editing inside a unified creative workflow. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> فيسبوك أو Meta نزلت أحدث موديل لتوليد الفيديوهات Muse Video 2، ومعاه موديل جديد لتوليد وتعديل الصور اسمه Muse Image 2 🔥 والمرادي الموضوع مش مجرد Text to Video وخلاص. Meta بتحاول تخلي Muse مساعد إبداعي تقدر تنتج وتعدل معاه فيديو كامل من خلال المحادثة. #الذكاء_الاصطناعي
+> Creator showcase (2026-12-18, Image -> Video Workflow) demonstrating Muse Image 2 (16:9) — Arabic Creator Overview: Conversational Image & Video Studio. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [Kareem Mohamed (@KareemM0hamed0) on X](https://x.com/KareemM0hamed0/status/2133921182583787981), 2026-12-18
+— [@KareemM0hamed0 on X](https://x.com/KareemM0hamed0/status/2133921182583787981), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

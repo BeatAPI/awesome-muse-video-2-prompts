@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Multi-Shot). Reproducible on BeatAPI 
 Multi-shot 10s 16:9 720p narrative sequence inspired by 'FINDERS KEEPERS: Early-Access Narrative Short': open with an establishing wide shot, cut cleanly to mid-action character motion, and close on an expressive detail shot while maintaining consistent wardrobe, lighting, and synced dialogue/SFX.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
 > FINDERS KEEPERS I was invited to partner with @meta with early access to muse image 2 and muse video 2 via API for testing ✨ an image generator is always my first step in any creative process, and coincidentally also my favourite way of testing new models – like, can I carry my aesthetic over? cause that's usually my personal stamp of approval 😏 really loved how well the aesthetic translated and how familiar the whole process felt, from storyboarding with images first to animating the videos based on them ✨ especially loved the sense of physicality, the textures and the little nuances in ch...
 
-— [Julie W. Design (@juliewdesign_) on X](https://x.com/juliewdesign_/status/2133436198286704971), 2026-12-17
+— [@juliewdesign_ on X](https://x.com/juliewdesign_/status/2133436198286704971), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 

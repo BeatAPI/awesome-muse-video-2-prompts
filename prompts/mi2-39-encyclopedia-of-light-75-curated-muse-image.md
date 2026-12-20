@@ -16,11 +16,11 @@ Verified X sighting (2026-12-18, category: Stylized Art). Reproducible on BeatAP
 High-resolution 3:4 visual inspired by 'Encyclopedia of Light: 75 Curated Muse Image 2 Lighting Prompts': editorial photographic study of warm afternoon dappled window sunlight, soft seasonal sunset glow, iridescent water reflections, and cozy night lanterns rendered with delicate color harmony. Crisp fine texture, faithful composition, and balanced natural lighting.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> 新しくなったMuseの画像生成モデル Muse Image 2で描いた「光の図鑑」75選☀️ 画像と再現用プロンプトをセットでまとめました！ ❶ 窓辺と木漏れ日 ❷ 夕日と季節の光 ❸ 水面と虹色の光 ❹ 夜の街と小さな灯り 好きな写真の下の一文を、いつものプロンプトに足してみてね🌷 光や色、艶の表現がとっても上手になりました✨ 続きはツリーに👇
+> Creator showcase (2026-12-18, Stylized Art) demonstrating Muse Image 2 (3:4) — Encyclopedia of Light: 75 Curated Muse Image 2 Lighting Prompts. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [かなまる (@uniyume) on X](https://x.com/uniyume/status/2133767198573244791), 2026-12-18
+— [@uniyume on X](https://x.com/uniyume/status/2133767198573244791), 2026-12-18
 
 ## Reproduce via BeatAPI (cURL)
 

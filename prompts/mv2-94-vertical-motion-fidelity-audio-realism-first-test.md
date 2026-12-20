@@ -16,11 +16,11 @@ Verified X sighting (2026-12-17, category: Cinematic Audio). Reproducible on Bea
 Cinematic 15s 9:16 720p sequence inspired by 'Vertical Motion Fidelity & Audio Realism First Test': vertical 15-second high-realism motion sequence with fluid subject dynamics, natural daylight exposure, and synchronized foley. Cohesive lighting, realistic motion physics, and native synchronized spatial audio.
 ~~~~
 
-## Source Post Context
+## Source Post Summary
 
-> I was excited with the results gotten with Happy Wan yesterday. Today I tried Muse Video 2... i have no words 🤯
+> Hands-on vertical video test expressing strong surprise at Muse Video 2's motion fidelity and realism compared with other recent AI video models.
 
-— [Otoide A. (@otoide_a) on X](https://x.com/otoide_a/status/2133506287694487738), 2026-12-17
+— [@otoide_a on X](https://x.com/otoide_a/status/2133506287694487738), 2026-12-17
 
 ## Reproduce via BeatAPI (cURL)
 
