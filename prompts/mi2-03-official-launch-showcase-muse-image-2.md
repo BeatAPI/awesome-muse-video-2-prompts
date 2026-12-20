@@ -18,7 +18,7 @@ Hero 16:9 visual showcase inspired by 'Official Launch Showcase: Muse Image 2 & 
 
 ## Source Post Summary
 
-> Its finally out -- Meet Muse Image 2 and Muse Video 2. Try them on Muse or Muse API right now. We had a lot of fun building it, hoping you find the same joy! Here are some of my favorites
+> Meta team launch showcase introducing Muse Image 2 and Muse Video 2 with improved visual realism, multi-turn editing, and synchronized audio generation.
 
 — [@hjshah9 on X](https://x.com/hjshah9/status/2133344301606441077), 2026-12-16
 

@@ -3474,7 +3474,7 @@
     "aspectRatio": "16:9",
     "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-03-hjshah9-cd22de06ed6c.webp",
     "prompt": "Hero 16:9 visual showcase inspired by 'Official Launch Showcase: Muse Image 2 & Video 2': photorealistic commercial lighting, crisp detail fidelity, and clean composition ready for multi-turn editing or video animation.",
-    "originalText": "Its finally out -- Meet Muse Image 2 and Muse Video 2. Try them on Muse or Muse API right now. We had a lot of fun building it, hoping you find the same joy! Here are some of my favorites",
+    "originalText": "Meta team launch showcase introducing Muse Image 2 and Muse Video 2 with improved visual realism, multi-turn editing, and synchronized audio generation.",
     "notes": "Verified X sighting (2026-12-16, category: Official Launch). Reproducible on BeatAPI `muse-image-2` (16:9) at $0.008/image flat across all aspect ratios (20% off Meta official $0.01/image). Pass 1-10 reference URLs via `images` for multi-turn editing at $0 surcharge.",
     "visualQualityTier": "featured-visual",
     "duration_sec": null
