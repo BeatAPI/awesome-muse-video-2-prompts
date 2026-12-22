@@ -424,6 +424,9 @@ function renderReadme({ lang, intro, cases }) {
       ? `由 [BeatAPI](${tracked(SITE_API_URL, `${lang}-lead-brand`)}) 维护的 **Meta Muse Video 2** 开源提示词画廊（**${cases.length} 条核验 X 案例 · 永久 R2 WebP 预览**）— **\`$0.01/秒\`**（比 Meta 官方 \`$0.08/秒\` **直省 87.5%**），720p / 4–30 秒 / 原生同步空间音频 / 10 图参考 0 加价。`
       : `**Meta Muse Video 2** prompt gallery curated by [BeatAPI](${tracked(SITE_API_URL, `${lang}-lead-brand`)}) (**${cases.length} verified X cases · permanent R2 previews**) — **\`$0.01/s\`**, **87.5% off** Meta's \`$0.08/s\` list price, 720p / 4–30s / native synced audio / 10-ref \`$0\` surcharge.`,
     ctaParts.join(' · '),
+    zh
+      ? '[YouTube · REST 教程](https://youtu.be/hC2K2Mi1SKA) · [vs Seedance 2.6](https://youtu.be/3VsSGC-UBGY) · [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)'
+      : '[YouTube · REST guide](https://youtu.be/hC2K2Mi1SKA) · [vs Seedance 2.6](https://youtu.be/3VsSGC-UBGY) · [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)',
     ytLine,
     `**${zh ? '按场景浏览：' : 'Browse by category:'}** ${catNav}`,
   ];

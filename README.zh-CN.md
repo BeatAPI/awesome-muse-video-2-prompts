@@ -6,6 +6,8 @@
 
 [**Live Prompt Gallery**](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-gallery) · [**Use API（$0.01/秒）**](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-video-api) · [**价格表（省 87.5%）**](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-pricing) · [**API 文档**](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-video-docs) · [**获取 Key**](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-dashboard) · [**RapidAPI**](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi) · [全部 214 条索引](#all-prompts) · [姊妹仓：Muse Image 2 (213)](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [English](./README.md)
 
+[YouTube · REST 教程](https://youtu.be/hC2K2Mi1SKA) · [vs Seedance 2.6](https://youtu.be/3VsSGC-UBGY) · [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)
+
 **YouTube 实测与算账：** [Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [125 Clips for $10?](https://www.youtube.com/watch?v=l9SFnLskI_A) · [125 clips for 833.20 RUB (RU)](https://www.youtube.com/watch?v=Ugxzk2jEmuI)
 
 **按场景浏览：** [电影叙事与长镜头 (6)](#cinematic-storytelling) · [商业广告与产品实拍 (6)](#commercial-product) · [角色一致性与多图参考 (6)](#character-consistency) · [动漫与风格化世界 (6)](#anime-stylized) · [特效动作与原生空间音频 (6)](#vfx-audio)
