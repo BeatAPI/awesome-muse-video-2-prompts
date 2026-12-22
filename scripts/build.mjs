@@ -394,12 +394,12 @@ function renderReadme({ lang, intro, cases }) {
   const zh = lang === 'zh';
   const byId = new Map(cases.map((c) => [c.id, c]));
 
-  const heroTarget = SITE_GALLERY_LIVE ? SITE_GALLERY_URL : SITE_API_URL;
+  const heroTarget = SITE_API_URL;
   const heroUrl = tracked(heroTarget, `${lang}-hero`);
 
   const ctaParts = [
+    `[**${zh ? '调用 Muse Video 2（$0.01/秒）' : 'Try Muse Video 2 ($0.01/s)'}**](${tracked(SITE_API_URL, `${lang}-nav-video-api`)})`,
     ...(SITE_GALLERY_LIVE ? [`[**Live Prompt Gallery**](${tracked(SITE_GALLERY_URL, `${lang}-nav-gallery`)})`] : []),
-    `[**${zh ? 'Use API（$0.01/秒）' : 'Use API ($0.01/s)'}**](${tracked(SITE_API_URL, `${lang}-nav-video-api`)})`,
     `[**${zh ? '价格表（省 87.5%）' : 'Pricing (87.5% Off)'}**](${tracked(SITE_PRICING_URL, `${lang}-nav-pricing`)})`,
     `[**${zh ? 'API 文档' : 'API Docs'}**](${tracked(SITE_DOCS_URL, `${lang}-nav-video-docs`)})`,
     `[**${zh ? '获取 Key' : 'Get API Key'}**](${tracked(SITE_DASHBOARD_URL, `${lang}-nav-dashboard`)})`,
@@ -424,9 +424,7 @@ function renderReadme({ lang, intro, cases }) {
       ? `由 [BeatAPI](${tracked(SITE_API_URL, `${lang}-lead-brand`)}) 维护的 **Meta Muse Video 2** 开源提示词画廊（**${cases.length} 条核验 X 案例 · 永久 R2 WebP 预览**）— **\`$0.01/秒\`**（比 Meta 官方 \`$0.08/秒\` **直省 87.5%**），720p / 4–30 秒 / 原生同步空间音频 / 10 图参考 0 加价。`
       : `**Meta Muse Video 2** prompt gallery curated by [BeatAPI](${tracked(SITE_API_URL, `${lang}-lead-brand`)}) (**${cases.length} verified X cases · permanent R2 previews**) — **\`$0.01/s\`**, **87.5% off** Meta's \`$0.08/s\` list price, 720p / 4–30s / native synced audio / 10-ref \`$0\` surcharge.`,
     ctaParts.join(' · '),
-    zh
-      ? '[YouTube · REST 教程](https://youtu.be/hC2K2Mi1SKA) · [vs Seedance 2.6](https://youtu.be/3VsSGC-UBGY) · [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)'
-      : '[YouTube · REST guide](https://youtu.be/hC2K2Mi1SKA) · [vs Seedance 2.6](https://youtu.be/3VsSGC-UBGY) · [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)',
+    "[YouTube · REST](https://www.youtube.com/watch?v=hC2K2Mi1SKA) · [日本語](https://www.youtube.com/watch?v=NMXSH49ry20) · [한국어](https://www.youtube.com/watch?v=XeqUflSUJVY) · [Русский](https://www.youtube.com/watch?v=ZuYoNF8W6_s)\\\n[vs Seedance 2.6](https://www.youtube.com/watch?v=3VsSGC-UBGY) · [日本語](https://www.youtube.com/watch?v=j4DKXfq4Mqg) · [한국어](https://www.youtube.com/watch?v=I5EDhvlm8tw) · [Русский](https://www.youtube.com/watch?v=hZEbmk3MnJY) · [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)",
     ytLine,
     `**${zh ? '按场景浏览：' : 'Browse by category:'}** ${catNav}`,
   ];
@@ -527,8 +525,15 @@ async function main() {
 
   const readmeEn = renderReadme({ lang: 'en', intro: introEn, cases });
   const readmeZh = renderReadme({ lang: 'zh', intro: introZh, cases });
-  if (/\p{Script=Han}/u.test(readmeEn)) {
-    throw new Error('Generated English README.md must not contain Han characters.');
+  // Only the two reviewed Japanese video labels may contain Han in the English README.
+  let englishCopy = readmeEn;
+  for (const id of ['NMXSH49ry20', 'j4DKXfq4Mqg']) {
+    const link = `[日本語](https://www.youtube.com/watch?v=${id})`;
+    if (englishCopy.split(link).length !== 2) throw new Error(`Expected one Japanese link for ${id}`);
+    englishCopy = englishCopy.replace(link, '');
+  }
+  if (/\p{Script=Han}/u.test(englishCopy)) {
+    throw new Error('Unexpected Han characters outside Japanese video links in README.md.');
   }
   if (readmeEn.includes(REDIRECT_DOCS_URL) || readmeZh.includes(REDIRECT_DOCS_URL)) {
     throw new Error('Redirecting docs portal URL found; use https://docs.beatapi.io/quick-guide instead.');
