@@ -9,6 +9,8 @@
 [YouTube · REST](https://www.youtube.com/watch?v=hC2K2Mi1SKA) · [日本語](https://www.youtube.com/watch?v=NMXSH49ry20) · [한국어](https://www.youtube.com/watch?v=XeqUflSUJVY) · [Русский](https://www.youtube.com/watch?v=ZuYoNF8W6_s)\
 [vs Seedance 2.6](https://www.youtube.com/watch?v=3VsSGC-UBGY) · [日本語](https://www.youtube.com/watch?v=j4DKXfq4Mqg) · [한국어](https://www.youtube.com/watch?v=I5EDhvlm8tw) · [Русский](https://www.youtube.com/watch?v=hZEbmk3MnJY) · [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)
 
+用 Midjourney V9 + Muse Video 2 制作 8 秒香水广告 · 33 秒演示 · [EN](https://www.youtube.com/watch?v=wB1NMQN6gpM) · [日本語](https://www.youtube.com/watch?v=3fBQXzbSYwE) · [한국어](https://www.youtube.com/watch?v=ZvniR7jg7zM)
+
 **YouTube 实测与算账：** [Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [125 Clips for $10?](https://www.youtube.com/watch?v=l9SFnLskI_A) · [125 clips for 833.20 RUB (RU)](https://www.youtube.com/watch?v=Ugxzk2jEmuI)
 
 **按场景浏览：** [电影叙事与长镜头 (6)](#cinematic-storytelling) · [商业广告与产品实拍 (6)](#commercial-product) · [角色一致性与多图参考 (6)](#character-consistency) · [动漫与风格化世界 (6)](#anime-stylized) · [特效动作与原生空间音频 (6)](#vfx-audio)

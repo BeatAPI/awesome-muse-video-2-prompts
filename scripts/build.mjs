@@ -409,6 +409,10 @@ function renderReadme({ lang, intro, cases }) {
     zh ? '[English](./README.md)' : '[Simplified Chinese](./README.zh-CN.md)',
   ];
 
+  const perfumeDemo = zh
+    ? '用 Midjourney V9 + Muse Video 2 制作 8 秒香水广告 · 33 秒演示'
+    : 'Make an 8-second perfume ad with Midjourney V9 + Muse Video 2 · 33s demo';
+
   const ytLine = zh
     ? '**YouTube 实测与算账：** [Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [125 Clips for $10?](https://www.youtube.com/watch?v=l9SFnLskI_A) · [125 clips for 833.20 RUB (RU)](https://www.youtube.com/watch?v=Ugxzk2jEmuI)'
     : '**Watch Walkthroughs (YouTube):** [Pricing & Live Test](https://www.youtube.com/watch?v=2aDvG3wCizQ) · [125 Clips for $10? Real Costs at $0.01/s](https://www.youtube.com/watch?v=l9SFnLskI_A) · [125 clips for 833.20 RUB (RU)](https://www.youtube.com/watch?v=Ugxzk2jEmuI)';
@@ -425,6 +429,7 @@ function renderReadme({ lang, intro, cases }) {
       : `**Meta Muse Video 2** prompt gallery curated by [BeatAPI](${tracked(SITE_API_URL, `${lang}-lead-brand`)}) (**${cases.length} verified X cases · permanent R2 previews**) — **\`$0.01/s\`**, **87.5% off** Meta's \`$0.08/s\` list price, 720p / 4–30s / native synced audio / 10-ref \`$0\` surcharge.`,
     ctaParts.join(' · '),
     "[YouTube · REST](https://www.youtube.com/watch?v=hC2K2Mi1SKA) · [日本語](https://www.youtube.com/watch?v=NMXSH49ry20) · [한국어](https://www.youtube.com/watch?v=XeqUflSUJVY) · [Русский](https://www.youtube.com/watch?v=ZuYoNF8W6_s)\\\n[vs Seedance 2.6](https://www.youtube.com/watch?v=3VsSGC-UBGY) · [日本語](https://www.youtube.com/watch?v=j4DKXfq4Mqg) · [한국어](https://www.youtube.com/watch?v=I5EDhvlm8tw) · [Русский](https://www.youtube.com/watch?v=hZEbmk3MnJY) · [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)",
+    `${perfumeDemo} · [EN](https://www.youtube.com/watch?v=wB1NMQN6gpM) · [日本語](https://www.youtube.com/watch?v=3fBQXzbSYwE) · [한국어](https://www.youtube.com/watch?v=ZvniR7jg7zM)`,
     ytLine,
     `**${zh ? '按场景浏览：' : 'Browse by category:'}** ${catNav}`,
   ];
@@ -525,9 +530,9 @@ async function main() {
 
   const readmeEn = renderReadme({ lang: 'en', intro: introEn, cases });
   const readmeZh = renderReadme({ lang: 'zh', intro: introZh, cases });
-  // Only the two reviewed Japanese video labels may contain Han in the English README.
+  // Only the three reviewed Japanese video labels may contain Han in the English README.
   let englishCopy = readmeEn;
-  for (const id of ['NMXSH49ry20', 'j4DKXfq4Mqg']) {
+  for (const id of ['NMXSH49ry20', 'j4DKXfq4Mqg', '3fBQXzbSYwE']) {
     const link = `[日本語](https://www.youtube.com/watch?v=${id})`;
     if (englishCopy.split(link).length !== 2) throw new Error(`Expected one Japanese link for ${id}`);
     englishCopy = englishCopy.replace(link, '');
