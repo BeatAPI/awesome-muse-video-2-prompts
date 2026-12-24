@@ -24,7 +24,7 @@
 
 ### 快速接入（`curl`）
 
-前往 [BeatAPI 控制台](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-dashboard) 获取 API Key，完整参数见 [Muse Video 2 API 文档](https://docs.beatapi.io/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-docs)：
+前往 [BeatAPI 控制台](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-dashboard) 获取 API Key，完整参数见 [Muse Video 2 API 文档](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-docs)：
 
 ```bash
 curl --request POST \
