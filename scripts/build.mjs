@@ -429,7 +429,7 @@ function renderReadme({ lang, intro, cases }) {
       : `**Meta Muse Video 2** prompt gallery curated by [BeatAPI](${tracked(SITE_API_URL, `${lang}-lead-brand`)}) (**${cases.length} verified X cases · permanent R2 previews**) — **\`$0.01/s\`**, **87.5% off** Meta's \`$0.08/s\` list price, 720p / 4–30s / native synced audio / 10-ref \`$0\` surcharge.`,
     ctaParts.join(' · '),
     "[YouTube · REST](https://www.youtube.com/watch?v=hC2K2Mi1SKA) · [日本語](https://www.youtube.com/watch?v=NMXSH49ry20) · [한국어](https://www.youtube.com/watch?v=XeqUflSUJVY) · [Русский](https://www.youtube.com/watch?v=ZuYoNF8W6_s)\\\n[vs Seedance 2.6](https://www.youtube.com/watch?v=3VsSGC-UBGY) · [日本語](https://www.youtube.com/watch?v=j4DKXfq4Mqg) · [한국어](https://www.youtube.com/watch?v=I5EDhvlm8tw) · [Русский](https://www.youtube.com/watch?v=hZEbmk3MnJY) · [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)",
-    `${perfumeDemo} · [EN](https://www.youtube.com/watch?v=wB1NMQN6gpM) · [日本語](https://www.youtube.com/watch?v=3fBQXzbSYwE) · [한국어](https://www.youtube.com/watch?v=ZvniR7jg7zM)`,
+    `${perfumeDemo} · [EN](https://www.youtube.com/watch?v=wB1NMQN6gpM) · [日本語](https://www.youtube.com/watch?v=3fBQXzbSYwE) · [한국어](https://www.youtube.com/watch?v=ZvniR7jg7zM) · [Русский](https://www.youtube.com/watch?v=QTDXC9Zh-2M)`,
     ytLine,
     `**${zh ? '按场景浏览：' : 'Browse by category:'}** ${catNav}`,
   ];
