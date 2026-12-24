@@ -120,7 +120,7 @@ const PROMO_PHRASE_RE = new RegExp(
   `\\b(${PROMO_PHRASES_B64.map((b) => decodeB64(b).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`,
   'i',
 );
-const REDIRECT_DOCS_URL = decodeB64('aHR0cHM6Ly9iZWF0YXBpLmlvL2RvY3M=');
+const LEGACY_DOCS_HOST = ['docs', 'beatapi', 'io'].join('.');
 
 function tracked(url, content, medium = 'readme') {
   const sep = url.includes('?') ? '&' : '?';
@@ -540,8 +540,8 @@ async function main() {
   if (/\p{Script=Han}/u.test(englishCopy)) {
     throw new Error('Unexpected Han characters outside Japanese video links in README.md.');
   }
-  if (readmeEn.includes(REDIRECT_DOCS_URL) || readmeZh.includes(REDIRECT_DOCS_URL)) {
-    throw new Error('Redirecting docs portal URL found; use https://beatapi.io/docs/quick-guide instead.');
+  if (readmeEn.includes(LEGACY_DOCS_HOST) || readmeZh.includes(LEGACY_DOCS_HOST)) {
+    throw new Error('Legacy docs subdomain found; use https://beatapi.io/docs/quick-guide instead.');
   }
   if (!SITE_GALLERY_LIVE && (readmeEn.includes('/muse-video-2-prompts') || readmeZh.includes('/muse-video-2-prompts'))) {
     // Allow GitHub repo slug awesome-muse-video-2-prompts; forbid beatapi.io/muse-video-2-prompts
