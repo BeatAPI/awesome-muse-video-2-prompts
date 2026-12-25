@@ -1,10 +1,10 @@
-<p align="center"><a href="https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-hero"><img src="./assets/readme-hero.webp" alt="Awesome Muse Video 2 Prompts by BeatAPI" width="100%" /></a></p>
+<p align="center"><a href="https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-hero"><img src="./assets/readme-hero.webp" alt="Awesome Muse Video 2 Prompts by BeatAPI" width="100%" /></a></p>
 
 # Awesome Muse Video 2 Prompts
 
-**Meta Muse Video 2** prompt gallery curated by [BeatAPI](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-lead-brand) (**214 verified X cases · permanent R2 previews**) — **`$0.01/s`**, **87.5% off** Meta's `$0.08/s` list price, 720p / 4–30s / native synced audio / 10-ref `$0` surcharge.
+**Meta Muse Video 2** prompt gallery curated by [BeatAPI](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-lead-brand) (**214 verified X cases · permanent R2 previews**) — **`$0.01/s`**, **87.5% off** Meta's `$0.08/s` list price, 720p / 4–30s / native synced audio / 10-ref `$0` surcharge.
 
-[**Try Muse Video 2 ($0.01/s)**](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-video-api) · [**Live Prompt Gallery**](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-gallery) · [**Pricing (87.5% Off)**](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-pricing) · [**API Docs**](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-video-docs) · [**Get API Key**](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-dashboard) · [**RapidAPI**](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi) · [Browse all 214](#all-prompts) · [Sister Repo: Muse Image 2 (213)](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Simplified Chinese](./README.zh-CN.md)
+[**Try Muse Video 2 ($0.01/s)**](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-video-api) · [**Live Prompt Gallery**](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-gallery) · [**Pricing (87.5% Off)**](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-pricing) · [**API Docs**](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-video-docs) · [**Get API Key**](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-nav-dashboard) · [**RapidAPI**](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi) · [Browse all 214](#all-prompts) · [Sister Repo: Muse Image 2 (213)](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Simplified Chinese](./README.zh-CN.md)
 
 [YouTube · REST](https://www.youtube.com/watch?v=hC2K2Mi1SKA) · [日本語](https://www.youtube.com/watch?v=NMXSH49ry20) · [한국어](https://www.youtube.com/watch?v=XeqUflSUJVY) · [Русский](https://www.youtube.com/watch?v=ZuYoNF8W6_s)\
 [vs Seedance 2.6](https://www.youtube.com/watch?v=3VsSGC-UBGY) · [日本語](https://www.youtube.com/watch?v=j4DKXfq4Mqg) · [한국어](https://www.youtube.com/watch?v=I5EDhvlm8tw) · [Русский](https://www.youtube.com/watch?v=hZEbmk3MnJY) · [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)
@@ -17,7 +17,7 @@ Make an 8-second perfume ad with Midjourney V9 + Muse Video 2 · 33s demo · [EN
 
 <a id="cinematic-storytelling"></a>
 
-## Cinematic & Storytelling (6) · [Try Cinematic Video API ($0.01/s) →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=section&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-sec-cinematic-storytelling)
+## Cinematic & Storytelling (6) · [Try Cinematic Video API ($0.01/s) →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-sec-cinematic-storytelling)
 
 <table>
 <tr>
@@ -25,19 +25,19 @@ Make an 8-second perfume ad with Midjourney V9 + Muse Video 2 · 33s demo · [EN
 <a href="./prompts/mv2-02-from-idea-to-motion-and-sound.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-02-muse-1ca51f6a5971.webp" alt="From Idea to Motion and Sound: Official Muse 2 Reel" width="100%" /></a><br>
 <a href="./prompts/mv2-02-from-idea-to-motion-and-sound.md"><strong>From Idea to Motion and Sound: Official Muse 2 Reel</strong></a><br>
 <a href="https://x.com/Muse/status/2133324113347256617">@Muse</a><br>
-<sub><a href="./prompts/mv2-02-from-idea-to-motion-and-sound.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-02">Gallery →</a> · 16:9 · 30s · Official Launch</sub>
+<sub><a href="./prompts/mv2-02-from-idea-to-motion-and-sound.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-02">Gallery →</a> · 16:9 · 30s · Official Launch</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-03-desert-sci-fi-dune-cinematic-showcase.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-03-alexandr_wang-de3a668f05fd.webp" alt="Desert Sci-Fi Dune Cinematic Showcase" width="100%" /></a><br>
 <a href="./prompts/mv2-03-desert-sci-fi-dune-cinematic-showcase.md"><strong>Desert Sci-Fi Dune Cinematic Showcase</strong></a><br>
 <a href="https://x.com/alexandr_wang/status/2133401467201687582">@alexandr_wang</a><br>
-<sub><a href="./prompts/mv2-03-desert-sci-fi-dune-cinematic-showcase.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-03">Gallery →</a> · 16:9 · 20s · Official Launch</sub>
+<sub><a href="./prompts/mv2-03-desert-sci-fi-dune-cinematic-showcase.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-03">Gallery →</a> · 16:9 · 20s · Official Launch</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-04-generate-extend-edit-with-synchronized-audio.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-04-alexandr_wang-a7e82e449f3b.webp" alt="Generate, Extend &amp; Edit With Synchronized Audio" width="100%" /></a><br>
 <a href="./prompts/mv2-04-generate-extend-edit-with-synchronized-audio.md"><strong>Generate, Extend &amp; Edit With Synchronized Audio</strong></a><br>
 <a href="https://x.com/alexandr_wang/status/2133321672648524212">@alexandr_wang</a><br>
-<sub><a href="./prompts/mv2-04-generate-extend-edit-with-synchronized-audio.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-04">Gallery →</a> · 16:9 · 30s · Official Launch</sub>
+<sub><a href="./prompts/mv2-04-generate-extend-edit-with-synchronized-audio.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-04">Gallery →</a> · 16:9 · 30s · Official Launch</sub>
 </td>
 </tr>
 <tr>
@@ -45,26 +45,26 @@ Make an 8-second perfume ad with Midjourney V9 + Muse Video 2 · 33s demo · [EN
 <a href="./prompts/mv2-10-antarctica-trip-photos-animated-into-720p.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-10-qiuruih-130b6daa6a72.webp" alt="Antarctica Trip Photos Animated Into 720p Footage" width="100%" /></a><br>
 <a href="./prompts/mv2-10-antarctica-trip-photos-animated-into-720p.md"><strong>Antarctica Trip Photos Animated Into 720p Footage</strong></a><br>
 <a href="https://x.com/QiuruiH/status/2133342655325298893">@QiuruiH</a><br>
-<sub><a href="./prompts/mv2-10-antarctica-trip-photos-animated-into-720p.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-10">Gallery →</a> · 16:9 · 30s · Official Launch</sub>
+<sub><a href="./prompts/mv2-10-antarctica-trip-photos-animated-into-720p.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-10">Gallery →</a> · 16:9 · 30s · Official Launch</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-30-atmospheric-cinema-clip-with-synced-ambient.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-30-michelleekokoko-d7c7fdfe5b75.webp" alt="Atmospheric Cinema Clip With Synced Ambient Sound" width="100%" /></a><br>
 <a href="./prompts/mv2-30-atmospheric-cinema-clip-with-synced-ambient.md"><strong>Atmospheric Cinema Clip With Synced Ambient Sound</strong></a><br>
 <a href="https://x.com/michelleekokoko/status/2133325720600629273">@michelleekokoko</a><br>
-<sub><a href="./prompts/mv2-30-atmospheric-cinema-clip-with-synced-ambient.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-30">Gallery →</a> · 16:9 · 10s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-30-atmospheric-cinema-clip-with-synced-ambient.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-30">Gallery →</a> · 16:9 · 10s · Cinematic Audio</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-32-chill-visual-mood-piece-image-2.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-32-imhaotian-db1b31bdc95b.webp" alt="Chill Visual Mood Piece (Image 2 -&gt; Video 2)" width="100%" /></a><br>
 <a href="./prompts/mv2-32-chill-visual-mood-piece-image-2.md"><strong>Chill Visual Mood Piece (Image 2 -&gt; Video 2)</strong></a><br>
 <a href="https://x.com/imhaotian/status/2133435065686483406">@imhaotian</a><br>
-<sub><a href="./prompts/mv2-32-chill-visual-mood-piece-image-2.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-32">Gallery →</a> · 16:9 · 30s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-32-chill-visual-mood-piece-image-2.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-32">Gallery →</a> · 16:9 · 30s · Cinematic Audio</sub>
 </td>
 </tr>
 </table>
 
 <a id="commercial-product"></a>
 
-## Commercial & Product (6) · [Try Product Ad Video API ($0.01/s) →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=section&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-sec-commercial-product)
+## Commercial & Product (6) · [Try Product Ad Video API ($0.01/s) →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-sec-commercial-product)
 
 <table>
 <tr>
@@ -72,19 +72,19 @@ Make an 8-second perfume ad with Midjourney V9 + Muse Video 2 · 33s demo · [EN
 <a href="./prompts/mv2-76-1962-montana-farmhouse-documentary-interview-30s-full.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-76-oggii_0-71ed60620d06.webp" alt="1962 Montana Farmhouse Documentary Interview (30s Full Prompt)" width="100%" /></a><br>
 <a href="./prompts/mv2-76-1962-montana-farmhouse-documentary-interview-30s-full.md"><strong>1962 Montana Farmhouse Documentary Interview (30s Full Prompt)</strong></a><br>
 <a href="https://x.com/oggii_0/status/2134290736325529717">@oggii_0</a><br>
-<sub><a href="./prompts/mv2-76-1962-montana-farmhouse-documentary-interview-30s-full.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-76">Gallery →</a> · 16:9 · 30s · Product Ad</sub>
+<sub><a href="./prompts/mv2-76-1962-montana-farmhouse-documentary-interview-30s-full.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-76">Gallery →</a> · 16:9 · 30s · Product Ad</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-87-stop-motion-toy-police-officer-kids-cartoon.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-87-heywiktor-7828dec74dfd.webp" alt="Stop-Motion Toy Police Officer Kids Cartoon (20s Full Prompt)" width="100%" /></a><br>
 <a href="./prompts/mv2-87-stop-motion-toy-police-officer-kids-cartoon.md"><strong>Stop-Motion Toy Police Officer Kids Cartoon (20s Full Prompt)</strong></a><br>
 <a href="https://x.com/heywiktor/status/2134309052721123512">@heywiktor</a><br>
-<sub><a href="./prompts/mv2-87-stop-motion-toy-police-officer-kids-cartoon.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-87">Gallery →</a> · 16:9 · 20s · Product Ad</sub>
+<sub><a href="./prompts/mv2-87-stop-motion-toy-police-officer-kids-cartoon.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-87">Gallery →</a> · 16:9 · 20s · Product Ad</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-164-two-character-natural-dialogue-performance-breakdown.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-164-victorinfocus-a2b6b75ae149.webp" alt="Two-Character Natural Dialogue Performance Breakdown" width="100%" /></a><br>
 <a href="./prompts/mv2-164-two-character-natural-dialogue-performance-breakdown.md"><strong>Two-Character Natural Dialogue Performance Breakdown</strong></a><br>
 <a href="https://x.com/VictorInFocus/status/2134439680439448038">@VictorInFocus</a><br>
-<sub><a href="./prompts/mv2-164-two-character-natural-dialogue-performance-breakdown.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-164">Gallery →</a> · 16:9 · 30s · Product Ad</sub>
+<sub><a href="./prompts/mv2-164-two-character-natural-dialogue-performance-breakdown.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-164">Gallery →</a> · 16:9 · 30s · Product Ad</sub>
 </td>
 </tr>
 <tr>
@@ -92,26 +92,26 @@ Make an 8-second perfume ad with Midjourney V9 + Muse Video 2 · 33s demo · [EN
 <a href="./prompts/mv2-14-single-prompt-vertical-ugc-product-commercial.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-14-ronrauwerda-75c7cb844b65.webp" alt="Single-Prompt Vertical UGC Product Commercial" width="100%" /></a><br>
 <a href="./prompts/mv2-14-single-prompt-vertical-ugc-product-commercial.md"><strong>Single-Prompt Vertical UGC Product Commercial</strong></a><br>
 <a href="https://x.com/RonRauwerda/status/2133352019281035309">@RonRauwerda</a><br>
-<sub><a href="./prompts/mv2-14-single-prompt-vertical-ugc-product-commercial.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-14">Gallery →</a> · 9:16 · 15s · Product Ad</sub>
+<sub><a href="./prompts/mv2-14-single-prompt-vertical-ugc-product-commercial.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-14">Gallery →</a> · 9:16 · 15s · Product Ad</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-71-one-shot-pure-text-to-video-ugc.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-71-venturetwins-a69c6ec748ba.webp" alt="One-Shot Pure Text-to-Video UGC Realism Showcase" width="100%" /></a><br>
 <a href="./prompts/mv2-71-one-shot-pure-text-to-video-ugc.md"><strong>One-Shot Pure Text-to-Video UGC Realism Showcase</strong></a><br>
 <a href="https://x.com/venturetwins/status/2133637348395266115">@venturetwins</a><br>
-<sub><a href="./prompts/mv2-71-one-shot-pure-text-to-video-ugc.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-71">Gallery →</a> · 9:16 · 29s · Product Ad</sub>
+<sub><a href="./prompts/mv2-71-one-shot-pure-text-to-video-ugc.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-71">Gallery →</a> · 9:16 · 29s · Product Ad</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-37-vertical-9-16-social-ugc-ad.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-37-rjrazzle-b2b7e1fe89b7.webp" alt="Vertical 9:16 Social UGC Ad Realism Test" width="100%" /></a><br>
 <a href="./prompts/mv2-37-vertical-9-16-social-ugc-ad.md"><strong>Vertical 9:16 Social UGC Ad Realism Test</strong></a><br>
 <a href="https://x.com/rjrazzle/status/2133490892975788260">@rjrazzle</a><br>
-<sub><a href="./prompts/mv2-37-vertical-9-16-social-ugc-ad.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-37">Gallery →</a> · 9:16 · 30s · Product Ad</sub>
+<sub><a href="./prompts/mv2-37-vertical-9-16-social-ugc-ad.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-37">Gallery →</a> · 9:16 · 30s · Product Ad</sub>
 </td>
 </tr>
 </table>
 
 <a id="character-consistency"></a>
 
-## Character & Multi-Reference (6) · [Try Multi-Ref Video API ($0 surcharge) →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=section&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-sec-character-consistency)
+## Character & Multi-Reference (6) · [Try Multi-Ref Video API ($0 surcharge) →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-sec-character-consistency)
 
 <table>
 <tr>
@@ -119,19 +119,19 @@ Make an 8-second perfume ad with Midjourney V9 + Muse Video 2 · 33s demo · [EN
 <a href="./prompts/mv2-18-facial-identity-lock-across-dynamic-camera.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-18-lonely__mh-d527e2a41fa9.webp" alt="Facial Identity Lock Across Dynamic Camera Motion" width="100%" /></a><br>
 <a href="./prompts/mv2-18-facial-identity-lock-across-dynamic-camera.md"><strong>Facial Identity Lock Across Dynamic Camera Motion</strong></a><br>
 <a href="https://x.com/Lonely__MH/status/2133468463574528289">@Lonely__MH</a><br>
-<sub><a href="./prompts/mv2-18-facial-identity-lock-across-dynamic-camera.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-18">Gallery →</a> · 9:16 · 10s · Character Consistency</sub>
+<sub><a href="./prompts/mv2-18-facial-identity-lock-across-dynamic-camera.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-18">Gallery →</a> · 9:16 · 10s · Character Consistency</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-08-expressive-character-meme-dialogue-demo.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-08-alexandr_wang-9578b2a27448.webp" alt="Expressive Character Meme &amp; Dialogue Demo" width="100%" /></a><br>
 <a href="./prompts/mv2-08-expressive-character-meme-dialogue-demo.md"><strong>Expressive Character Meme &amp; Dialogue Demo</strong></a><br>
 <a href="https://x.com/alexandr_wang/status/2133328235463365060">@alexandr_wang</a><br>
-<sub><a href="./prompts/mv2-08-expressive-character-meme-dialogue-demo.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-08">Gallery →</a> · 9:16 · 20s · Official Launch</sub>
+<sub><a href="./prompts/mv2-08-expressive-character-meme-dialogue-demo.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-08">Gallery →</a> · 9:16 · 20s · Official Launch</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-11-multi-scene-character-environment-launch-reel.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-11-naomigleit-8cfb5ab948bf.webp" alt="Multi-Scene Character &amp; Environment Launch Reel" width="100%" /></a><br>
 <a href="./prompts/mv2-11-multi-scene-character-environment-launch-reel.md"><strong>Multi-Scene Character &amp; Environment Launch Reel</strong></a><br>
 <a href="https://x.com/naomigleit/status/2133361378908164408">@naomigleit</a><br>
-<sub><a href="./prompts/mv2-11-multi-scene-character-environment-launch-reel.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-11">Gallery →</a> · 9:16 · 20s · Official Launch</sub>
+<sub><a href="./prompts/mv2-11-multi-scene-character-environment-launch-reel.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-11">Gallery →</a> · 9:16 · 20s · Official Launch</sub>
 </td>
 </tr>
 <tr>
@@ -139,26 +139,26 @@ Make an 8-second perfume ad with Midjourney V9 + Muse Video 2 · 33s demo · [EN
 <a href="./prompts/mv2-191-early-access-holiday-narrative-short-film-snowy.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-191-jasonzada-8dacbe7570ab.webp" alt="Early-Access Holiday Narrative Short Film (Snowy Night)" width="100%" /></a><br>
 <a href="./prompts/mv2-191-early-access-holiday-narrative-short-film-snowy.md"><strong>Early-Access Holiday Narrative Short Film (Snowy Night)</strong></a><br>
 <a href="https://x.com/jasonzada/status/2133697300182741116">@jasonzada</a><br>
-<sub><a href="./prompts/mv2-191-early-access-holiday-narrative-short-film-snowy.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-191">Gallery →</a> · 16:9 · 30s · Character Consistency</sub>
+<sub><a href="./prompts/mv2-191-early-access-holiday-narrative-short-film-snowy.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-191">Gallery →</a> · 16:9 · 30s · Character Consistency</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-20-character-continuity-multi-shot-launch-showcase.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-20-tomlikesrobots-5dd36084f447.webp" alt="Character Continuity &amp; Multi-Shot Launch Showcase" width="100%" /></a><br>
 <a href="./prompts/mv2-20-character-continuity-multi-shot-launch-showcase.md"><strong>Character Continuity &amp; Multi-Shot Launch Showcase</strong></a><br>
 <a href="https://x.com/TomLikesRobots/status/2133327585085907445">@TomLikesRobots</a><br>
-<sub><a href="./prompts/mv2-20-character-continuity-multi-shot-launch-showcase.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-20">Gallery →</a> · 16:9 · 10s · Character Consistency</sub>
+<sub><a href="./prompts/mv2-20-character-continuity-multi-shot-launch-showcase.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-20">Gallery →</a> · 16:9 · 10s · Character Consistency</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-45-zero-shot-reference-image-hair-lighting.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-45-clairecc24-53043c151b57.webp" alt="Zero-Shot Reference-Image Hair &amp; Lighting Lock" width="100%" /></a><br>
 <a href="./prompts/mv2-45-zero-shot-reference-image-hair-lighting.md"><strong>Zero-Shot Reference-Image Hair &amp; Lighting Lock</strong></a><br>
 <a href="https://x.com/clairecc24/status/2133483227117752810">@clairecc24</a><br>
-<sub><a href="./prompts/mv2-45-zero-shot-reference-image-hair-lighting.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-45">Gallery →</a> · 16:9 · 10s · Character Consistency</sub>
+<sub><a href="./prompts/mv2-45-zero-shot-reference-image-hair-lighting.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-45">Gallery →</a> · 16:9 · 10s · Character Consistency</sub>
 </td>
 </tr>
 </table>
 
 <a id="anime-stylized"></a>
 
-## Anime & Stylized Worlds (6) · [Try Stylized Video API ($0.01/s) →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=section&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-sec-anime-stylized)
+## Anime & Stylized Worlds (6) · [Try Stylized Video API ($0.01/s) →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-sec-anime-stylized)
 
 <table>
 <tr>
@@ -166,19 +166,19 @@ Make an 8-second perfume ad with Midjourney V9 + Muse Video 2 · 33s demo · [EN
 <a href="./prompts/mv2-147-red-light-30s-one-shot-neon-anime.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-147-drew_ai_arts-73ac406268ba.webp" alt="Red Light: 30s One-Shot Neon Anime Street Race" width="100%" /></a><br>
 <a href="./prompts/mv2-147-red-light-30s-one-shot-neon-anime.md"><strong>Red Light: 30s One-Shot Neon Anime Street Race</strong></a><br>
 <a href="https://x.com/Drew_AI_Arts/status/2134514532760289429">@Drew_AI_Arts</a><br>
-<sub><a href="./prompts/mv2-147-red-light-30s-one-shot-neon-anime.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-147">Gallery →</a> · 16:9 · 30s · Anime &amp; Stylized</sub>
+<sub><a href="./prompts/mv2-147-red-light-30s-one-shot-neon-anime.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-147">Gallery →</a> · 16:9 · 30s · Anime &amp; Stylized</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-166-music-voice-synced-short-anime-animation-test.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-166-circleback-edb8f1d1c8b8.webp" alt="Music &amp; Voice-Synced Short Anime Animation Test" width="100%" /></a><br>
 <a href="./prompts/mv2-166-music-voice-synced-short-anime-animation-test.md"><strong>Music &amp; Voice-Synced Short Anime Animation Test</strong></a><br>
 <a href="https://x.com/circleback/status/2134436029407101113">@circleback</a><br>
-<sub><a href="./prompts/mv2-166-music-voice-synced-short-anime-animation-test.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-166">Gallery →</a> · 16:9 · 4s · Anime &amp; Stylized</sub>
+<sub><a href="./prompts/mv2-166-music-voice-synced-short-anime-animation-test.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-166">Gallery →</a> · 16:9 · 4s · Anime &amp; Stylized</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-41-10-second-one-take-anime-hand.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-41-viva_artificial-f80bb0ecfa69.webp" alt="10-Second One-Take Anime Hand-to-Hand Fight Scene" width="100%" /></a><br>
 <a href="./prompts/mv2-41-10-second-one-take-anime-hand.md"><strong>10-Second One-Take Anime Hand-to-Hand Fight Scene</strong></a><br>
 <a href="https://x.com/viva_artificial/status/2133447238680776856">@viva_artificial</a><br>
-<sub><a href="./prompts/mv2-41-10-second-one-take-anime-hand.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-41">Gallery →</a> · 16:9 · 10s · Anime &amp; Stylized</sub>
+<sub><a href="./prompts/mv2-41-10-second-one-take-anime-hand.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-41">Gallery →</a> · 16:9 · 10s · Anime &amp; Stylized</sub>
 </td>
 </tr>
 <tr>
@@ -186,26 +186,26 @@ Make an 8-second perfume ad with Midjourney V9 + Muse Video 2 · 33s demo · [EN
 <a href="./prompts/mv2-101-fluid-high-frame-rate-sports-anime-match.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-101-leviwoyun-cfb73b9dbcf5.webp" alt="Fluid High-Frame-Rate Sports Anime Match Sequence" width="100%" /></a><br>
 <a href="./prompts/mv2-101-fluid-high-frame-rate-sports-anime-match.md"><strong>Fluid High-Frame-Rate Sports Anime Match Sequence</strong></a><br>
 <a href="https://x.com/Leviwoyun/status/2133830005528608927">@Leviwoyun</a><br>
-<sub><a href="./prompts/mv2-101-fluid-high-frame-rate-sports-anime-match.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-101">Gallery →</a> · 16:9 · 30s · Anime &amp; Stylized</sub>
+<sub><a href="./prompts/mv2-101-fluid-high-frame-rate-sports-anime-match.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-101">Gallery →</a> · 16:9 · 30s · Anime &amp; Stylized</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-177-zero-edit-30-second-one-pass-stylized.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-177-crowdswin-d620b3cbe1ab.webp" alt="Zero-Edit 30-Second One-Pass Stylized Anime Short" width="100%" /></a><br>
 <a href="./prompts/mv2-177-zero-edit-30-second-one-pass-stylized.md"><strong>Zero-Edit 30-Second One-Pass Stylized Anime Short</strong></a><br>
 <a href="https://x.com/crowdswin/status/2133582633573478731">@crowdswin</a><br>
-<sub><a href="./prompts/mv2-177-zero-edit-30-second-one-pass-stylized.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-177">Gallery →</a> · 16:9 · 30s · Anime &amp; Stylized</sub>
+<sub><a href="./prompts/mv2-177-zero-edit-30-second-one-pass-stylized.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-177">Gallery →</a> · 16:9 · 30s · Anime &amp; Stylized</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-49-night-sky-pyrotechnics-festival-motion-study.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-49-awed_urshy-e669c6e1e158.webp" alt="Night Sky Pyrotechnics Festival Motion Study" width="100%" /></a><br>
 <a href="./prompts/mv2-49-night-sky-pyrotechnics-festival-motion-study.md"><strong>Night Sky Pyrotechnics Festival Motion Study</strong></a><br>
 <a href="https://x.com/Awed_Urshy/status/2133392682051674478">@Awed_Urshy</a><br>
-<sub><a href="./prompts/mv2-49-night-sky-pyrotechnics-festival-motion-study.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-49">Gallery →</a> · 16:9 · 10s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-49-night-sky-pyrotechnics-festival-motion-study.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-49">Gallery →</a> · 16:9 · 10s · Cinematic Audio</sub>
 </td>
 </tr>
 </table>
 
 <a id="vfx-audio"></a>
 
-## VFX, Action & Native Audio (6) · [Try Native-Audio Video API ($0.01/s) →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=section&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-sec-vfx-audio)
+## VFX, Action & Native Audio (6) · [Try Native-Audio Video API ($0.01/s) →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-sec-vfx-audio)
 
 <table>
 <tr>
@@ -213,19 +213,19 @@ Make an 8-second perfume ad with Midjourney V9 + Muse Video 2 · 33s demo · [EN
 <a href="./prompts/mv2-55-vertical-glass-elevator-descent-to-the.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-55-miokonbodaysai-b1f1baace579.webp" alt="Vertical Glass Elevator Descent to the Deep Sea" width="100%" /></a><br>
 <a href="./prompts/mv2-55-vertical-glass-elevator-descent-to-the.md"><strong>Vertical Glass Elevator Descent to the Deep Sea</strong></a><br>
 <a href="https://x.com/miokonboDaysAI/status/2133566497641611720">@miokonboDaysAI</a><br>
-<sub><a href="./prompts/mv2-55-vertical-glass-elevator-descent-to-the.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-55">Gallery →</a> · 9:16 · 8s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-55-vertical-glass-elevator-descent-to-the.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-55">Gallery →</a> · 9:16 · 8s · Cinematic Audio</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-125-30-second-continuous-mascot-adventure-travel-clip.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-125-naittt-12f001dd5e64.webp" alt="30-Second Continuous Mascot Adventure Travel Clip" width="100%" /></a><br>
 <a href="./prompts/mv2-125-30-second-continuous-mascot-adventure-travel-clip.md"><strong>30-Second Continuous Mascot Adventure Travel Clip</strong></a><br>
 <a href="https://x.com/Naittt/status/2134337993175666767">@Naittt</a><br>
-<sub><a href="./prompts/mv2-125-30-second-continuous-mascot-adventure-travel-clip.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-125">Gallery →</a> · 9:16 · 30s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-125-30-second-continuous-mascot-adventure-travel-clip.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-125">Gallery →</a> · 9:16 · 30s · Cinematic Audio</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-135-one-shot-vertical-social-challenge-comedy-clip.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-135-manto_ai-b3260aef23cc.webp" alt="One-Shot Vertical Social Challenge Comedy Clip (15s)" width="100%" /></a><br>
 <a href="./prompts/mv2-135-one-shot-vertical-social-challenge-comedy-clip.md"><strong>One-Shot Vertical Social Challenge Comedy Clip (15s)</strong></a><br>
 <a href="https://x.com/Manto_ai/status/2134276278115262501">@Manto_ai</a><br>
-<sub><a href="./prompts/mv2-135-one-shot-vertical-social-challenge-comedy-clip.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-135">Gallery →</a> · 9:16 · 15s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-135-one-shot-vertical-social-challenge-comedy-clip.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-135">Gallery →</a> · 9:16 · 15s · Cinematic Audio</sub>
 </td>
 </tr>
 <tr>
@@ -233,19 +233,19 @@ Make an 8-second perfume ad with Midjourney V9 + Muse Video 2 · 33s demo · [EN
 <a href="./prompts/mv2-27-hands-on-evaluation-of-muse-video.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-27-testingcatalog-862198089da0.webp" alt="Hands-On Evaluation of Muse Video 2 &amp; Image 2" width="100%" /></a><br>
 <a href="./prompts/mv2-27-hands-on-evaluation-of-muse-video.md"><strong>Hands-On Evaluation of Muse Video 2 &amp; Image 2</strong></a><br>
 <a href="https://x.com/testingcatalog/status/2133339218529472766">@testingcatalog</a><br>
-<sub><a href="./prompts/mv2-27-hands-on-evaluation-of-muse-video.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-27">Gallery →</a> · 4:3 · 10s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-27-hands-on-evaluation-of-muse-video.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-27">Gallery →</a> · 4:3 · 10s · Cinematic Audio</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-190-4-3-camera-style-synchronized-audio-creative.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-190-makingendless-a6f496fa016d.webp" alt="4:3 Camera Style &amp; Synchronized Audio Creative Demo (15s)" width="100%" /></a><br>
 <a href="./prompts/mv2-190-4-3-camera-style-synchronized-audio-creative.md"><strong>4:3 Camera Style &amp; Synchronized Audio Creative Demo (15s)</strong></a><br>
 <a href="https://x.com/makingendless/status/2133360383666888824">@makingendless</a><br>
-<sub><a href="./prompts/mv2-190-4-3-camera-style-synchronized-audio-creative.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-190">Gallery →</a> · 4:3 · 15s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-190-4-3-camera-style-synchronized-audio-creative.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-190">Gallery →</a> · 4:3 · 15s · Cinematic Audio</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-58-cli-driven-muse-image-2-video.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-58-awed_urshy-aec34d8265c3.webp" alt="CLI-Driven Muse Image 2 &amp; Video 2 Pipeline Test" width="100%" /></a><br>
 <a href="./prompts/mv2-58-cli-driven-muse-image-2-video.md"><strong>CLI-Driven Muse Image 2 &amp; Video 2 Pipeline Test</strong></a><br>
 <a href="https://x.com/Awed_Urshy/status/2133389387249627265">@Awed_Urshy</a><br>
-<sub><a href="./prompts/mv2-58-cli-driven-muse-image-2-video.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-58">Gallery →</a> · 4:3 · 10s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-58-cli-driven-muse-image-2-video.md">Prompt</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-card-mv2-58">Gallery →</a> · 4:3 · 10s · Cinematic Audio</sub>
 </td>
 </tr>
 </table>
@@ -491,7 +491,7 @@ Showing **30** curated showcases (matched row aspect ratios) above the full inde
 | Capability | Meta Muse Video 2 (`muse-video-2`) on BeatAPI |
 | --- | --- |
 | **BeatAPI Endpoint** | `POST https://api.beatapi.io/v1/videos/tasks` |
-| **BeatAPI List Price** | **`$0.01 / sec`** (`4s = $0.04`, `10s = $0.10`, `30s = $0.30`) — [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-pricing) |
+| **BeatAPI List Price** | **`$0.01 / sec`** (`4s = $0.04`, `10s = $0.10`, `30s = $0.30`) — [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-pricing) |
 | **vs Meta Official API** | **87.5% off / 8x cheaper** (Meta official `$0.08/sec`) |
 | **Resolution & Output** | `4`–`30` whole seconds, `720p` / `24fps`, **always-on native synced spatial audio** |
 | **Reference Inputs** | `reference_images`: `1`–`10` public HTTPS URLs (`≤40 MB` each, **`$0` surcharge**) |
@@ -500,13 +500,13 @@ Showing **30** curated showcases (matched row aspect ratios) above the full inde
 
 ### End-to-End Muse Image 2 -> Muse Video 2 Loop (`$0.108` for 10s)
 
-1. Lock character, product, or layout keyframes first with **`muse-image-2`** (**`$0.008/img`** flat; see [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts) and [Muse Image 2 API](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-image-api)).
+1. Lock character, product, or layout keyframes first with **`muse-image-2`** (**`$0.008/img`** flat; see [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts) and [Muse Image 2 API](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-image-api)).
 2. Pass the returned HTTPS image URL directly into **`muse-video-2`** via `reference_images` (`$0.01/s`, 4–30s 720p with native dialogue, SFX, and spatial audio — **87.5% cheaper** than Meta's `$0.08/s` list rate).
 3. Upload local reference files via `POST https://api.beatapi.io/v1/files`, attach an `Idempotency-Key` header for 24h retry safety, and poll `GET https://api.beatapi.io/v1/tasks/{task_id}` (or use `callback_url` webhooks).
 
 ### Quickstart (`curl`)
 
-Get an API key at [beatapi.io/dashboard](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-dashboard) and review full schema in [Muse Video 2 API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-docs):
+Get an API key at [beatapi.io/dashboard](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-dashboard) and review full schema in [Muse Video 2 API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-docs):
 
 ```bash
 curl --request POST \
@@ -528,8 +528,8 @@ curl --request POST \
 
 ## Official Resources & 6-Repo Ecosystem
 
-- **[Muse Video 2 API ($0.01/s · 87.5% Off)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-video-api)** · [Quick Guide](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-quick-guide) · [API Reference](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-video-docs) · [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-pricing) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-dashboard)
-- **[BeatAPI Live Muse Video 2 Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-gallery)**
+- **[Muse Video 2 API ($0.01/s · 87.5% Off)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-video-api)** · [Quick Guide](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-quick-guide) · [API Reference](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-video-docs) · [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-pricing) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-dashboard)
+- **[BeatAPI Live Muse Video 2 Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-footer-gallery)**
 - **[RapidAPI Hub](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)** — official BeatAPI access channel on RapidAPI Hub
 
 - [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) — This repo — 214 verified Muse Video 2 X cases, permanent R2 visual wall & copy-ready cURL pages

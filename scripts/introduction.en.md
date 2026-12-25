@@ -9,7 +9,7 @@
 | Capability | Meta Muse Video 2 (`muse-video-2`) on BeatAPI |
 | --- | --- |
 | **BeatAPI Endpoint** | `POST https://api.beatapi.io/v1/videos/tasks` |
-| **BeatAPI List Price** | **`$0.01 / sec`** (`4s = $0.04`, `10s = $0.10`, `30s = $0.30`) — [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-pricing) |
+| **BeatAPI List Price** | **`$0.01 / sec`** (`4s = $0.04`, `10s = $0.10`, `30s = $0.30`) — [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-pricing) |
 | **vs Meta Official API** | **87.5% off / 8x cheaper** (Meta official `$0.08/sec`) |
 | **Resolution & Output** | `4`–`30` whole seconds, `720p` / `24fps`, **always-on native synced spatial audio** |
 | **Reference Inputs** | `reference_images`: `1`–`10` public HTTPS URLs (`≤40 MB` each, **`$0` surcharge**) |
@@ -18,13 +18,13 @@
 
 ### End-to-End Muse Image 2 -> Muse Video 2 Loop (`$0.108` for 10s)
 
-1. Lock character, product, or layout keyframes first with **`muse-image-2`** (**`$0.008/img`** flat; see [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts) and [Muse Image 2 API](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-image-api)).
+1. Lock character, product, or layout keyframes first with **`muse-image-2`** (**`$0.008/img`** flat; see [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts) and [Muse Image 2 API](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-image-api)).
 2. Pass the returned HTTPS image URL directly into **`muse-video-2`** via `reference_images` (`$0.01/s`, 4–30s 720p with native dialogue, SFX, and spatial audio — **87.5% cheaper** than Meta's `$0.08/s` list rate).
 3. Upload local reference files via `POST https://api.beatapi.io/v1/files`, attach an `Idempotency-Key` header for 24h retry safety, and poll `GET https://api.beatapi.io/v1/tasks/{task_id}` (or use `callback_url` webhooks).
 
 ### Quickstart (`curl`)
 
-Get an API key at [beatapi.io/dashboard](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-dashboard) and review full schema in [Muse Video 2 API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-docs):
+Get an API key at [beatapi.io/dashboard](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-dashboard) and review full schema in [Muse Video 2 API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=en-intro-docs):
 
 ```bash
 curl --request POST \

@@ -1,10 +1,10 @@
-<p align="center"><a href="https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-hero"><img src="./assets/readme-hero.webp" alt="Awesome Muse Video 2 Prompts by BeatAPI" width="100%" /></a></p>
+<p align="center"><a href="https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-hero"><img src="./assets/readme-hero.webp" alt="Awesome Muse Video 2 Prompts by BeatAPI" width="100%" /></a></p>
 
 # Awesome Muse Video 2 Prompts（中文版）
 
-由 [BeatAPI](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-lead-brand) 维护的 **Meta Muse Video 2** 开源提示词画廊（**214 条核验 X 案例 · 永久 R2 WebP 预览**）— **`$0.01/秒`**（比 Meta 官方 `$0.08/秒` **直省 87.5%**），720p / 4–30 秒 / 原生同步空间音频 / 10 图参考 0 加价。
+由 [BeatAPI](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-lead-brand) 维护的 **Meta Muse Video 2** 开源提示词画廊（**214 条核验 X 案例 · 永久 R2 WebP 预览**）— **`$0.01/秒`**（比 Meta 官方 `$0.08/秒` **直省 87.5%**），720p / 4–30 秒 / 原生同步空间音频 / 10 图参考 0 加价。
 
-[**调用 Muse Video 2（$0.01/秒）**](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-video-api) · [**Live Prompt Gallery**](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-gallery) · [**价格表（省 87.5%）**](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-pricing) · [**API 文档**](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-video-docs) · [**获取 Key**](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-dashboard) · [**RapidAPI**](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi) · [全部 214 条索引](#all-prompts) · [姊妹仓：Muse Image 2 (213)](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [English](./README.md)
+[**调用 Muse Video 2（$0.01/秒）**](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-video-api) · [**Live Prompt Gallery**](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-gallery) · [**价格表（省 87.5%）**](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-pricing) · [**API 文档**](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-video-docs) · [**获取 Key**](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-nav-dashboard) · [**RapidAPI**](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi) · [全部 214 条索引](#all-prompts) · [姊妹仓：Muse Image 2 (213)](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [English](./README.md)
 
 [YouTube · REST](https://www.youtube.com/watch?v=hC2K2Mi1SKA) · [日本語](https://www.youtube.com/watch?v=NMXSH49ry20) · [한국어](https://www.youtube.com/watch?v=XeqUflSUJVY) · [Русский](https://www.youtube.com/watch?v=ZuYoNF8W6_s)\
 [vs Seedance 2.6](https://www.youtube.com/watch?v=3VsSGC-UBGY) · [日本語](https://www.youtube.com/watch?v=j4DKXfq4Mqg) · [한국어](https://www.youtube.com/watch?v=I5EDhvlm8tw) · [Русский](https://www.youtube.com/watch?v=hZEbmk3MnJY) · [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)
@@ -17,7 +17,7 @@
 
 <a id="cinematic-storytelling"></a>
 
-## 电影叙事与长镜头 (6) · [调用电影视频 API（$0.01/秒） →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=section&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-sec-cinematic-storytelling)
+## 电影叙事与长镜头 (6) · [调用电影视频 API（$0.01/秒） →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-sec-cinematic-storytelling)
 
 <table>
 <tr>
@@ -25,19 +25,19 @@
 <a href="./prompts/mv2-02-from-idea-to-motion-and-sound.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-02-muse-1ca51f6a5971.webp" alt="从创意到动态音画：Muse 2 官方发布样片" width="100%" /></a><br>
 <a href="./prompts/mv2-02-from-idea-to-motion-and-sound.md"><strong>从创意到动态音画：Muse 2 官方发布样片</strong></a><br>
 <a href="https://x.com/Muse/status/2133324113347256617">@Muse</a><br>
-<sub><a href="./prompts/mv2-02-from-idea-to-motion-and-sound.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-02">在线画廊 →</a> · 16:9 · 30s · Official Launch</sub>
+<sub><a href="./prompts/mv2-02-from-idea-to-motion-and-sound.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-02">在线画廊 →</a> · 16:9 · 30s · Official Launch</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-03-desert-sci-fi-dune-cinematic-showcase.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-03-alexandr_wang-de3a668f05fd.webp" alt="沙漠科幻沙丘电影级实测短片" width="100%" /></a><br>
 <a href="./prompts/mv2-03-desert-sci-fi-dune-cinematic-showcase.md"><strong>沙漠科幻沙丘电影级实测短片</strong></a><br>
 <a href="https://x.com/alexandr_wang/status/2133401467201687582">@alexandr_wang</a><br>
-<sub><a href="./prompts/mv2-03-desert-sci-fi-dune-cinematic-showcase.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-03">在线画廊 →</a> · 16:9 · 20s · Official Launch</sub>
+<sub><a href="./prompts/mv2-03-desert-sci-fi-dune-cinematic-showcase.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-03">在线画廊 →</a> · 16:9 · 20s · Official Launch</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-04-generate-extend-edit-with-synchronized-audio.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-04-alexandr_wang-a7e82e449f3b.webp" alt="单模型实现生成、续写与带音视频编辑" width="100%" /></a><br>
 <a href="./prompts/mv2-04-generate-extend-edit-with-synchronized-audio.md"><strong>单模型实现生成、续写与带音视频编辑</strong></a><br>
 <a href="https://x.com/alexandr_wang/status/2133321672648524212">@alexandr_wang</a><br>
-<sub><a href="./prompts/mv2-04-generate-extend-edit-with-synchronized-audio.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-04">在线画廊 →</a> · 16:9 · 30s · Official Launch</sub>
+<sub><a href="./prompts/mv2-04-generate-extend-edit-with-synchronized-audio.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-04">在线画廊 →</a> · 16:9 · 30s · Official Launch</sub>
 </td>
 </tr>
 <tr>
@@ -45,26 +45,26 @@
 <a href="./prompts/mv2-10-antarctica-trip-photos-animated-into-720p.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-10-qiuruih-130b6daa6a72.webp" alt="南极旅行实拍照片多图转动态短片" width="100%" /></a><br>
 <a href="./prompts/mv2-10-antarctica-trip-photos-animated-into-720p.md"><strong>南极旅行实拍照片多图转动态短片</strong></a><br>
 <a href="https://x.com/QiuruiH/status/2133342655325298893">@QiuruiH</a><br>
-<sub><a href="./prompts/mv2-10-antarctica-trip-photos-animated-into-720p.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-10">在线画廊 →</a> · 16:9 · 30s · Official Launch</sub>
+<sub><a href="./prompts/mv2-10-antarctica-trip-photos-animated-into-720p.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-10">在线画廊 →</a> · 16:9 · 30s · Official Launch</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-30-atmospheric-cinema-clip-with-synced-ambient.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-30-michelleekokoko-d7c7fdfe5b75.webp" alt="氛围感电影片段与同步环境音效演示" width="100%" /></a><br>
 <a href="./prompts/mv2-30-atmospheric-cinema-clip-with-synced-ambient.md"><strong>氛围感电影片段与同步环境音效演示</strong></a><br>
 <a href="https://x.com/michelleekokoko/status/2133325720600629273">@michelleekokoko</a><br>
-<sub><a href="./prompts/mv2-30-atmospheric-cinema-clip-with-synced-ambient.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-30">在线画廊 →</a> · 16:9 · 10s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-30-atmospheric-cinema-clip-with-synced-ambient.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-30">在线画廊 →</a> · 16:9 · 10s · Cinematic Audio</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-32-chill-visual-mood-piece-image-2.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-32-imhaotian-db1b31bdc95b.webp" alt="松弛氛围感音画实验短片" width="100%" /></a><br>
 <a href="./prompts/mv2-32-chill-visual-mood-piece-image-2.md"><strong>松弛氛围感音画实验短片</strong></a><br>
 <a href="https://x.com/imhaotian/status/2133435065686483406">@imhaotian</a><br>
-<sub><a href="./prompts/mv2-32-chill-visual-mood-piece-image-2.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-32">在线画廊 →</a> · 16:9 · 30s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-32-chill-visual-mood-piece-image-2.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-32">在线画廊 →</a> · 16:9 · 30s · Cinematic Audio</sub>
 </td>
 </tr>
 </table>
 
 <a id="commercial-product"></a>
 
-## 商业广告与产品实拍 (6) · [调用商业广告视频 API（$0.01/秒） →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=section&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-sec-commercial-product)
+## 商业广告与产品实拍 (6) · [调用商业广告视频 API（$0.01/秒） →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-sec-commercial-product)
 
 <table>
 <tr>
@@ -72,19 +72,19 @@
 <a href="./prompts/mv2-76-1962-montana-farmhouse-documentary-interview-30s-full.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-76-oggii_0-71ed60620d06.webp" alt="1962 蒙大拿农舍 30 秒纪录片人物专访（完整提示词）" width="100%" /></a><br>
 <a href="./prompts/mv2-76-1962-montana-farmhouse-documentary-interview-30s-full.md"><strong>1962 蒙大拿农舍 30 秒纪录片人物专访（完整提示词）</strong></a><br>
 <a href="https://x.com/oggii_0/status/2134290736325529717">@oggii_0</a><br>
-<sub><a href="./prompts/mv2-76-1962-montana-farmhouse-documentary-interview-30s-full.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-76">在线画廊 →</a> · 16:9 · 30s · Product Ad</sub>
+<sub><a href="./prompts/mv2-76-1962-montana-farmhouse-documentary-interview-30s-full.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-76">在线画廊 →</a> · 16:9 · 30s · Product Ad</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-87-stop-motion-toy-police-officer-kids-cartoon.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-87-heywiktor-7828dec74dfd.webp" alt="玩具小警官定格动画儿童短片 20 秒（完整提示词）" width="100%" /></a><br>
 <a href="./prompts/mv2-87-stop-motion-toy-police-officer-kids-cartoon.md"><strong>玩具小警官定格动画儿童短片 20 秒（完整提示词）</strong></a><br>
 <a href="https://x.com/heywiktor/status/2134309052721123512">@heywiktor</a><br>
-<sub><a href="./prompts/mv2-87-stop-motion-toy-police-officer-kids-cartoon.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-87">在线画廊 →</a> · 16:9 · 20s · Product Ad</sub>
+<sub><a href="./prompts/mv2-87-stop-motion-toy-police-officer-kids-cartoon.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-87">在线画廊 →</a> · 16:9 · 20s · Product Ad</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-164-two-character-natural-dialogue-performance-breakdown.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-164-victorinfocus-a2b6b75ae149.webp" alt="双人自然对白演技与微表情实拍感拆解" width="100%" /></a><br>
 <a href="./prompts/mv2-164-two-character-natural-dialogue-performance-breakdown.md"><strong>双人自然对白演技与微表情实拍感拆解</strong></a><br>
 <a href="https://x.com/VictorInFocus/status/2134439680439448038">@VictorInFocus</a><br>
-<sub><a href="./prompts/mv2-164-two-character-natural-dialogue-performance-breakdown.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-164">在线画廊 →</a> · 16:9 · 30s · Product Ad</sub>
+<sub><a href="./prompts/mv2-164-two-character-natural-dialogue-performance-breakdown.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-164">在线画廊 →</a> · 16:9 · 30s · Product Ad</sub>
 </td>
 </tr>
 <tr>
@@ -92,26 +92,26 @@
 <a href="./prompts/mv2-14-single-prompt-vertical-ugc-product-commercial.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-14-ronrauwerda-75c7cb844b65.webp" alt="单条提示词直出竖屏 UGC 商品广告" width="100%" /></a><br>
 <a href="./prompts/mv2-14-single-prompt-vertical-ugc-product-commercial.md"><strong>单条提示词直出竖屏 UGC 商品广告</strong></a><br>
 <a href="https://x.com/RonRauwerda/status/2133352019281035309">@RonRauwerda</a><br>
-<sub><a href="./prompts/mv2-14-single-prompt-vertical-ugc-product-commercial.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-14">在线画廊 →</a> · 9:16 · 15s · Product Ad</sub>
+<sub><a href="./prompts/mv2-14-single-prompt-vertical-ugc-product-commercial.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-14">在线画廊 →</a> · 9:16 · 15s · Product Ad</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-71-one-shot-pure-text-to-video-ugc.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-71-venturetwins-a69c6ec748ba.webp" alt="单提示词直出超高写实 UGC 口播实测" width="100%" /></a><br>
 <a href="./prompts/mv2-71-one-shot-pure-text-to-video-ugc.md"><strong>单提示词直出超高写实 UGC 口播实测</strong></a><br>
 <a href="https://x.com/venturetwins/status/2133637348395266115">@venturetwins</a><br>
-<sub><a href="./prompts/mv2-71-one-shot-pure-text-to-video-ugc.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-71">在线画廊 →</a> · 9:16 · 29s · Product Ad</sub>
+<sub><a href="./prompts/mv2-71-one-shot-pure-text-to-video-ugc.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-71">在线画廊 →</a> · 9:16 · 29s · Product Ad</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-37-vertical-9-16-social-ugc-ad.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-37-rjrazzle-b2b7e1fe89b7.webp" alt="9:16 竖屏社媒 UGC 广告写实度实测" width="100%" /></a><br>
 <a href="./prompts/mv2-37-vertical-9-16-social-ugc-ad.md"><strong>9:16 竖屏社媒 UGC 广告写实度实测</strong></a><br>
 <a href="https://x.com/rjrazzle/status/2133490892975788260">@rjrazzle</a><br>
-<sub><a href="./prompts/mv2-37-vertical-9-16-social-ugc-ad.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-37">在线画廊 →</a> · 9:16 · 30s · Product Ad</sub>
+<sub><a href="./prompts/mv2-37-vertical-9-16-social-ugc-ad.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-37">在线画廊 →</a> · 9:16 · 30s · Product Ad</sub>
 </td>
 </tr>
 </table>
 
 <a id="character-consistency"></a>
 
-## 角色一致性与多图参考 (6) · [调用多图参考视频 API（0 加价） →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=section&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-sec-character-consistency)
+## 角色一致性与多图参考 (6) · [调用多图参考视频 API（0 加价） →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-sec-character-consistency)
 
 <table>
 <tr>
@@ -119,19 +119,19 @@
 <a href="./prompts/mv2-18-facial-identity-lock-across-dynamic-camera.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-18-lonely__mh-d527e2a41fa9.webp" alt="动态运镜下的高保真人物锁脸实测" width="100%" /></a><br>
 <a href="./prompts/mv2-18-facial-identity-lock-across-dynamic-camera.md"><strong>动态运镜下的高保真人物锁脸实测</strong></a><br>
 <a href="https://x.com/Lonely__MH/status/2133468463574528289">@Lonely__MH</a><br>
-<sub><a href="./prompts/mv2-18-facial-identity-lock-across-dynamic-camera.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-18">在线画廊 →</a> · 9:16 · 10s · Character Consistency</sub>
+<sub><a href="./prompts/mv2-18-facial-identity-lock-across-dynamic-camera.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-18">在线画廊 →</a> · 9:16 · 10s · Character Consistency</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-08-expressive-character-meme-dialogue-demo.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-08-alexandr_wang-9578b2a27448.webp" alt="高表现力角色对白与趣味短片实测" width="100%" /></a><br>
 <a href="./prompts/mv2-08-expressive-character-meme-dialogue-demo.md"><strong>高表现力角色对白与趣味短片实测</strong></a><br>
 <a href="https://x.com/alexandr_wang/status/2133328235463365060">@alexandr_wang</a><br>
-<sub><a href="./prompts/mv2-08-expressive-character-meme-dialogue-demo.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-08">在线画廊 →</a> · 9:16 · 20s · Official Launch</sub>
+<sub><a href="./prompts/mv2-08-expressive-character-meme-dialogue-demo.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-08">在线画廊 →</a> · 9:16 · 20s · Official Launch</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-11-multi-scene-character-environment-launch-reel.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-11-naomigleit-8cfb5ab948bf.webp" alt="多场景角色与环境连贯演示" width="100%" /></a><br>
 <a href="./prompts/mv2-11-multi-scene-character-environment-launch-reel.md"><strong>多场景角色与环境连贯演示</strong></a><br>
 <a href="https://x.com/naomigleit/status/2133361378908164408">@naomigleit</a><br>
-<sub><a href="./prompts/mv2-11-multi-scene-character-environment-launch-reel.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-11">在线画廊 →</a> · 9:16 · 20s · Official Launch</sub>
+<sub><a href="./prompts/mv2-11-multi-scene-character-environment-launch-reel.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-11">在线画廊 →</a> · 9:16 · 20s · Official Launch</sub>
 </td>
 </tr>
 <tr>
@@ -139,26 +139,26 @@
 <a href="./prompts/mv2-191-early-access-holiday-narrative-short-film-snowy.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-191-jasonzada-8dacbe7570ab.webp" alt="Meta 官方早期合作：雪夜圣诞温情剧情短片" width="100%" /></a><br>
 <a href="./prompts/mv2-191-early-access-holiday-narrative-short-film-snowy.md"><strong>Meta 官方早期合作：雪夜圣诞温情剧情短片</strong></a><br>
 <a href="https://x.com/jasonzada/status/2133697300182741116">@jasonzada</a><br>
-<sub><a href="./prompts/mv2-191-early-access-holiday-narrative-short-film-snowy.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-191">在线画廊 →</a> · 16:9 · 30s · Character Consistency</sub>
+<sub><a href="./prompts/mv2-191-early-access-holiday-narrative-short-film-snowy.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-191">在线画廊 →</a> · 16:9 · 30s · Character Consistency</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-20-character-continuity-multi-shot-launch-showcase.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-20-tomlikesrobots-5dd36084f447.webp" alt="角色连贯性与多镜头切换实测" width="100%" /></a><br>
 <a href="./prompts/mv2-20-character-continuity-multi-shot-launch-showcase.md"><strong>角色连贯性与多镜头切换实测</strong></a><br>
 <a href="https://x.com/TomLikesRobots/status/2133327585085907445">@TomLikesRobots</a><br>
-<sub><a href="./prompts/mv2-20-character-continuity-multi-shot-launch-showcase.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-20">在线画廊 →</a> · 16:9 · 10s · Character Consistency</sub>
+<sub><a href="./prompts/mv2-20-character-continuity-multi-shot-launch-showcase.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-20">在线画廊 →</a> · 16:9 · 10s · Character Consistency</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-45-zero-shot-reference-image-hair-lighting.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-45-clairecc24-53043c151b57.webp" alt="零样本参考图发丝光影精准锁定测试" width="100%" /></a><br>
 <a href="./prompts/mv2-45-zero-shot-reference-image-hair-lighting.md"><strong>零样本参考图发丝光影精准锁定测试</strong></a><br>
 <a href="https://x.com/clairecc24/status/2133483227117752810">@clairecc24</a><br>
-<sub><a href="./prompts/mv2-45-zero-shot-reference-image-hair-lighting.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-45">在线画廊 →</a> · 16:9 · 10s · Character Consistency</sub>
+<sub><a href="./prompts/mv2-45-zero-shot-reference-image-hair-lighting.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-45">在线画廊 →</a> · 16:9 · 10s · Character Consistency</sub>
 </td>
 </tr>
 </table>
 
 <a id="anime-stylized"></a>
 
-## 动漫与风格化世界 (6) · [调用风格化视频 API（$0.01/秒） →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=section&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-sec-anime-stylized)
+## 动漫与风格化世界 (6) · [调用风格化视频 API（$0.01/秒） →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-sec-anime-stylized)
 
 <table>
 <tr>
@@ -166,19 +166,19 @@
 <a href="./prompts/mv2-147-red-light-30s-one-shot-neon-anime.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-147-drew_ai_arts-73ac406268ba.webp" alt="《红灯》30 秒一镜到底雨夜霓虹动漫街头飙车" width="100%" /></a><br>
 <a href="./prompts/mv2-147-red-light-30s-one-shot-neon-anime.md"><strong>《红灯》30 秒一镜到底雨夜霓虹动漫街头飙车</strong></a><br>
 <a href="https://x.com/Drew_AI_Arts/status/2134514532760289429">@Drew_AI_Arts</a><br>
-<sub><a href="./prompts/mv2-147-red-light-30s-one-shot-neon-anime.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-147">在线画廊 →</a> · 16:9 · 30s · Anime &amp; Stylized</sub>
+<sub><a href="./prompts/mv2-147-red-light-30s-one-shot-neon-anime.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-147">在线画廊 →</a> · 16:9 · 30s · Anime &amp; Stylized</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-166-music-voice-synced-short-anime-animation-test.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-166-circleback-edb8f1d1c8b8.webp" alt="配乐与人声同步动漫短片生成实测" width="100%" /></a><br>
 <a href="./prompts/mv2-166-music-voice-synced-short-anime-animation-test.md"><strong>配乐与人声同步动漫短片生成实测</strong></a><br>
 <a href="https://x.com/circleback/status/2134436029407101113">@circleback</a><br>
-<sub><a href="./prompts/mv2-166-music-voice-synced-short-anime-animation-test.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-166">在线画廊 →</a> · 16:9 · 4s · Anime &amp; Stylized</sub>
+<sub><a href="./prompts/mv2-166-music-voice-synced-short-anime-animation-test.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-166">在线画廊 →</a> · 16:9 · 4s · Anime &amp; Stylized</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-41-10-second-one-take-anime-hand.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-41-viva_artificial-f80bb0ecfa69.webp" alt="双角色参考图 10 秒一镜到底动漫格斗" width="100%" /></a><br>
 <a href="./prompts/mv2-41-10-second-one-take-anime-hand.md"><strong>双角色参考图 10 秒一镜到底动漫格斗</strong></a><br>
 <a href="https://x.com/viva_artificial/status/2133447238680776856">@viva_artificial</a><br>
-<sub><a href="./prompts/mv2-41-10-second-one-take-anime-hand.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-41">在线画廊 →</a> · 16:9 · 10s · Anime &amp; Stylized</sub>
+<sub><a href="./prompts/mv2-41-10-second-one-take-anime-hand.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-41">在线画廊 →</a> · 16:9 · 10s · Anime &amp; Stylized</sub>
 </td>
 </tr>
 <tr>
@@ -186,26 +186,26 @@
 <a href="./prompts/mv2-101-fluid-high-frame-rate-sports-anime-match.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-101-leviwoyun-cfb73b9dbcf5.webp" alt="拒绝 PPT 动漫：足球热血番流畅运动镜头实测" width="100%" /></a><br>
 <a href="./prompts/mv2-101-fluid-high-frame-rate-sports-anime-match.md"><strong>拒绝 PPT 动漫：足球热血番流畅运动镜头实测</strong></a><br>
 <a href="https://x.com/Leviwoyun/status/2133830005528608927">@Leviwoyun</a><br>
-<sub><a href="./prompts/mv2-101-fluid-high-frame-rate-sports-anime-match.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-101">在线画廊 →</a> · 16:9 · 30s · Anime &amp; Stylized</sub>
+<sub><a href="./prompts/mv2-101-fluid-high-frame-rate-sports-anime-match.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-101">在线画廊 →</a> · 16:9 · 30s · Anime &amp; Stylized</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-177-zero-edit-30-second-one-pass-stylized.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-177-crowdswin-d620b3cbe1ab.webp" alt="零剪辑 30 秒单次直出高完成度动漫短片" width="100%" /></a><br>
 <a href="./prompts/mv2-177-zero-edit-30-second-one-pass-stylized.md"><strong>零剪辑 30 秒单次直出高完成度动漫短片</strong></a><br>
 <a href="https://x.com/crowdswin/status/2133582633573478731">@crowdswin</a><br>
-<sub><a href="./prompts/mv2-177-zero-edit-30-second-one-pass-stylized.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-177">在线画廊 →</a> · 16:9 · 30s · Anime &amp; Stylized</sub>
+<sub><a href="./prompts/mv2-177-zero-edit-30-second-one-pass-stylized.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-177">在线画廊 →</a> · 16:9 · 30s · Anime &amp; Stylized</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-49-night-sky-pyrotechnics-festival-motion-study.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-49-awed_urshy-e669c6e1e158.webp" alt="夜空烟花大会光影与音效动态测试" width="100%" /></a><br>
 <a href="./prompts/mv2-49-night-sky-pyrotechnics-festival-motion-study.md"><strong>夜空烟花大会光影与音效动态测试</strong></a><br>
 <a href="https://x.com/Awed_Urshy/status/2133392682051674478">@Awed_Urshy</a><br>
-<sub><a href="./prompts/mv2-49-night-sky-pyrotechnics-festival-motion-study.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-49">在线画廊 →</a> · 16:9 · 10s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-49-night-sky-pyrotechnics-festival-motion-study.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-49">在线画廊 →</a> · 16:9 · 10s · Cinematic Audio</sub>
 </td>
 </tr>
 </table>
 
 <a id="vfx-audio"></a>
 
-## 特效动作与原生空间音频 (6) · [调用原生音频视频 API（$0.01/秒） →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=section&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-sec-vfx-audio)
+## 特效动作与原生空间音频 (6) · [调用原生音频视频 API（$0.01/秒） →](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-sec-vfx-audio)
 
 <table>
 <tr>
@@ -213,19 +213,19 @@
 <a href="./prompts/mv2-55-vertical-glass-elevator-descent-to-the.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-55-miokonbodaysai-b1f1baace579.webp" alt="竖屏透明电梯潜入深海夜景视觉短片" width="100%" /></a><br>
 <a href="./prompts/mv2-55-vertical-glass-elevator-descent-to-the.md"><strong>竖屏透明电梯潜入深海夜景视觉短片</strong></a><br>
 <a href="https://x.com/miokonboDaysAI/status/2133566497641611720">@miokonboDaysAI</a><br>
-<sub><a href="./prompts/mv2-55-vertical-glass-elevator-descent-to-the.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-55">在线画廊 →</a> · 9:16 · 8s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-55-vertical-glass-elevator-descent-to-the.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-55">在线画廊 →</a> · 9:16 · 8s · Cinematic Audio</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-125-30-second-continuous-mascot-adventure-travel-clip.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-125-naittt-12f001dd5e64.webp" alt="一口气直出 30 秒萌宠吉祥物旅行短片" width="100%" /></a><br>
 <a href="./prompts/mv2-125-30-second-continuous-mascot-adventure-travel-clip.md"><strong>一口气直出 30 秒萌宠吉祥物旅行短片</strong></a><br>
 <a href="https://x.com/Naittt/status/2134337993175666767">@Naittt</a><br>
-<sub><a href="./prompts/mv2-125-30-second-continuous-mascot-adventure-travel-clip.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-125">在线画廊 →</a> · 9:16 · 30s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-125-30-second-continuous-mascot-adventure-travel-clip.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-125">在线画廊 →</a> · 9:16 · 30s · Cinematic Audio</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-135-one-shot-vertical-social-challenge-comedy-clip.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-135-manto_ai-b3260aef23cc.webp" alt="15 秒竖屏街头趣味挑战搞笑短视频" width="100%" /></a><br>
 <a href="./prompts/mv2-135-one-shot-vertical-social-challenge-comedy-clip.md"><strong>15 秒竖屏街头趣味挑战搞笑短视频</strong></a><br>
 <a href="https://x.com/Manto_ai/status/2134276278115262501">@Manto_ai</a><br>
-<sub><a href="./prompts/mv2-135-one-shot-vertical-social-challenge-comedy-clip.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-135">在线画廊 →</a> · 9:16 · 15s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-135-one-shot-vertical-social-challenge-comedy-clip.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-135">在线画廊 →</a> · 9:16 · 15s · Cinematic Audio</sub>
 </td>
 </tr>
 <tr>
@@ -233,19 +233,19 @@
 <a href="./prompts/mv2-27-hands-on-evaluation-of-muse-video.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-27-testingcatalog-862198089da0.webp" alt="Muse Video 2 与 Muse Image 2 综合实测评价" width="100%" /></a><br>
 <a href="./prompts/mv2-27-hands-on-evaluation-of-muse-video.md"><strong>Muse Video 2 与 Muse Image 2 综合实测评价</strong></a><br>
 <a href="https://x.com/testingcatalog/status/2133339218529472766">@testingcatalog</a><br>
-<sub><a href="./prompts/mv2-27-hands-on-evaluation-of-muse-video.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-27">在线画廊 →</a> · 4:3 · 10s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-27-hands-on-evaluation-of-muse-video.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-27">在线画廊 →</a> · 4:3 · 10s · Cinematic Audio</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-190-4-3-camera-style-synchronized-audio-creative.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-190-makingendless-a6f496fa016d.webp" alt="4:3 复古摄影机质感与同步音频 15 秒演示" width="100%" /></a><br>
 <a href="./prompts/mv2-190-4-3-camera-style-synchronized-audio-creative.md"><strong>4:3 复古摄影机质感与同步音频 15 秒演示</strong></a><br>
 <a href="https://x.com/makingendless/status/2133360383666888824">@makingendless</a><br>
-<sub><a href="./prompts/mv2-190-4-3-camera-style-synchronized-audio-creative.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-190">在线画廊 →</a> · 4:3 · 15s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-190-4-3-camera-style-synchronized-audio-creative.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-190">在线画廊 →</a> · 4:3 · 15s · Cinematic Audio</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mv2-58-cli-driven-muse-image-2-video.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-58-awed_urshy-aec34d8265c3.webp" alt="命令行驱动 Image 2 与 Video 2 联动实测" width="100%" /></a><br>
 <a href="./prompts/mv2-58-cli-driven-muse-image-2-video.md"><strong>命令行驱动 Image 2 与 Video 2 联动实测</strong></a><br>
 <a href="https://x.com/Awed_Urshy/status/2133389387249627265">@Awed_Urshy</a><br>
-<sub><a href="./prompts/mv2-58-cli-driven-muse-image-2-video.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-58">在线画廊 →</a> · 4:3 · 10s · Cinematic Audio</sub>
+<sub><a href="./prompts/mv2-58-cli-driven-muse-image-2-video.md">提示词</a> · <a href="https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-card-mv2-58">在线画廊 →</a> · 4:3 · 10s · Cinematic Audio</sub>
 </td>
 </tr>
 </table>
@@ -491,7 +491,7 @@
 | 核心能力 | Meta Muse Video 2 (`muse-video-2`) @ BeatAPI |
 | --- | --- |
 | **BeatAPI 接口** | `POST https://api.beatapi.io/v1/videos/tasks` |
-| **BeatAPI 公开价格** | **`$0.01 / 秒`**（4 秒 `$0.04`，10 秒 `$0.10`，30 秒 `$0.30`）— [实时价格表](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-pricing) |
+| **BeatAPI 公开价格** | **`$0.01 / 秒`**（4 秒 `$0.04`，10 秒 `$0.10`，30 秒 `$0.30`）— [实时价格表](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-pricing) |
 | **对比 Meta 官方 API** | **直省 87.5% / 便宜 8 倍**（Meta 官方 `$0.08/秒`） |
 | **输出规格** | `4`–`30` 整秒、`720p` / `24fps`、**自带原生同步空间音频** |
 | **多图参考输入** | `reference_images`：`1`–`10` 条公开 HTTPS 图链（≤40 MB，**0 加价**） |
@@ -500,13 +500,13 @@
 
 ### Muse Image 2 -> Muse Video 2 黄金闭环（10 秒成片仅 `$0.108`）
 
-1. 先用 **`muse-image-2`**（**`$0.008/张`**，详见 [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts) 与 [Muse Image 2 API](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-image-api)）锁死角色、商品与构图关键帧。
+1. 先用 **`muse-image-2`**（**`$0.008/张`**，详见 [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts) 与 [Muse Image 2 API](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-image-api)）锁死角色、商品与构图关键帧。
 2. 将返回的 HTTPS `output.url` 直接传入 **`muse-video-2`** 的 `reference_images` 字段，一次生成 4–30 秒 720p 原生同步音频大片（`$0.01/秒`，比官方 `$0.08/秒` 直省 **87.5%**）。
 3. 本地参考图可先经 `POST https://api.beatapi.io/v1/files` 上传获取公网 URL，配合 `Idempotency-Key`（24h 防重扣）与 `GET https://api.beatapi.io/v1/tasks/{task_id}` 轮询或 `callback_url` Webhook 完成生产级接入。
 
 ### 快速接入（`curl`）
 
-前往 [BeatAPI 控制台](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-dashboard) 获取 API Key，完整参数见 [Muse Video 2 API 文档](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-docs)：
+前往 [BeatAPI 控制台](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-dashboard) 获取 API Key，完整参数见 [Muse Video 2 API 文档](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-intro-docs)：
 
 ```bash
 curl --request POST \
@@ -528,8 +528,8 @@ curl --request POST \
 
 ## 官方资源、开发生态与快速通道
 
-- **[Muse Video 2 API 商业页（$0.01/秒 · 省 87.5%）](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-video-api)** · [快速上手文档](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-quick-guide) · [API 参考文档](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-video-docs) · [实时价格表](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-pricing) · [控制台获取 Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-dashboard)
-- **[BeatAPI 在线 Muse Video 2 提示词画廊](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-gallery)**
+- **[Muse Video 2 API 商业页（$0.01/秒 · 省 87.5%）](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-video-api)** · [快速上手文档](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-quick-guide) · [API 参考文档](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-video-docs) · [实时价格表](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-pricing) · [控制台获取 Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-dashboard)
+- **[BeatAPI 在线 Muse Video 2 提示词画廊](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=zh-footer-gallery)**
 - **[RapidAPI Hub](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)** — BeatAPI 官方 RapidAPI 接入通道
 
 - [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) — 本仓 — 214 条纯 Muse Video 2 X 案例、永久 R2 视觉画廊与 cURL 详情页
