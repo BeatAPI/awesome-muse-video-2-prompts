@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-119` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-19` · **Author**: [@SitgesFranck](https://x.com/SitgesFranck/status/2134305743540998328)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-119) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-119) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-119) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-119) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-119) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/SitgesFranck/status/2134305743540998328)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/SitgesFranck/status/2134305743540998328)
 
 <a href="https://x.com/SitgesFranck/status/2134305743540998328"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-119-sitgesfranck-8915a5216557.webp" alt="French Hyper-Realistic Emotional Testimony Clip (30s)" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Cinematic 30s 16:9 720p sequence inspired by 'French Hyper-Realistic Emotional T
 
 > French creator hyper-realism demonstration generating a 30-second fictional emotional interview clip in Muse Video 2 to highlight photorealistic human expression.
 
-— [@SitgesFranck on X](https://x.com/SitgesFranck/status/2134305743540998328), 2026-12-19
+Source: [@SitgesFranck on X](https://x.com/SitgesFranck/status/2134305743540998328), 2026-12-19
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

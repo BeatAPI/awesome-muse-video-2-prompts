@@ -1,10 +1,10 @@
-# 21:9 Cinema VFX Prototyping & Seamless Extension Roundup
+# 21:9 Cinema VFX Prototyping & Extension Roundup
 
 > **ID**: `mv2-185` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Physics & VFX` · **Aspect Ratio**: `21:9` · **Duration**: `21s` · **Date**: `2026-12-18` · **Author**: [@DataChaz](https://x.com/DataChaz/status/2133845868327608568)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-185) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-185) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-185) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-185) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-185) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/DataChaz/status/2133845868327608568)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/DataChaz/status/2133845868327608568)
 
-<a href="https://x.com/DataChaz/status/2133845868327608568"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-185-datachaz-fdea065b405c.webp" alt="21:9 Cinema VFX Prototyping &amp; Seamless Extension Roundup" width="100%" /></a>
+<a href="https://x.com/DataChaz/status/2133845868327608568"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-185-datachaz-fdea065b405c.webp" alt="21:9 Cinema VFX Prototyping &amp; Extension Roundup" width="100%" /></a>
 
 ## Technical Notes
 
@@ -20,9 +20,9 @@ Cinematic 21s 21:9 720p Muse Video 2 shot inspired by '21:9 Cinema VFX Prototypi
 
 > Curated roundup highlighting early filmmaker VFX prototypes, seamless extensions, and synced audio outputs from Muse Video 2.
 
-— [@DataChaz on X](https://x.com/DataChaz/status/2133845868327608568), 2026-12-18
+Source: [@DataChaz on X](https://x.com/DataChaz/status/2133845868327608568), 2026-12-18
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

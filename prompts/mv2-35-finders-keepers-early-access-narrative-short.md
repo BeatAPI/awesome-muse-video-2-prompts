@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-35` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Multi-Shot` · **Aspect Ratio**: `16:9` · **Duration**: `10s` · **Date**: `2026-12-17` · **Author**: [@juliewdesign_](https://x.com/juliewdesign_/status/2133436198286704971)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-35) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-35) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-35) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-35) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-35) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/juliewdesign_/status/2133436198286704971)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/juliewdesign_/status/2133436198286704971)
 
 <a href="https://x.com/juliewdesign_/status/2133436198286704971"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-35-juliewdesign_-a2877eb54500.webp" alt="FINDERS KEEPERS: Early-Access Narrative Short" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Multi-shot 10s 16:9 720p narrative sequence inspired by 'FINDERS KEEPERS: Early-
 
 > FINDERS KEEPERS I was invited to partner with @meta with early access to muse image 2 and muse video 2 via API for testing ✨ an image generator is always my first step in any creative process, and coincidentally also my favourite way of testing new models – like, can I carry my aesthetic over? cause that's usually my personal stamp of approval 😏 really loved how well the aesthetic translated and how familiar the whole process felt, from storyboarding with images first to animating the videos based on them ✨ especially loved the sense of physicality, the textures and the little nuances in ch...
 
-— [@juliewdesign_ on X](https://x.com/juliewdesign_/status/2133436198286704971), 2026-12-17
+Source: [@juliewdesign_ on X](https://x.com/juliewdesign_/status/2133436198286704971), 2026-12-17
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

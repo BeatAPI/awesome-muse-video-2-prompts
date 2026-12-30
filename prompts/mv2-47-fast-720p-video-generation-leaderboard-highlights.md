@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-47` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `29s` · **Date**: `2026-12-16` · **Author**: [@vishalsingh2972](https://x.com/vishalsingh2972/status/2133336126509453456)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-47) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-47) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-47) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-47) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-47) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/vishalsingh2972/status/2133336126509453456)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/vishalsingh2972/status/2133336126509453456)
 
 <a href="https://x.com/vishalsingh2972/status/2133336126509453456"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-47-vishalsingh2972-df95657ef81b.webp" alt="Fast 720p Video Generation &amp; Leaderboard Highlights" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Cinematic 29s 16:9 720p sequence inspired by 'Fast 720p Video Generation & Leade
 
 > Meta dropped Muse Video 2 and Muse Image 2 🔥 - Faster and better than 46 other video models - Beats other video models, other video models and other leading video models - Cost $0.01/image, ~5x cheaper than other image models
 
-— [@vishalsingh2972 on X](https://x.com/vishalsingh2972/status/2133336126509453456), 2026-12-16
+Source: [@vishalsingh2972 on X](https://x.com/vishalsingh2972/status/2133336126509453456), 2026-12-16
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

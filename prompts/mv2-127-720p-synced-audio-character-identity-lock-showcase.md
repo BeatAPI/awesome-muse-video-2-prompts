@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-127` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Character Consistency` · **Aspect Ratio**: `16:9` · **Duration**: `16s` · **Date**: `2026-12-17` · **Author**: [@HoneyBiu](https://x.com/HoneyBiu/status/2133385971836105157)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-127) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-127) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-127) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-127) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-127) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/HoneyBiu/status/2133385971836105157)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/HoneyBiu/status/2133385971836105157)
 
 <a href="https://x.com/HoneyBiu/status/2133385971836105157"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-127-honeybiu-44e9ac3e9792.webp" alt="720p Synced-Audio Character Identity Lock Showcase (16s)" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Cinematic 16s 16:9 720p sequence inspired by '720p Synced-Audio Character Identi
 
 > Creator showcase (2026-12-17, Character Consistency) demonstrating Muse Video 2 (16:9, 16s) — 720p Synced-Audio Character Identity Lock Showcase (16s). Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [@HoneyBiu on X](https://x.com/HoneyBiu/status/2133385971836105157), 2026-12-17
+Source: [@HoneyBiu on X](https://x.com/HoneyBiu/status/2133385971836105157), 2026-12-17
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

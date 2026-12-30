@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-214` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-19` · **Author**: [@kyrraviper3](https://x.com/kyrraviper3/status/2134291906960220607)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-214) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-214) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-214) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-214) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-214) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/kyrraviper3/status/2134291906960220607)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/kyrraviper3/status/2134291906960220607)
 
 <a href="https://x.com/kyrraviper3/status/2134291906960220607"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-214-kyrraviper3-2cd96e16bdb4.webp" alt="Extended 30-Second Widescreen Cinematic Motion Showcase" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Cinematic 30s 16:9 720p Muse Video 2 shot inspired by 'Extended 30-Second Widesc
 
 > 30-second widescreen Muse Video 2 test clip showcasing extended motion continuity and native audio synthesis.
 
-— [@kyrraviper3 on X](https://x.com/kyrraviper3/status/2134291906960220607), 2026-12-19
+Source: [@kyrraviper3 on X](https://x.com/kyrraviper3/status/2134291906960220607), 2026-12-19
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

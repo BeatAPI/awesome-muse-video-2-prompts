@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-25` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Multi-Shot` · **Aspect Ratio**: `4:3` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@hackapreneur](https://x.com/hackapreneur/status/2133437796295602594)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-25) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-25) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-25) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-25) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-25) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/hackapreneur/status/2133437796295602594)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/hackapreneur/status/2133437796295602594)
 
 <a href="https://x.com/hackapreneur/status/2133437796295602594"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-25-hackapreneur-e3c72a2fbeff.webp" alt="30-Second Synced-Audio Production Unit Economics" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Multi-shot 30s 4:3 720p narrative sequence inspired by '30-Second Synced-Audio P
 
 > 30 seconds of AI video for $2.40. Meta's Muse Video 2 API is $0.08/sec with synced audio. Muse Image 2 is $0.01/image. the next gen of creative apps is going to be very fun to build. Another day. Another new model. Great more competition for other labs and other labs the better
 
-— [@hackapreneur on X](https://x.com/hackapreneur/status/2133437796295602594), 2026-12-17
+Source: [@hackapreneur on X](https://x.com/hackapreneur/status/2133437796295602594), 2026-12-17
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

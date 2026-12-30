@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-108` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Historical Realism` · **Aspect Ratio**: `4:3` · **Duration**: `30s` · **Date**: `2026-12-19` · **Author**: [@Ieventyasar](https://x.com/Ieventyasar/status/2134303029658784056)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-108) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-108) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-108) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-108) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-108) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/Ieventyasar/status/2134303029658784056)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/Ieventyasar/status/2134303029658784056)
 
 <a href="https://x.com/Ieventyasar/status/2134303029658784056"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-108-ieventyasar-fee6268e2497.webp" alt="1990s Bedroom Retro PC Gaming Nostalgia (4:3)" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Cinematic 30s 4:3 720p sequence inspired by '1990s Bedroom Retro PC Gaming Nosta
 
 > Turkish creator 4:3 nostalgic 1990s bedroom clip generated with Muse Video 2 depicting a kid playing classic football management software on a retro PC.
 
-— [@Ieventyasar on X](https://x.com/Ieventyasar/status/2134303029658784056), 2026-12-19
+Source: [@Ieventyasar on X](https://x.com/Ieventyasar/status/2134303029658784056), 2026-12-19
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

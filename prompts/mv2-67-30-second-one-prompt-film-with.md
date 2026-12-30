@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-67` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Physics & VFX` · **Aspect Ratio**: `9:16` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@luck_pathY5](https://x.com/luck_pathY5/status/2133445053871796596)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-67) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-67) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-67) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-67) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-67) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/luck_pathY5/status/2133445053871796596)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/luck_pathY5/status/2133445053871796596)
 
 <a href="https://x.com/luck_pathY5/status/2133445053871796596"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-67-luck_pathy5-923151ee3cd9.webp" alt="30-Second One-Prompt Film With Synchronized Sound" width="100%" /></a>
 
@@ -20,9 +20,9 @@ High-coherence 30s 9:16 720p motion study inspired by '30-Second One-Prompt Film
 
 > Muse Video 2 is HERE! 🤯 30 sec video + sound from 1 prompt. No editing. No camera. Just type and Meta makes a film. #musevideo2 #meta #ai #animation #tech Muse Video 2, Meta Muse Video 2, What is Muse Video 2, Muse AI, Meta AI Video, Text to Video AI
 
-— [@luck_pathY5 on X](https://x.com/luck_pathY5/status/2133445053871796596), 2026-12-17
+Source: [@luck_pathY5 on X](https://x.com/luck_pathY5/status/2133445053871796596), 2026-12-17
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 
