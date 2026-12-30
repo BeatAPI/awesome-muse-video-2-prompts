@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-85` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-19` · **Author**: [@okz_mo](https://x.com/okz_mo/status/2134364477521121485)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-85) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-85) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-85) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-85) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-85) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/okz_mo/status/2134364477521121485)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/okz_mo/status/2134364477521121485)
 
 <a href="https://x.com/okz_mo/status/2134364477521121485"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-85-okz_mo-0e5117b823b6.webp" alt="One-Shot Cinematic Audio Generation First Impression" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Cinematic 30s 16:9 720p sequence inspired by 'One-Shot Cinematic Audio Generatio
 
 > Creator showcase (2026-12-19, Cinematic Audio) demonstrating Muse Video 2 (16:9, 30s) — One-Shot Cinematic Audio Generation First Impression. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [@okz_mo on X](https://x.com/okz_mo/status/2134364477521121485), 2026-12-19
+Source: [@okz_mo on X](https://x.com/okz_mo/status/2134364477521121485), 2026-12-19
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-163` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Multi-Shot` · **Aspect Ratio**: `21:9` · **Duration**: `26s` · **Date**: `2026-12-20` · **Author**: [@wistudiopro](https://x.com/wistudiopro/status/2134440865594753126)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-163) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-163) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-163) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-163) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-163) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/wistudiopro/status/2134440865594753126)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/wistudiopro/status/2134440865594753126)
 
 <a href="https://x.com/wistudiopro/status/2134440865594753126"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-163-wistudiopro-57d70aea9968.webp" alt="21:9 Widescreen Action Pacing &amp; Ground-Fight Breakdown" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Cinematic 26s 21:9 720p Muse Video 2 shot inspired by '21:9 Widescreen Action Pa
 
 > Anamorphic 21:9 sequence pacing analysis inspecting shot-by-shot visual polish and multi-beat timing inside Muse Video 2.
 
-— [@wistudiopro on X](https://x.com/wistudiopro/status/2134440865594753126), 2026-12-20
+Source: [@wistudiopro on X](https://x.com/wistudiopro/status/2134440865594753126), 2026-12-20
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

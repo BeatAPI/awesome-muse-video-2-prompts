@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-38` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Multi-Shot` · **Aspect Ratio**: `16:9` · **Duration**: `14s` · **Date**: `2026-12-17` · **Author**: [@50yoyoyoyo](https://x.com/50yoyoyoyo/status/2133401810748747945)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-38) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-38) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-38) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-38) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-38) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/50yoyoyoyo/status/2133401810748747945)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/50yoyoyoyo/status/2133401810748747945)
 
 <a href="https://x.com/50yoyoyoyo/status/2133401810748747945"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-38-50yoyoyoyo-7cc240f19af6.webp" alt="Three-Scene Character Day-in-the-Life From One Image" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Multi-shot 14s 16:9 720p narrative sequence inspired by 'Three-Scene Character D
 
 > Creator showcase (2026-12-17, Multi-Shot) demonstrating Muse Video 2 (16:9, 14s) — Three-Scene Character Day-in-the-Life From One Image. Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [@50yoyoyoyo on X](https://x.com/50yoyoyoyo/status/2133401810748747945), 2026-12-17
+Source: [@50yoyoyoyo on X](https://x.com/50yoyoyoyo/status/2133401810748747945), 2026-12-17
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

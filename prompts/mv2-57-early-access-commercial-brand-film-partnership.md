@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-57` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Product Ad` · **Aspect Ratio**: `16:9` · **Duration**: `10s` · **Date**: `2026-12-16` · **Author**: [@WorldEverett](https://x.com/WorldEverett/status/2133326526158405841)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-57) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-57) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-57) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-57) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-57) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/WorldEverett/status/2133326526158405841)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/WorldEverett/status/2133326526158405841)
 
 <a href="https://x.com/WorldEverett/status/2133326526158405841"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-57-worldeverett-04dbcb5e43b5.webp" alt="Early-Access Commercial Brand Film Partnership Demo" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Commercial 10s 16:9 720p product showcase inspired by 'Early-Access Commercial B
 
 > 🧵 I had the opportunity to partner with Meta for early access testing of Muse Image 2 and Muse Video 2 through their direct API and and I put together a video, sharing some of my learnings. In this short music video called “Neon Bloom” I tested movement, wide shots with multiple people, character consistency, realistic camera shots, and how magical elements blend with realistic generations. Here’s how I made it, what worked well, and one area I’d love to see improve.
 
-— [@WorldEverett on X](https://x.com/WorldEverett/status/2133326526158405841), 2026-12-16
+Source: [@WorldEverett on X](https://x.com/WorldEverett/status/2133326526158405841), 2026-12-16
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

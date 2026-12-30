@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-65` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Multi-Shot` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@Globitz9](https://x.com/Globitz9/status/2133407177067106382)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-65) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-65) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-65) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-65) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-65) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/Globitz9/status/2133407177067106382)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/Globitz9/status/2133407177067106382)
 
 <a href="https://x.com/Globitz9/status/2133407177067106382"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-65-globitz9-3c63eb4c0c07.webp" alt="30-Second Single-Prompt Video &amp; Audio Overview" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Multi-shot 30s 16:9 720p narrative sequence inspired by '30-Second Single-Prompt
 
 > Introducing Muse Video 2: Meta's new AI makes 30-second clips from a prompt Made by Meta Superintelligence Labs, it keeps the same characters across scenes. The new models are rolling out in Muse, Instagram and WhatsApp. Would you try it? Video: @Meta #MuseVideo2
 
-— [@Globitz9 on X](https://x.com/Globitz9/status/2133407177067106382), 2026-12-17
+Source: [@Globitz9 on X](https://x.com/Globitz9/status/2133407177067106382), 2026-12-17
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

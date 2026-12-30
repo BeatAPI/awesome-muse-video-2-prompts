@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-195` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `1:1` · **Duration**: `8s` · **Date**: `2026-12-20` · **Author**: [@gianlucasrgnt](https://x.com/gianlucasrgnt/status/2134558150561071569)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-195) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-195) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-195) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-195) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-195) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/gianlucasrgnt/status/2134558150561071569)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/gianlucasrgnt/status/2134558150561071569)
 
 <a href="https://x.com/gianlucasrgnt/status/2134558150561071569"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-195-gianlucasrgnt-ffcd8a20c0e5.webp" alt="Square 1:1 Outfit-Check Realism &amp; API Cost Comparison (8s)" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Cinematic 8s 1:1 720p Muse Video 2 shot inspired by 'Square 1:1 Outfit-Check Rea
 
 > Side-by-side outfit-check test evaluating Muse Video 2's 720p realism and lower API per-minute unit cost versus another AI video model.
 
-— [@gianlucasrgnt on X](https://x.com/gianlucasrgnt/status/2134558150561071569), 2026-12-20
+Source: [@gianlucasrgnt on X](https://x.com/gianlucasrgnt/status/2134558150561071569), 2026-12-20
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

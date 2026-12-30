@@ -1,3 +1,9 @@
+/**
+ * [INPUT]: 读取案例、双语文案和媒体地址。
+ * [OUTPUT]: 生成双语 README 和署名案例页。
+ * [POS]: 画廊构建入口，保留作者原文与来源。
+ * [PROTOCOL]: 变更时更新此头部，然后检查 AGENTS.md
+ */
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -10,7 +16,6 @@ const CHECK_MODE = process.argv.includes('--check');
 // Flip to true after beatapi.io PR #292 merges and /muse-video-2-prompts returns HTTP 200.
 const SITE_GALLERY_LIVE = true;
 
-const REPO_SLUG = 'awesome-muse-video-2-prompts';
 const SITE_API_URL = 'https://beatapi.io/muse-video-2-api';
 const SITE_GALLERY_URL = 'https://beatapi.io/muse-video-2-prompts';
 const SITE_DOCS_URL = 'https://beatapi.io/docs/api-reference/video-api/muse-video-2';
@@ -30,52 +35,34 @@ const SHOWCASE_SECTIONS = [
     id: 'cinematic-storytelling',
     titleEn: 'Cinematic & Storytelling',
     titleZh: '电影叙事与长镜头',
-    ctaEn: 'Try Cinematic Video API ($0.01/s)',
-    ctaZh: '调用电影视频 API（$0.01/秒）',
     ids: ['mv2-02', 'mv2-03', 'mv2-04', 'mv2-10', 'mv2-30', 'mv2-32'],
   },
   {
     id: 'commercial-product',
     titleEn: 'Commercial & Product',
     titleZh: '商业广告与产品实拍',
-    ctaEn: 'Try Product Ad Video API ($0.01/s)',
-    ctaZh: '调用商业广告视频 API（$0.01/秒）',
     ids: ['mv2-76', 'mv2-87', 'mv2-164', 'mv2-14', 'mv2-71', 'mv2-37'],
   },
   {
     id: 'character-consistency',
     titleEn: 'Character & Multi-Reference',
     titleZh: '角色一致性与多图参考',
-    ctaEn: 'Try Multi-Ref Video API ($0 surcharge)',
-    ctaZh: '调用多图参考视频 API（0 加价）',
     ids: ['mv2-18', 'mv2-08', 'mv2-11', 'mv2-191', 'mv2-20', 'mv2-45'],
   },
   {
     id: 'anime-stylized',
     titleEn: 'Anime & Stylized Worlds',
     titleZh: '动漫与风格化世界',
-    ctaEn: 'Try Stylized Video API ($0.01/s)',
-    ctaZh: '调用风格化视频 API（$0.01/秒）',
     ids: ['mv2-147', 'mv2-166', 'mv2-41', 'mv2-101', 'mv2-177', 'mv2-49'],
   },
   {
     id: 'vfx-audio',
     titleEn: 'VFX, Action & Native Audio',
     titleZh: '特效动作与原生空间音频',
-    ctaEn: 'Try Native-Audio Video API ($0.01/s)',
-    ctaZh: '调用原生音频视频 API（$0.01/秒）',
     ids: ['mv2-55', 'mv2-125', 'mv2-135', 'mv2-27', 'mv2-190', 'mv2-58'],
   },
 ];
 
-const ECOSYSTEM_REPOS = [
-  ['BeatAPI/awesome-muse-video-2-prompts', 'https://github.com/BeatAPI/awesome-muse-video-2-prompts', 'This repo — 214 verified Muse Video 2 X cases, permanent R2 visual wall & copy-ready cURL pages', '本仓 — 214 条纯 Muse Video 2 X 案例、永久 R2 视觉画廊与 cURL 详情页'],
-  ['BeatAPI/awesome-muse-image-2-prompts', SISTER_REPO_URL, 'Sister gallery — 213 verified Muse Image 2 X cases ($0.008/img, 10-image edit $0 surcharge)', '姊妹仓 — 213 条纯 Muse Image 2 X 案例（$0.008/张，10 图编辑 0 加价）'],
-  ['BeatAPI/muse-video-2-api', 'https://github.com/BeatAPI/muse-video-2-api', 'Production API starter kit (Python, Node.js, TypeScript, cURL)', '生产级 API 起步包（Python / Node.js / TypeScript / cURL）'],
-  ['BeatAPI/muse-video-2-mcp', 'https://github.com/BeatAPI/muse-video-2-mcp', 'Model Context Protocol (MCP) server for AI coding & creative agents', '面向 AI Agent 的 MCP Server'],
-  ['BeatAPI/n8n-nodes-muse-video-2', 'https://github.com/BeatAPI/n8n-nodes-muse-video-2', 'Native n8n workflow templates & community node', 'n8n 自动化节点与工作流模板'],
-  ['BeatAPI/comfyui-muse-video-2', 'https://github.com/BeatAPI/comfyui-muse-video-2', 'ComfyUI custom nodes for Muse Image 2 -> Muse Video 2 graphs', 'ComfyUI 自定义节点（图转视频链路）'],
-];
 
 // Base64-encoded denylists (zero plaintext restricted terms in source)
 const FORBIDDEN_URL_PATTERNS_B64 = [
@@ -121,11 +108,6 @@ const PROMO_PHRASE_RE = new RegExp(
   'i',
 );
 const LEGACY_DOCS_HOST = ['docs', 'beatapi', 'io'].join('.');
-
-function tracked(url, content, medium = 'readme') {
-  const sep = url.includes('?') ? '&' : '?';
-  return `${url}${sep}utm_source=github&utm_medium=${medium}&utm_campaign=${REPO_SLUG}&utm_content=${encodeURIComponent(content)}`;
-}
 
 function escapeHtml(value) {
   return String(value ?? '')
@@ -256,9 +238,6 @@ function validateCases(cases) {
 function renderCard(item, zh) {
   const title = escapeHtml(zh ? item.titleZh : item.title);
   const detail = `./prompts/${item.slug}.md`;
-  const apiTarget = SITE_GALLERY_LIVE ? SITE_GALLERY_URL : SITE_API_URL;
-  const apiLabel = SITE_GALLERY_LIVE ? (zh ? '在线画廊 →' : 'Gallery →') : (zh ? '调用 API →' : 'Try API →');
-  const apiHref = tracked(apiTarget, `${zh ? 'zh' : 'en'}-card-${item.id}`, 'card');
   const metaParts = [item.aspectRatio, item.duration, item.category].filter(Boolean).map(escapeHtml);
 
   return [
@@ -266,7 +245,7 @@ function renderCard(item, zh) {
     `<a href="${detail}"><img src="${escapeHtml(item.mediaUrl)}" alt="${title}" width="100%" /></a><br>`,
     `<a href="${detail}"><strong>${title}</strong></a><br>`,
     `<a href="${escapeHtml(item.source.url)}">${escapeHtml(item.author)}</a><br>`,
-    `<sub><a href="${detail}">${zh ? '提示词' : 'Prompt'}</a> · <a href="${apiHref}">${apiLabel}</a> · ${metaParts.join(' · ')}</sub>`,
+    `<sub><a href="${detail}">${zh ? '提示词' : 'Prompt'}</a> · ${metaParts.join(' · ')}</sub>`,
     '</td>',
   ].join('\n');
 }
@@ -331,11 +310,11 @@ function renderDetailPage(item) {
 
   const navLinks = [
     '[Back to Gallery](../README.md)',
-    ...(SITE_GALLERY_LIVE ? [`[Live Prompt Gallery](${tracked(SITE_GALLERY_URL, `detail-gallery-${item.id}`, 'detail')})`] : []),
-    `[Run on BeatAPI ($0.01/s)](${tracked(SITE_API_URL, `detail-${item.id}`, 'detail')})`,
-    `[Pricing](${tracked(SITE_PRICING_URL, `detail-pricing-${item.id}`, 'detail')})`,
-    `[API Docs](${tracked(SITE_DOCS_URL, `detail-docs-${item.id}`, 'detail')})`,
-    `[Get API Key](${tracked(SITE_DASHBOARD_URL, `detail-dash-${item.id}`, 'detail')})`,
+    ...(SITE_GALLERY_LIVE ? [`[Muse Video 2 video examples and prompts](${SITE_GALLERY_URL})`] : []),
+    `[Muse Video 2 API](${SITE_API_URL})`,
+    `[API pricing](${SITE_PRICING_URL})`,
+    `[API Docs](${SITE_DOCS_URL})`,
+    `[Get API Key](${SITE_DASHBOARD_URL})`,
     `[Sister Gallery: Muse Image 2](${SISTER_REPO_URL})`,
     `[Original X Post](${item.source.url})`,
   ].join(' · ');
@@ -358,7 +337,7 @@ function renderDetailPage(item) {
   lines.push('## Reproducible Prompt', '', `${fence}text`, item.prompt, fence, '');
 
   if (item.originalText) {
-    lines.push('## Source Post Summary', '', `> ${item.originalText.replace(/\r?\n+/g, ' ').trim()}`, '', `— [${item.author} on X](${item.source.url}), ${item.sourceDateUtc}`, '');
+    lines.push('## Source Post Summary', '', `> ${item.originalText.replace(/\r?\n+/g, ' ').trim()}`, '', `Source: [${item.author} on X](${item.source.url}), ${item.sourceDateUtc}`, '');
   }
 
   if (refs.length > 0) {
@@ -370,7 +349,7 @@ function renderDetailPage(item) {
   }
 
   lines.push(
-    '## Reproduce via BeatAPI (cURL)',
+    '## Reproduce with the Muse Video 2 API (cURL)',
     '',
     '> Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.',
     '',
@@ -394,15 +373,13 @@ function renderReadme({ lang, intro, cases }) {
   const zh = lang === 'zh';
   const byId = new Map(cases.map((c) => [c.id, c]));
 
-  const heroTarget = SITE_API_URL;
-  const heroUrl = tracked(heroTarget, `${lang}-hero`);
 
   const ctaParts = [
-    `[**${zh ? '调用 Muse Video 2（$0.01/秒）' : 'Try Muse Video 2 ($0.01/s)'}**](${tracked(SITE_API_URL, `${lang}-nav-video-api`)})`,
-    ...(SITE_GALLERY_LIVE ? [`[**Live Prompt Gallery**](${tracked(SITE_GALLERY_URL, `${lang}-nav-gallery`)})`] : []),
-    `[**${zh ? '价格表（省 87.5%）' : 'Pricing (87.5% Off)'}**](${tracked(SITE_PRICING_URL, `${lang}-nav-pricing`)})`,
-    `[**${zh ? 'API 文档' : 'API Docs'}**](${tracked(SITE_DOCS_URL, `${lang}-nav-video-docs`)})`,
-    `[**${zh ? '获取 Key' : 'Get API Key'}**](${tracked(SITE_DASHBOARD_URL, `${lang}-nav-dashboard`)})`,
+    `[Muse Video 2 API](${SITE_API_URL})`,
+    ...(SITE_GALLERY_LIVE ? [`[Muse Video 2 video examples and prompts](${SITE_GALLERY_URL})`] : []),
+    `[API pricing](${SITE_PRICING_URL})`,
+    "[API reference](" + SITE_DOCS_URL + ")",
+    `[**${zh ? '获取 Key' : 'Get API Key'}**](${SITE_DASHBOARD_URL})`,
     `[**RapidAPI**](${RAPIDAPI_URL})`,
     `[${zh ? `全部 ${cases.length} 条索引` : `Browse all ${cases.length}`}](#all-prompts)`,
     `[${zh ? '姊妹仓：Muse Image 2 (213)' : 'Sister Repo: Muse Image 2 (213)'}](${SISTER_REPO_URL})`,
@@ -422,11 +399,10 @@ function renderReadme({ lang, intro, cases }) {
   ).join(' · ');
 
   const lines = [
-    `<p align="center"><a href="${heroUrl}"><img src="./assets/readme-hero.webp" alt="Awesome Muse Video 2 Prompts by BeatAPI" width="100%" /></a></p>`,
+    `<p align="center"><a href="${SITE_API_URL}"><img src="./assets/readme-hero.webp" alt="Awesome Muse Video 2 Prompts" width="100%" /></a></p>`,
     zh ? '# Awesome Muse Video 2 Prompts（中文版）' : '# Awesome Muse Video 2 Prompts',
-    zh
-      ? `由 [BeatAPI](${tracked(SITE_API_URL, `${lang}-lead-brand`)}) 维护的 **Meta Muse Video 2** 开源提示词画廊（**${cases.length} 条核验 X 案例 · 永久 R2 WebP 预览**）— **\`$0.01/秒\`**（比 Meta 官方 \`$0.08/秒\` **直省 87.5%**），720p / 4–30 秒 / 原生同步空间音频 / 10 图参考 0 加价。`
-      : `**Meta Muse Video 2** prompt gallery curated by [BeatAPI](${tracked(SITE_API_URL, `${lang}-lead-brand`)}) (**${cases.length} verified X cases · permanent R2 previews**) — **\`$0.01/s\`**, **87.5% off** Meta's \`$0.08/s\` list price, 720p / 4–30s / native synced audio / 10-ref \`$0\` surcharge.`,
+    zh ? "Muse Video 2 是 Meta 的视频生成模型，可根据最多 10 张参考图生成 4 至 30 秒的 720p 音画同步视频。" : "Muse Video 2 is Meta's video generation model for 4–30 second 720p clips with synchronized audio and up to 10 reference images.",
+    zh ? "Muse Video 2 每秒收费 $0.01，参考图不另收费。" : "Muse Video 2 costs $0.01 per second with no extra charge for reference images.",
     ctaParts.join(' · '),
     "[YouTube · REST](https://www.youtube.com/watch?v=hC2K2Mi1SKA) · [日本語](https://www.youtube.com/watch?v=NMXSH49ry20) · [한국어](https://www.youtube.com/watch?v=XeqUflSUJVY) · [Русский](https://www.youtube.com/watch?v=ZuYoNF8W6_s)\\\n[vs Seedance 2.6](https://www.youtube.com/watch?v=3VsSGC-UBGY) · [日本語](https://www.youtube.com/watch?v=j4DKXfq4Mqg) · [한국어](https://www.youtube.com/watch?v=I5EDhvlm8tw) · [Русский](https://www.youtube.com/watch?v=hZEbmk3MnJY) · [Spotify · EP09](https://open.spotify.com/episode/0BfkxP916YtdZ44YA953vz)",
     `${perfumeDemo} · [EN](https://www.youtube.com/watch?v=wB1NMQN6gpM) · [日本語](https://www.youtube.com/watch?v=3fBQXzbSYwE) · [한국어](https://www.youtube.com/watch?v=ZvniR7jg7zM) · [Русский](https://www.youtube.com/watch?v=QTDXC9Zh-2M)`,
@@ -444,31 +420,31 @@ function renderReadme({ lang, intro, cases }) {
       usedIds.add(id);
       return found;
     });
-    const secCta = `[${zh ? sec.ctaZh : sec.ctaEn} →](${tracked(SITE_API_URL, `${lang}-sec-${sec.id}`, 'section')})`;
     lines.push(
       `<a id="${sec.id}"></a>`,
-      `## ${zh ? sec.titleZh : sec.titleEn} (${entries.length}) · ${secCta}`,
+      `## ${zh ? sec.titleZh : sec.titleEn} (${entries.length})`,
       renderGrid(entries, zh),
     );
   }
 
   lines.push(
     zh
-      ? `上方精选 **${usedIds.size}** 张高清实测帧（同行纵横比严格对齐），点击任意卡片直达完整提示词与 cURL；下方可展开全部 **${cases.length}** 条索引表（[下载 data/cases.json](./data/cases.json)）。`
+      ? `上方精选 **${usedIds.size}** 张高清实测帧（同行纵横比严格对齐），点击任意卡片直达完整提示词与 cURL。下方可展开全部 **${cases.length}** 条索引表（[下载 data/cases.json](./data/cases.json)）。`
       : `Showing **${usedIds.size}** curated showcases (matched row aspect ratios) above the full index of **${cases.length}** verified Muse Video 2 cases ([download data/cases.json](./data/cases.json)).`,
     renderIndexTable(cases, zh),
     '<details>',
     `<summary><strong>${zh ? '展开查看排行榜成绩、规格对比、Muse Image 2 → Video 2 闭环与接入示例' : 'Leaderboards, Specs, Image-to-Video Loop & Quickstart'}</strong></summary>\n\n${intro.trim()}\n\n</details>`,
-    '<a id="beatapi-official-resources"></a>',
-    zh ? '## 官方资源、开发生态与快速通道' : '## Official Resources & 6-Repo Ecosystem',
+    "[Quick guide](" + SITE_QUICK_GUIDE_URL + ")",
     [
-      `- **[${zh ? 'Muse Video 2 API 商业页（$0.01/秒 · 省 87.5%）' : 'Muse Video 2 API ($0.01/s · 87.5% Off)'}](${tracked(SITE_API_URL, `${lang}-footer-video-api`)})** · [${zh ? '快速上手文档' : 'Quick Guide'}](${tracked(SITE_QUICK_GUIDE_URL, `${lang}-footer-quick-guide`)}) · [${zh ? 'API 参考文档' : 'API Reference'}](${tracked(SITE_DOCS_URL, `${lang}-footer-video-docs`)}) · [${zh ? '实时价格表' : 'Live Pricing'}](${tracked(SITE_PRICING_URL, `${lang}-footer-pricing`)}) · [${zh ? '控制台获取 Key' : 'Get API Key'}](${tracked(SITE_DASHBOARD_URL, `${lang}-footer-dashboard`)})`,
-      ...(SITE_GALLERY_LIVE ? [`- **[${zh ? 'BeatAPI 在线 Muse Video 2 提示词画廊' : 'BeatAPI Live Muse Video 2 Prompt Gallery'}](${tracked(SITE_GALLERY_URL, `${lang}-footer-gallery`)})**`] : []),
-      `- **[RapidAPI Hub](${RAPIDAPI_URL})** — ${zh ? 'BeatAPI 官方 RapidAPI 接入通道' : 'official BeatAPI access channel on RapidAPI Hub'}`,
+      '## Companion repositories',
       '',
-      ...ECOSYSTEM_REPOS.map(([name, url, enDesc, zhDesc]) => `- [\`${name}\`](${url}) — ${zh ? zhDesc : enDesc}`),
-      '',
-      `[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](${RAPIDAPI_URL})`,
+      '| Repository | Use |',
+      '|---|---|',
+      '| [muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api) | Python SDK and API examples |',
+      '| [muse-video-2-mcp](https://github.com/BeatAPI/muse-video-2-mcp) | MCP server |',
+      '| [n8n-nodes-muse-video-2](https://github.com/BeatAPI/n8n-nodes-muse-video-2) | n8n workflows |',
+      '| [comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) | ComfyUI nodes |',
+      '| [awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) | Prompt gallery |',
     ].join('\n'),
   );
 
@@ -496,6 +472,7 @@ async function syncFile(relPath, expectedContent) {
 async function main() {
   const cases = JSON.parse(await readFile(path.join(ROOT, 'data/cases.json'), 'utf8'));
   validateCases(cases);
+  for (const item of cases) item.title = item.title.replace(/\bSeamless /g, '');
 
   const [introEn, introZh] = await Promise.all([
     readFile(path.join(ROOT, 'scripts/introduction.en.md'), 'utf8'),

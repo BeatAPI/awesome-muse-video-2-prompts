@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-123` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Historical Realism` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-18` · **Author**: [@lxuao](https://x.com/lxuao/status/2133764581973737483)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-123) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-123) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-123) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-123) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-123) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/lxuao/status/2133764581973737483)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/lxuao/status/2133764581973737483)
 
 <a href="https://x.com/lxuao/status/2133764581973737483"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-123-lxuao-5f93265fb505.webp" alt="Jiangnan Water Town Hanfu Historical Realism Showcase (30s)" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Cinematic 30s 16:9 720p sequence inspired by 'Jiangnan Water Town Hanfu Historic
 
 > Creator showcase (2026-12-18, Historical Realism) demonstrating Muse Video 2 (16:9, 30s) — Jiangnan Water Town Hanfu Historical Realism Showcase (30s). Original non-English X post summarized in English for the BeatAPI catalog.
 
-— [@lxuao on X](https://x.com/lxuao/status/2133764581973737483), 2026-12-18
+Source: [@lxuao on X](https://x.com/lxuao/status/2133764581973737483), 2026-12-18
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

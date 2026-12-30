@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-201` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Product Ad` · **Aspect Ratio**: `16:9` · **Duration**: `22s` · **Date**: `2026-12-19` · **Author**: [@HeGuMeng](https://x.com/HeGuMeng/status/2134316096991760586)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-201) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-201) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-201) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-201) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-201) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/HeGuMeng/status/2134316096991760586)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/HeGuMeng/status/2134316096991760586)
 
 <a href="https://x.com/HeGuMeng/status/2134316096991760586"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-201-hegumeng-d3f988bbb38e.webp" alt="Jolly in a Black Suit: 4-Scene Action Noir in One Prompt (22s)" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Cinematic 22s 16:9 720p Muse Video 2 shot inspired by 'Jolly in a Black Suit: 4-
 
 > Single-prompt 22-second action showcase generating four seamless scene changes in Muse Video 2 with zero post-production editing.
 
-— [@HeGuMeng on X](https://x.com/HeGuMeng/status/2134316096991760586), 2026-12-19
+Source: [@HeGuMeng on X](https://x.com/HeGuMeng/status/2134316096991760586), 2026-12-19
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

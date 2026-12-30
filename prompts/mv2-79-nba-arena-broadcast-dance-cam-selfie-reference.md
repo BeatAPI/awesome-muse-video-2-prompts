@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-79` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Product Ad` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-19` · **Author**: [@techhalla](https://x.com/techhalla/status/2134273684814569653)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-79) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-79) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-79) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-79) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-79) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/techhalla/status/2134273684814569653)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/techhalla/status/2134273684814569653)
 
 <a href="https://x.com/techhalla/status/2134273684814569653"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-79-techhalla-a54008f13921.webp" alt="NBA Arena Broadcast Dance Cam Selfie Reference (Full Prompt)" width="100%" /></a>
 
@@ -44,9 +44,9 @@ Make yours! 🏀
 
 > This Dance Cam prompt is so much fun lmao 🤣🤣 made with Muse Video 2 + a selfie: LOOK: real live TV broadcast of an NBA game, modern HD sports television, arena lights, real crowd, ordinary faces, real skin. REFERENCE: [Image1] is a man's face. Take only his face, bald head and dark beard; he is the man in the purple and gold Lakers jersey. Ignore the photo's background, clothes, light and framing. SCENE: a packed NBA arena during a timeout; the home team plays in purple and gold. The players stand in their huddles at the benches, out of focus. High above center court hangs the big video scr...
 
-— [@techhalla on X](https://x.com/techhalla/status/2134273684814569653), 2026-12-19
+Source: [@techhalla on X](https://x.com/techhalla/status/2134273684814569653), 2026-12-19
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

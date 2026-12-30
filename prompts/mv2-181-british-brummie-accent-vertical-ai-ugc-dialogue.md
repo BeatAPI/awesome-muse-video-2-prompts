@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-181` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Product Ad` · **Aspect Ratio**: `9:16` · **Duration**: `15s` · **Date**: `2026-12-19` · **Author**: [@Alex_TCTR](https://x.com/Alex_TCTR/status/2134228129019273656)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-181) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-181) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-181) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-181) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-181) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/Alex_TCTR/status/2134228129019273656)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/Alex_TCTR/status/2134228129019273656)
 
 <a href="https://x.com/Alex_TCTR/status/2134228129019273656"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-181-alex_tctr-eb843aab240f.webp" alt="British Brummie Accent Vertical AI UGC Dialogue Test (15s)" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Cinematic 15s 9:16 720p Muse Video 2 shot inspired by 'British Brummie Accent Ve
 
 > Creator regional-accent UGC test demonstrating accurate Birmingham British English pronunciation and lifelike acting in a 15-second vertical clip.
 
-— [@Alex_TCTR on X](https://x.com/Alex_TCTR/status/2134228129019273656), 2026-12-19
+Source: [@Alex_TCTR on X](https://x.com/Alex_TCTR/status/2134228129019273656), 2026-12-19
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

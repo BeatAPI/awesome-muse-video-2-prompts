@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-56` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `5s` · **Date**: `2026-12-17` · **Author**: [@Szaonly666](https://x.com/Szaonly666/status/2133354396323029212)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-56) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-56) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-56) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-56) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-56) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/Szaonly666/status/2133354396323029212)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/Szaonly666/status/2133354396323029212)
 
 <a href="https://x.com/Szaonly666/status/2133354396323029212"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-56-szaonly666-440aeca24673.webp" alt="First Impression of World-#1 Video Model Output" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Cinematic 5s 16:9 720p sequence inspired by 'First Impression of World-#1 Video 
 
 > first impression model Muse Video 2, model video nomor satu dunia sekarang menurut @Intelligence_ai Menurut guaa clean banget sih jujur. baru pertama liat Muse bisa bikin video kayak gini modal prompt tanpa harus pake skill yang selama ini kita pasang lewat repo Hasil video dan fotonya gua taro di bawah Muse video 2 dan Muse image 2 rilis tanggal 16/12/26 Gud Tek @Muse
 
-— [@Szaonly666 on X](https://x.com/Szaonly666/status/2133354396323029212), 2026-12-17
+Source: [@Szaonly666 on X](https://x.com/Szaonly666/status/2133354396323029212), 2026-12-17
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-106` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Multi-Shot` · **Aspect Ratio**: `9:16` · **Duration**: `30s` · **Date**: `2026-12-18` · **Author**: [@ChillaiKalan__](https://x.com/ChillaiKalan__/status/2133890964045623685)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-106) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-106) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-106) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-106) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-106) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/ChillaiKalan__/status/2133890964045623685)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/ChillaiKalan__/status/2133890964045623685)
 
 <a href="https://x.com/ChillaiKalan__/status/2133890964045623685"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-106-chillaikalan__-f4646cb40cea.webp" alt="Vertical 30-Second Multi-Scene Cinematic Adventure" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Cinematic 30s 9:16 720p sequence inspired by 'Vertical 30-Second Multi-Scene Cin
 
 > Just a random idea turned into a little cinematic adventure 30 seconds at 720p costs just $1.20 ($0.04/sec). Muse Video 2 makes it interesting to experiment with different scenes, camera angles, and storytelling while bringing everything together during generation. Made with
 
-— [@ChillaiKalan__ on X](https://x.com/ChillaiKalan__/status/2133890964045623685), 2026-12-18
+Source: [@ChillaiKalan__ on X](https://x.com/ChillaiKalan__/status/2133890964045623685), 2026-12-18
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

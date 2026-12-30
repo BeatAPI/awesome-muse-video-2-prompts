@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-78` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Product Ad` · **Aspect Ratio**: `9:16` · **Duration**: `12s` · **Date**: `2026-12-19` · **Author**: [@chrisonss](https://x.com/chrisonss/status/2134352487024849005)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-78) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-78) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-78) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-78) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-78) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/chrisonss/status/2134352487024849005)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/chrisonss/status/2134352487024849005)
 
 <a href="https://x.com/chrisonss/status/2134352487024849005"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-78-chrisonss-87d7574b1711.webp" alt="Before-and-After MMA Training Vertical UGC (Full Prompt)" width="100%" /></a>
 
@@ -80,9 +80,9 @@ Every step, body rotation and gesture must include believable weight transfer, n
 
 > seriously it, i'll never gatekeep my AI UGC prompts. Muse Image 2 + Muse Video 2. everything you see is 100% AI and costs me $0. here's the exact video prompt: === VIDEO & REFERENCE CONSISTENCY === Vertical 9:16 ultra-realistic iPhone video, 11.9 seconds, 30 FPS. Authentic TikTok-style before-and-after MMA training video, consisting of two consecutive shots separated by a single hard cut. Use the attached image as the exact visual reference and starting frame. Preserve the woman's facial identity, facial proportions, skin tone, athletic body shape, hairstyle, clothing and physical character...
 
-— [@chrisonss on X](https://x.com/chrisonss/status/2134352487024849005), 2026-12-19
+Source: [@chrisonss on X](https://x.com/chrisonss/status/2134352487024849005), 2026-12-19
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

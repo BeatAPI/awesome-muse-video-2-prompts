@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-96` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `16:9` · **Duration**: `20s` · **Date**: `2026-12-19` · **Author**: [@NguynTu135869](https://x.com/NguynTu135869/status/2134345361238237487)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-96) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-96) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-96) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-96) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-96) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/NguynTu135869/status/2134345361238237487)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/NguynTu135869/status/2134345361238237487)
 
 <a href="https://x.com/NguynTu135869/status/2134345361238237487"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-96-nguyntu135869-14490e94460a.webp" alt="Chill Atmospheric Slow-Motion Mood Sequence (20s)" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Cinematic 20s 16:9 720p sequence inspired by 'Chill Atmospheric Slow-Motion Mood
 
 > ~ Chill ~ Muse Video 2 Test -
 
-— [@NguynTu135869 on X](https://x.com/NguynTu135869/status/2134345361238237487), 2026-12-19
+Source: [@NguynTu135869 on X](https://x.com/NguynTu135869/status/2134345361238237487), 2026-12-19
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

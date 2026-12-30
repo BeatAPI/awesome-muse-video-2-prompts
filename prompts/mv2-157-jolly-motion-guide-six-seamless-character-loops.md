@@ -1,10 +1,10 @@
-# Jolly Motion Guide: Six Seamless Character Loops From One Sheet
+# Jolly Motion Guide: Six Character Loops From One Sheet
 
 > **ID**: `mv2-157` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Cinematic Audio` · **Aspect Ratio**: `1:1` · **Duration**: `30s` · **Date**: `2026-12-20` · **Author**: [@MeatMETAc](https://x.com/MeatMETAc/status/2134472889332089044)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-157) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-157) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-157) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-157) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-157) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/MeatMETAc/status/2134472889332089044)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/MeatMETAc/status/2134472889332089044)
 
-<a href="https://x.com/MeatMETAc/status/2134472889332089044"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-157-meatmetac-aa1cb2aca473.webp" alt="Jolly Motion Guide: Six Seamless Character Loops From One Sheet" width="100%" /></a>
+<a href="https://x.com/MeatMETAc/status/2134472889332089044"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-157-meatmetac-aa1cb2aca473.webp" alt="Jolly Motion Guide: Six Character Loops From One Sheet" width="100%" /></a>
 
 ## Technical Notes
 
@@ -20,9 +20,9 @@ Cinematic 30s 1:1 720p Muse Video 2 shot inspired by 'Jolly Motion Guide: Six Se
 
 > Creator motion guide demonstrating six seamless looping movements generated from one mascot reference image while keeping proportions identical.
 
-— [@MeatMETAc on X](https://x.com/MeatMETAc/status/2134472889332089044), 2026-12-20
+Source: [@MeatMETAc on X](https://x.com/MeatMETAc/status/2134472889332089044), 2026-12-20
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

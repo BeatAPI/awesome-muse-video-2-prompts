@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-76` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Product Ad` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-19` · **Author**: [@oggii_0](https://x.com/oggii_0/status/2134290736325529717)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-76) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-76) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-76) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-76) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-76) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/oggii_0/status/2134290736325529717)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/oggii_0/status/2134290736325529717)
 
 <a href="https://x.com/oggii_0/status/2134290736325529717"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-76-oggii_0-71ed60620d06.webp" alt="1962 Montana Farmhouse Documentary Interview (30s Full Prompt)" width="100%" /></a>
 
@@ -50,9 +50,9 @@ One continuous shot for the full 30 seconds. No flashbacks, reenactments, cutawa
 
 > Muse Video 2 looks ridiculously realistic Prompt: A photorealistic, 30-second excerpt from a documentary interview with an American man around 79 years old, recalling an unsettling experience from the summer of 1962 involving a small rural Montana settlement he remembers visiting. The man is sitting in an old armchair inside his modest farmhouse. He wears a faded brown cardigan over a white undershirt. His face is deeply lined, with sun-weathered skin, uneven stubble and tired blue eyes. Behind him are dark wooden walls, an old wall clock, framed family photographs, a dusty bookshelf and a...
 
-— [@oggii_0 on X](https://x.com/oggii_0/status/2134290736325529717), 2026-12-19
+Source: [@oggii_0 on X](https://x.com/oggii_0/status/2134290736325529717), 2026-12-19
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

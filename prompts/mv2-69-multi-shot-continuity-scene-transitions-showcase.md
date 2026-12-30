@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-69` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Multi-Shot` · **Aspect Ratio**: `16:9` · **Duration**: `30s` · **Date**: `2026-12-17` · **Author**: [@OzanTRAI](https://x.com/OzanTRAI/status/2133464920259727371)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-69) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-69) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-69) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-69) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-69) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/OzanTRAI/status/2133464920259727371)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/OzanTRAI/status/2133464920259727371)
 
 <a href="https://x.com/OzanTRAI/status/2133464920259727371"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-69-ozantrai-6a5abf0e0c9b.webp" alt="Multi-Shot Continuity &amp; Scene Transitions Showcase" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Multi-shot 30s 16:9 720p narrative sequence inspired by 'Multi-Shot Continuity &
 
 > Meta just released Muse Video 2 and Muse Image 2. Video 2: multi-shot generation, video extension and plain-language video editing with synced native audio. Up to 30s from one prompt. Image 2 keeps identities consistent across edits. $0.08 per video second, $0.01 per image.
 
-— [@OzanTRAI on X](https://x.com/OzanTRAI/status/2133464920259727371), 2026-12-17
+Source: [@OzanTRAI on X](https://x.com/OzanTRAI/status/2133464920259727371), 2026-12-17
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

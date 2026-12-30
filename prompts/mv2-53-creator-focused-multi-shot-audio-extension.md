@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-53` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Multi-Shot` · **Aspect Ratio**: `16:9` · **Duration**: `10s` · **Date**: `2026-12-17` · **Author**: [@Paul_eth01](https://x.com/Paul_eth01/status/2133411872435003903)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-53) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-53) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-53) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-53) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-53) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/Paul_eth01/status/2133411872435003903)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/Paul_eth01/status/2133411872435003903)
 
 <a href="https://x.com/Paul_eth01/status/2133411872435003903"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-53-paul_eth01-73451d5e676c.webp" alt="Creator-Focused Multi-Shot &amp; Audio Extension Demo" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Multi-shot 10s 16:9 720p narrative sequence inspired by 'Creator-Focused Multi-S
 
 > While everyone else is hyping complex task models, Meta dropped Muse Video 2 for real video work. > Multi-shot generation > Native audio + video extension > Natural language editing with strong character consistency Finally feels like something built for creators, not just demos.
 
-— [@Paul_eth01 on X](https://x.com/Paul_eth01/status/2133411872435003903), 2026-12-17
+Source: [@Paul_eth01 on X](https://x.com/Paul_eth01/status/2133411872435003903), 2026-12-17
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 

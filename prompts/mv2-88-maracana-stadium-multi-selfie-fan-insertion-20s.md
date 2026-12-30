@@ -2,7 +2,7 @@
 
 > **ID**: `mv2-88` · **Model**: `Muse Video 2` (`muse-video-2`) · **Category**: `Character Consistency` · **Aspect Ratio**: `9:16` · **Duration**: `20s` · **Date**: `2026-12-19` · **Author**: [@Histriaenegcio1](https://x.com/Histriaenegcio1/status/2134368166620868818)
 
-[Back to Gallery](../README.md) · [Live Prompt Gallery](https://beatapi.io/muse-video-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-gallery-mv2-88) · [Run on BeatAPI ($0.01/s)](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-mv2-88) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-pricing-mv2-88) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-docs-mv2-88) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-muse-video-2-prompts&utm_content=detail-dash-mv2-88) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/Histriaenegcio1/status/2134368166620868818)
+[Back to Gallery](../README.md) · [Muse Video 2 video examples and prompts](https://beatapi.io/muse-video-2-prompts) · [Muse Video 2 API](https://beatapi.io/muse-video-2-api) · [API pricing](https://beatapi.io/pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2) · [Get API Key](https://beatapi.io/dashboard) · [Sister Gallery: Muse Image 2](https://github.com/BeatAPI/awesome-muse-image-2-prompts) · [Original X Post](https://x.com/Histriaenegcio1/status/2134368166620868818)
 
 <a href="https://x.com/Histriaenegcio1/status/2134368166620868818"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mv2-88-histriaenegcio1-590628065fa4.webp" alt="Maracana Stadium Multi-Selfie Fan Insertion (20s With Crowd Audio)" width="100%" /></a>
 
@@ -20,9 +20,9 @@ Cinematic 20s 9:16 720p sequence inspired by 'Maracana Stadium Multi-Selfie Fan 
 
 > Portuguese creator showcase inserting the author into Maracana Stadium using three personal selfies and two stadium photos for a 20-second Muse Video 2 clip with narration and crowd audio.
 
-— [@Histriaenegcio1 on X](https://x.com/Histriaenegcio1/status/2134368166620868818), 2026-12-19
+Source: [@Histriaenegcio1 on X](https://x.com/Histriaenegcio1/status/2134368166620868818), 2026-12-19
 
-## Reproduce via BeatAPI (cURL)
+## Reproduce with the Muse Video 2 API (cURL)
 
 > Optional multi-reference conditioning: add `"reference_images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Output is `720p` with native synchronized spatial audio.
 
